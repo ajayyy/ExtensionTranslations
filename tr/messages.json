@@ -228,7 +228,7 @@
         "message": "Kısım Atlama Sayaç Takibine İzin Ver"
     },
     "whatViewTracking": {
-        "message": "Bu özellik, hangi kısımları atladığınızı izleyerek gönderilerinizin diğer kullanıcılara ne kadar yardımcı olduğunu ölçer. Olumlu oylarla birlikte bu veriler, gereksiz gönderimlerin veri tabanına girmesini önlemeye yardımcı olur. Eklenti, her kısım atladığınızda sunucuya bir bildirim gönderir. Görüntülenme sayılarının doğru olması için çoğu kullanıcının bu ayarı değiştirmemesini umuyoruz. :)"
+        "message": "Bu özellik, hangi kısımları atladığınızı izleyerek gönderilerinizin diğer kullanıcılara ne kadar yardımcı olduğunu ölçer. Olumlu oylarla birlikte bu veriler, spam gönderimlerin veri tabanına girmesini önlemeye yardımcı olur. Eklenti, her kısım atladığınızda sunucuya bir bildirim gönderir. Görüntülenme sayılarının doğru olması için çoğu kullanıcının bu ayarı değiştirmemesini umuyoruz. :)"
     },
     "enableViewTrackingInPrivate": {
         "message": "Özel/Gizli sekmelerde atlama sayısı takibini etkinleştir"
@@ -425,7 +425,7 @@
         "message": "Atlanan kısımlar çıkarıldığında kalan süreyi göster"
     },
     "showTimeWithSkipsDescription": {
-        "message": "Bu süre, ilerleme çubuğunun altındaki geçerli zamanın yanında parantez içinde gösterilir. Atlanan kısımların toplam süresini belirtir. Yalnızca \"İlerleme Çubuğunda Göster\" olarak işaretlenen kısımlar hesaba katılır."
+        "message": "Bu süre, ilerleme çubuğunun altındaki geçerli zamanın yanında parantez içinde gösterilir. Atlanan kısımların süreleri çıkarıldıktan sonra videonun kalan toplam süresini belirtir. Yalnızca \"İlerleme Çubuğunda Göster\" olarak işaretlenen kısımlar hesaba katılır."
     },
     "youHaveSkipped": {
         "message": "Şu kadar kısım atladınız: "
@@ -649,7 +649,7 @@
         "message": "Sponsor"
     },
     "category_sponsor_description": {
-        "message": "Ücretli tanıtımlar, ücretli yönlendirmeler ve doğrudan reklamlar. Kendini tanıtma veya beğenilen kişi, kuruluş, web sitesi ya da ürünlere yönelik ücretsiz destek çağrıları bu kategoriye girmez."
+        "message": "Ücretli tanıtımlar, ücretli yönlendirmeler ve doğrudan reklamlar. Bu kategori; kişinin kendini tanıtması veya desteklediği sosyal amaçlara, içerik üreticilerine, web sitelerine ya da ürünlere yönelik ücretsiz tanıtımlar için kullanılmaz."
     },
     "category_sponsor_guideline1": {
         "message": "Ücretli promosyonlar"
@@ -658,7 +658,7 @@
         "message": "Bağışlar veya özel ürünler için değil"
     },
     "category_selfpromo": {
-        "message": "Ücretsiz/Kendi Kendini Tanıtma"
+        "message": "Ücretsiz tanıtım / Kendi kendini tanıtma"
     },
     "category_selfpromo_description": {
         "message": "\"Sponsor\" seçeneğinden farkı para karşılığı olmaması veya kendi reklamını yapmasıdır. Buna kendi markalı ürünlerini satmak, bağış toplamak ve videoda işbirliği yaptığı kimselerden bahsetmek dahildir."
@@ -816,7 +816,7 @@
         "message": "Sponsor marka isimlerinden bahsetmekten sakının"
     },
     "category_chapter_guideline2": {
-        "message": "Genel bölümler için daha üst düzey bölüm başlıkları kullanın"
+        "message": "Genel bölümler için daha geniş kapsamlı bölüm başlıkları kullanın"
     },
     "category_chapter_guideline3": {
         "message": "Daha küçük bölümler daha büyük bölümlerin içine yerleştirilebilir"
@@ -838,7 +838,7 @@
         "message": "Elle Atla"
     },
     "showOverlay": {
-        "message": "Oynatma Çubuğunda Göster"
+        "message": "İlerleme Çubuğunda Göster"
     },
     "disable": {
         "message": "Devre Dışı"
@@ -1236,7 +1236,7 @@
         "message": "Lisans Anahtarını Girin"
     },
     "unsubmittedSegmentCounts": {
-        "message": "Şu anda {1} videoda {0} bulunuyor",
+        "message": "Şu anda {1} videoda {0} gönderilmemiş kısım bulunuyor",
         "description": "Example: You currently have 12 unsubmitted segments on 5 videos"
     },
     "unsubmittedSegmentCountsZero": {
