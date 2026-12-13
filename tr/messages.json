@@ -1,4 +1,16 @@
 {
+    "0": {
+        "message": "Bağlantı zaman aşımına uğradı. İnternet bağlantınızı kontrol ediniz. Eğer internetiniz çalışıyor ise, büyük ihtimalle sunucuya erişilemiyor veya sunucuya aşırı yüklenilmiş olabilir."
+    },
+    "400": {
+        "message": "Sunucu isteğin geçersiz olduğunu iletti."
+    },
+    "409": {
+        "message": "Bu daha önceden gönderilmiş."
+    },
+    "502": {
+        "message": "Sunucu aşırı yüklenmiş görünüyor. Birazdan tekrar deneyin."
+    },
     "fullName": {
         "message": "YouTube için SponsorBlock - Sponsorlukları Atla",
         "description": "Name of the extension."
@@ -7,17 +19,11 @@
         "message": "Videolardaki sponsorlukları, abonelik isteklerini ve daha fazlasını atlayın. Başkalarının vaktini kurtarmak için izlediğiniz videolardaki sponsorları bildirin.",
         "description": "Description of the extension."
     },
-    "400": {
-        "message": "Sunucu isteğin geçersiz olduğunu iletti."
-    },
-    "409": {
-        "message": "Bu daha önceden gönderilmiş."
-    },
     "Segment": {
         "message": "kısım"
     },
     "Segments": {
-        "message": "kısım"
+        "message": "kısımlar"
     },
     "SegmentsCap": {
         "message": "Kısımlar"
@@ -75,13 +81,13 @@
         "message": "Zamanlayıcı Durduruldu"
     },
     "confirmMSG": {
-        "message": "Değerleri tek başına düzenlemek ve silmek için, bilgi butonuna basın veya sağ yukarıdaki eklenti simgesine tıklayarak eklenti menüsünü açın."
+        "message": "Değerleri düzenlemek veya silmek için bilgi simgesine ya da sağ üstteki eklenti simgesine tıklayarak menüyü açın."
     },
     "clearThis": {
         "message": "Bunu silmek istediğinize emin misiniz?\n\n"
     },
     "Unknown": {
-        "message": "Sponsor sürelerini yollarken bir sorun oluştur, lütfen tekrar deneyin."
+        "message": "Sponsor zamanlarını gönderirken bir hata oluştu. Lütfen daha sonra tekrar deneyin."
     },
     "sponsorFound": {
         "message": "Bu videonun kısımları veri tabanımızda mevcut"
@@ -102,7 +108,7 @@
         "message": "YouTube videosu bulunamadı.\nHatalı olduğunu düşünüyorsanız sayfayı yenileyin."
     },
     "refreshSegments": {
-        "message": "Kısımları tazele"
+        "message": "Kısımları yenile"
     },
     "success": {
         "message": "Başarılı!"
@@ -349,9 +355,6 @@
     "keybindDescription": {
         "message": "Kullanmak istediğiniz tuşu yazın ve kombine etmek istediğiniz tuşları seçin."
     },
-    "0": {
-        "message": "Bağlantı zaman aşımına uğradı. İnternet bağlantınızı kontrol ediniz. Eğer internetiniz çalışıyor ise, büyük ihtimalle sunucuya erişilemiyor veya sunucuya aşırı yüklenilmiş olabilir."
-    },
     "disableSkipping": {
         "message": "Atlama etkin"
     },
@@ -361,9 +364,6 @@
     "yourWork": {
         "message": "Çalışmalarınız",
         "description": "Used to describe the section that will show you the statistics from your submissions."
-    },
-    "502": {
-        "message": "Sunucuya aşırı yüklenilmiş gibi gözüküyor. Birazdan tekrar deneyin."
     },
     "errorCode": {
         "message": "Sunucu {code} durum kodu dönütünü verdi.",
@@ -410,7 +410,7 @@
         "description": "Example: Voted on Sponsor"
     },
     "disableAutoSkip": {
-        "message": "Otomatik Atlamayı Devredışı Bırak"
+        "message": "Otomatik Atlamayı Devre Dışı Bırak"
     },
     "enableAutoSkip": {
         "message": "Otomatik Atlamayı Devreye Sok"
@@ -422,10 +422,10 @@
         "message": "Atlama sırasında sesli bildirim, bir kısım atlandığında bir ses çıkarır. Devre dışı bırakılırsa (veya otomatik atlama devre dışı bırakılırsa), ses çalınmaz."
     },
     "showTimeWithSkips": {
-        "message": "Atlanan Kısımları Silinmiş Süreyi Göster"
+        "message": "Atlanan Kısımlar Çıkarıldığında Kalan Süreyi Göster"
     },
     "showTimeWithSkipsDescription": {
-        "message": "Bu süre, video ilerleme çubuğunun altındaki geçerli zamanın yanında parantez içinde görüntülenir. Bu, videodaki kısımların silinmiş toplam video süresini gösterir. Bu, yalnızca \"Video İlerleme Çubuğunda Göster\" olarak işaretlenen kısımları içerir."
+        "message": "Bu süre, video ilerleme çubuğunun altındaki geçerli zamanın yanında parantez içinde gösterilir. Videodaki atlanan kısımların toplam süresini belirtir. Yalnızca \"Video İlerleme Çubuğunda Göster\" seçeneği etkin olan kısımlar hesaba katılır."
     },
     "youHaveSkipped": {
         "message": "Şu kadar kısım atladınız: "
@@ -494,7 +494,7 @@
         "message": "Bu geçersiz bir alan adı. Bu SADECE alan adı kısmını içermelidir. Örnek: invidious.ajay.app"
     },
     "resetInvidiousInstance": {
-        "message": "Invidious Oluşum Listesini Sıfırla"
+        "message": "Invidious Sunucu Listesini Sıfırla"
     },
     "resetInvidiousInstanceAlert": {
         "message": "Invidious Oluşum listesini sıfırlamak üzeresiniz"
@@ -841,7 +841,7 @@
         "message": "Arama Çubuğunda Göster"
     },
     "disable": {
-        "message": "Devredışı"
+        "message": "Devre Dışı"
     },
     "autoSkip_POI": {
         "message": "Başlangıca otomatik atla"
@@ -2006,5 +2006,8 @@
     },
     "closeOverrideMenu": {
         "message": "Menüyü kapat"
+    },
+    "showCreatorChapters": {
+        "message": "Video oluşturucusunun eklediği bölümleri göster"
     }
 }
