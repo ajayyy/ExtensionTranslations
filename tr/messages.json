@@ -1,4 +1,16 @@
 {
+    "0": {
+        "message": "Bağlantı zaman aşımına uğradı. İnternet bağlantınızı kontrol edin. İnternet bağlantınız çalışıyorsa sunucu aşırı yüklenmiş veya erişilemez durumda olabilir."
+    },
+    "400": {
+        "message": "Sunucu isteğin geçersiz olduğunu iletti."
+    },
+    "409": {
+        "message": "Bu daha önceden gönderilmiş."
+    },
+    "502": {
+        "message": "Sunucu aşırı yüklenmiş görünüyor. Birkaç saniye sonra tekrar deneyin."
+    },
     "fullName": {
         "message": "YouTube için SponsorBlock - Sponsorlukları Atla",
         "description": "Name of the extension."
@@ -7,17 +19,11 @@
         "message": "Videolardaki sponsorlukları, abonelik isteklerini ve daha fazlasını atlayın. Başkalarının vaktini kurtarmak için izlediğiniz videolardaki sponsorları bildirin.",
         "description": "Description of the extension."
     },
-    "400": {
-        "message": "Sunucu isteğin geçersiz olduğunu iletti."
-    },
-    "409": {
-        "message": "Bu daha önceden gönderilmiş."
-    },
     "Segment": {
         "message": "kısım"
     },
     "Segments": {
-        "message": "kısım"
+        "message": "kısımlar"
     },
     "SegmentsCap": {
         "message": "Kısımlar"
@@ -75,7 +81,7 @@
         "message": "Zamanlayıcı Durduruldu"
     },
     "confirmMSG": {
-        "message": "Değerleri tek başına düzenlemek ve silmek için, bilgi butonuna basın veya sağ yukarıdaki eklenti simgesine tıklayarak eklenti menüsünü açın."
+        "message": "Tek tek değerleri düzenlemek veya silmek için bilgi düğmesine tıklayın ya da sağ üst köşedeki eklenti simgesine tıklayarak eklenti açılır penceresini açın."
     },
     "clearThis": {
         "message": "Bunu silmek istediğinize emin misiniz?\n\n"
@@ -102,7 +108,7 @@
         "message": "YouTube videosu bulunamadı.\nHatalı olduğunu düşünüyorsanız sayfayı yenileyin."
     },
     "refreshSegments": {
-        "message": "Kısımları tazele"
+        "message": "Kısımları yenile"
     },
     "success": {
         "message": "Başarılı!"
@@ -201,7 +207,7 @@
         "message": "Ayarlar"
     },
     "showButtons": {
-        "message": "YouTube oynatıcısında Butonları Göster"
+        "message": "YouTube oynatıcısında düğmeleri göster"
     },
     "hideButtonsDescription": {
         "message": "Bu YouTube oynatıcısındaki bölüm geçişlerini yolladığınız butonları saklayacaktır."
@@ -231,7 +237,7 @@
         "message": "Kısımların olumsuz oylarını depola"
     },
     "whatTrackDownvotes": {
-        "message": "Olumsuz oy verdiğiniz kısımlar, sayfayı tazeledikten sonra da gizli kalacaktır"
+        "message": "Olumsuz oy verdiğiniz kısımlar, sayfayı yeniledikten sonra da gizli kalır."
     },
     "trackDownvotesWarning": {
         "message": "Uyarı: Bu ayarı devre dışı bırakırsanız, halihazırda saklanan olumsuz oylar silinecek"
@@ -243,7 +249,7 @@
         "message": "Karma Ön eki ile Sorgula"
     },
     "whatQueryByHashPrefix": {
-        "message": "Video Kimliğini kullanarak sunucudan kısımları talep etmek yerine, Video Kimliğinin karmasının ilk 4 karakterini gönderir. Bu sunucu, benzer karmalara sahip tüm videolar için verileri geri gönderir."
+        "message": "Video kimliğini kullanarak sunucudan kısımları istemek yerine, video kimliğinin karmasının ilk 4 karakteri gönderilir. Sunucu, benzer karmalara sahip tüm videoların verilerini döndürür."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Gönderim izni olmasa bile gönderim menüsünde kategorileri gösterme"
@@ -279,7 +285,7 @@
         "message": "Tüm Soluk Atlama Bildirimleri"
     },
     "longDescription": {
-        "message": "SponsorBlock, sponsorları, giriş ve bitiş kısımlarını, abonelik hatırlatıcılarını ve YouTube videolarının diğer can sıkıcı kısımlarını atlamanıza olanak tanır. SponsorBlock, herkesin sponsorlu kısımları ve YouTube videolarının diğer kısımlarının başlangıç ve bitiş zamanlarını göndermesine izin veren kitle kaynaklı bir tarayıcı uzantısıdır. Bir kişi bu bilgiyi gönderdikten sonra, bu uzantıya sahip diğer herkes sponsorlu kısımları hemen atlayacaktır. Müzik videolarının müzik dışı bölümlerini de atlayabilirsiniz.",
+        "message": "SponsorBlock; YouTube videolarındaki sponsorları, girişleri, çıkışları, abonelik hatırlatmalarını ve diğer can sıkıcı bölümleri atlamanızı sağlar. SponsorBlock, kullanıcıların YouTube videolarındaki sponsorlu ve diğer bölümlerin başlangıç ve bitiş zamanlarını gönderebildiği, topluluk katkılarıyla çalışan bir tarayıcı uzantısıdır. Bir kullanıcı bu bilgileri gönderdiğinde, uzantıyı kullanan diğer kişiler ilgili sponsorlu bölümü otomatik olarak atlayabilir. Müzik videolarındaki müzik dışı bölümleri de atlayabilirsiniz.",
         "description": "Full description of the extension on the store pages."
     },
     "website": {
@@ -349,9 +355,6 @@
     "keybindDescription": {
         "message": "Kullanmak istediğiniz tuşu yazın ve kombine etmek istediğiniz tuşları seçin."
     },
-    "0": {
-        "message": "Bağlantı zaman aşımına uğradı. İnternet bağlantınızı kontrol ediniz. Eğer internetiniz çalışıyor ise, büyük ihtimalle sunucuya erişilemiyor veya sunucuya aşırı yüklenilmiş olabilir."
-    },
     "disableSkipping": {
         "message": "Atlama etkin"
     },
@@ -361,9 +364,6 @@
     "yourWork": {
         "message": "Çalışmalarınız",
         "description": "Used to describe the section that will show you the statistics from your submissions."
-    },
-    "502": {
-        "message": "Sunucuya aşırı yüklenilmiş gibi gözüküyor. Birazdan tekrar deneyin."
     },
     "errorCode": {
         "message": "Sunucu {code} durum kodu dönütünü verdi.",
@@ -410,10 +410,10 @@
         "description": "Example: Voted on Sponsor"
     },
     "disableAutoSkip": {
-        "message": "Otomatik Atlamayı Devredışı Bırak"
+        "message": "Otomatik Atlamayı Devre Dışı Bırak"
     },
     "enableAutoSkip": {
-        "message": "Otomatik Atlamayı Devreye Sok"
+        "message": "Otomatik Atlamayı Etkinleştir"
     },
     "audioNotification": {
         "message": "Atlamada Sesli Bildirim"
@@ -422,10 +422,10 @@
         "message": "Atlama sırasında sesli bildirim, bir kısım atlandığında bir ses çıkarır. Devre dışı bırakılırsa (veya otomatik atlama devre dışı bırakılırsa), ses çalınmaz."
     },
     "showTimeWithSkips": {
-        "message": "Atlanan Kısımları Silinmiş Süreyi Göster"
+        "message": "Atlanan kısımlar çıkarıldığında kalan süreyi göster"
     },
     "showTimeWithSkipsDescription": {
-        "message": "Bu süre, video ilerleme çubuğunun altındaki geçerli zamanın yanında parantez içinde görüntülenir. Bu, videodaki kısımların silinmiş toplam video süresini gösterir. Bu, yalnızca \"Video İlerleme Çubuğunda Göster\" olarak işaretlenen kısımları içerir."
+        "message": "Bu süre, ilerleme çubuğunun altındaki geçerli zamanın yanında parantez içinde gösterilir. Atlanan kısımların toplam süresini belirtir. Yalnızca \"İlerleme Çubuğunda Göster\" olarak işaretlenen kısımlar hesaba katılır."
     },
     "youHaveSkipped": {
         "message": "Şu kadar kısım atladınız: "
@@ -485,16 +485,16 @@
         "message": "3. Taraf İstemci Örneği Ekle"
     },
     "addInvidiousInstanceDescription": {
-        "message": "Özel bir örnek ekle. Buraya sadece alan adı yazılmalıdır. Örnek: invidious.ajay.app"
+        "message": "Özel bir sunucu örneği ekleyin. Yalnızca alan adını yazın. Örnek: invidious.ajay.app"
     },
     "add": {
         "message": "Ekle"
     },
     "addInvidiousInstanceError": {
-        "message": "Bu geçersiz bir alan adı. Bu SADECE alan adı kısmını içermelidir. Örnek: invidious.ajay.app"
+        "message": "Geçersiz alan adı. Yalnızca alan adı bölümünü yazın. Örnek: invidious.ajay.app"
     },
     "resetInvidiousInstance": {
-        "message": "Invidious Oluşum Listesini Sıfırla"
+        "message": "Invidious Sunucu Listesini Sıfırla"
     },
     "resetInvidiousInstanceAlert": {
         "message": "Invidious Oluşum listesini sıfırlamak üzeresiniz"
@@ -512,13 +512,13 @@
         "message": "Ayarlanan değerden daha kısa kısımlar atlanmayacak veya oynatıcıda gösterilmeyecektir."
     },
     "enableManualSkipOnFullVideo": {
-        "message": "Bütün video etiketi mevcut olduğunda manuel atlama özelliğini kullanın"
+        "message": "Tüm video etiketi bulunduğunda elle atlamayı kullan"
     },
     "whatManualSkipOnFullVideo": {
-        "message": "Video boyunca sponsorlu veya kendi reklamını yapıyorsa videoyu kesintisiz izlemek isteyenler için."
+        "message": "Video tamamen sponsorluysa veya kendi tanıtımını içeriyorsa videoyu kesintiye uğramadan izlemek isteyenler içindir."
     },
     "skipNoticeDuration": {
-        "message": "Atlandı uyarısı süresi (saniye cinsinden):"
+        "message": "Atlama bildiriminin süresi (saniye):"
     },
     "skipNoticeDurationDescription": {
         "message": "Bir kısım atlandığında ekranda atlandı uyarısı bu süre kadar gösterilir. Atlama elle gerçekleştiğinde bu uyarı daha uzun sürebilir."
@@ -527,7 +527,7 @@
         "message": "Sıradaki öneri belirlediğiniz minimum süre ayarından daha kısa. Bu zaten yollandığı ve bu ayardan dolayı yok sayıldığı anlamına gelebilir. Göndermek istediğinizden emin misiniz?"
     },
     "liveOrPremiere": {
-        "message": "Bir canlı yayın veya ön gösterim sırasında segment gönderilemez. Yayının bitmesini bekleyin, sonra sayfayı tazeleyip kısımların geçerli olduğunu kontrol edin."
+        "message": "Canlı yayın veya ilk gösterim devam ederken gönderim yapılamaz. Yayının bitmesini bekleyin, ardından sayfayı yenileyin ve kısımların hâlâ geçerli olduğunu kontrol edin."
     },
     "showUploadButton": {
         "message": "Karşıya Yükleme Butonunu Göster"
@@ -536,7 +536,7 @@
         "message": "SponsorBlock Sunucu Adresi"
     },
     "customServerAddressDescription": {
-        "message": "SponsorBlock'un sunucu ile iletişimi sağlamak için kullandığı adres.\nKendi sunucu kopyanız olmadığı sürece bu değiştirilmemelidir."
+        "message": "SponsorBlock'un sunucuya istek göndermek için kullandığı adres.\nKendi sunucu örneğinizi kullanmıyorsanız bu adresi değiştirmeyin."
     },
     "dataFetchingServerAddress": {
         "message": "Veri Alınan Sunucu Adresi"
@@ -554,7 +554,7 @@
         "message": "Sıfırla"
     },
     "customAddressError": {
-        "message": "Bu adres doğru formatta değil. Başında http:// veya https:// olduğundan ve sonda / işareti olmadığından emin olun."
+        "message": "Adresin biçimi hatalı. Başında http:// veya https:// bulunduğundan ve sonunda / işareti olmadığından emin olun."
     },
     "areYouSureReset": {
         "message": "Bunu sıfırlamak istediğinize emin misiniz?"
@@ -566,7 +566,7 @@
         "message": "Bütün Ayarlarını İçe/Dışa Aktar"
     },
     "exportOtherData": {
-        "message": "Diğer tüm veriyi içe/dışa aktar"
+        "message": "Diğer Tüm Verileri İçe/Dışa Aktar"
     },
     "exportOptionsCopy": {
         "message": "Düzenle/kopyala"
@@ -578,13 +578,13 @@
         "message": "Dosyadan yükle"
     },
     "whatExportOptions": {
-        "message": "Bu, JSON'daki tüm yapılandırmanızdır; buna Özel Kullanıcı Kimliğiniz de dahildir. Bu yüzden bunu paylaşırken dikkatli olun."
+        "message": "Bu JSON, tüm yapılandırmanızı içerir. Özel Kullanıcı Kimliğiniz de buna dahildir; bu nedenle paylaşırken dikkatli olun."
     },
     "setOptions": {
         "message": "Seçenekleri Ayarla"
     },
     "exportOptionsWarning": {
-        "message": "Uyarı: Ayarları değiştirmek kalıcıdır ve yüklemenizi bozabilir. Bunu yapmak istediğinizden emin misiniz? Eskisini yenilediğinizden emin olun."
+        "message": "Uyarı: Ayarları değiştirmek kalıcıdır ve eklentinin kurulumunu bozabilir. Devam etmek istediğinizden emin misiniz? Her ihtimale karşı mevcut ayarlarınızı yedekleyin."
     },
     "incorrectlyFormattedOptions": {
         "message": "Bu JSON doğru formatlanmamış. Ayarlarınız değiştirilmedi."
@@ -649,7 +649,7 @@
         "message": "Sponsor"
     },
     "category_sponsor_description": {
-        "message": "Ücretli tanıtım, ücretli yönlendirmeler ve doğrudan reklamlar. Kendini pazarlayan veya beğendiği içerik üreticilerine/sitelere/ürünlere atıfta bulunanlar için değil."
+        "message": "Ücretli tanıtımlar, ücretli yönlendirmeler ve doğrudan reklamlar. Kendini tanıtma veya beğenilen kişi, kuruluş, web sitesi ya da ürünlere yönelik ücretsiz destek çağrıları bu kategoriye girmez."
     },
     "category_sponsor_guideline1": {
         "message": "Ücretli promosyonlar"
@@ -658,7 +658,7 @@
         "message": "Bağışlar veya özel ürünler için değil"
     },
     "category_selfpromo": {
-        "message": "Karşılıksız/Kendi Reklamı"
+        "message": "Ücretsiz/Kendi Kendini Tanıtma"
     },
     "category_selfpromo_description": {
         "message": "\"Sponsor\" seçeneğinden farkı para karşılığı olmaması veya kendi reklamını yapmasıdır. Buna kendi markalı ürünlerini satmak, bağış toplamak ve videoda işbirliği yaptığı kimselerden bahsetmek dahildir."
@@ -1305,7 +1305,7 @@
         "description": "Name of the Clickbait extension. The name refers to removing arrows from thumbnails"
     },
     "deArrowDescription": {
-        "message": "Başlıkları ve küçük resimleri açıklayıcı ve sansasyonel olmayacak şekilde topluluk kaynakları ile oluştur",
+        "message": "Topluluk katkılarıyla başlıkları ve küçük resimleri daha açıklayıcı, sansasyonellikten uzak hâle getirir.",
         "description": "Description of the Clickbait extension."
     },
     "chooseDescriptive": {
@@ -1382,7 +1382,7 @@
         "message": "İngilizce Olmayan Başlıkları Büyük Harflerle Yaz"
     },
     "onlyTitleCaseInEnglishDescription": {
-        "message": "Dil tanıma mükemmel değildir ve bazı başlıkları gerçeğinden başka diller olarak algılayabilir."
+        "message": "Dil algılama kusursuz değildir; bazı İngilizce başlıkları İngilizce olmayan başlıklar olarak algılayabilir."
     },
     "thumbnailFallbackOption": {
         "message": "Sunulan Küçük Resim Yoksa"
@@ -1746,7 +1746,7 @@
         "description": "Title singular part of message. Appears on the DeArrow popup to show how many titles and thumbnails have been replaced since install"
     },
     "dearrowStatsMessageTitlesPart": {
-        "message": "{titles} başlıklar ",
+        "message": "{titles} başlık ",
         "description": "Title plural part of message. Appears on the DeArrow popup to show how many titles and thumbnails have been replaced since install"
     },
     "dearrowStatsMessageThumbnailPart": {
