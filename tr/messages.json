@@ -640,7 +640,7 @@
         "description": "Used after something has been copied to the clipboard. Example: 'Copied!'"
     },
     "generic_guideline1": {
-        "message": "Geçiş cümlelerini de dahil edin"
+        "message": "Geçiş bölümlerini de dahil edin"
     },
     "generic_guideline2": {
         "message": "Hiçbir şey atlanmamış gibi devam eder"
@@ -658,7 +658,7 @@
         "message": "Bağışlar veya özel ürünler için değil"
     },
     "category_selfpromo": {
-        "message": "Ücretsiz tanıtım / Kendi kendini tanıtma"
+        "message": "Ücretli olmayan tanıtım / Öz tanıtım"
     },
     "category_selfpromo_description": {
         "message": "\"Sponsor\" seçeneğinden farkı para karşılığı olmaması veya kendi reklamını yapmasıdır. Buna kendi markalı ürünlerini satmak, bağış toplamak ve videoda işbirliği yaptığı kimselerden bahsetmek dahildir."
@@ -731,7 +731,7 @@
         "message": "Ön İzleme/Özet"
     },
     "category_preview_description": {
-        "message": "Bu videoda ileride neler olacağını veya serinin diğer videolarında neler yaşanacağını gösteren ve videonun ilerleyen bölümlerinde tüm bilgileri yeniden sunan kliplerden oluşur."
+        "message": "Bu videoda veya bir serinin diğer videolarında ileride neler olacağını gösteren; bilgilerin tamamının videonun ilerleyen bölümlerinde tekrarlandığı kliplerden oluşur."
     },
     "category_preview_guideline1": {
         "message": "Videonun devamında veya gelecekteki bir videoda görünecek klipler"
@@ -816,7 +816,7 @@
         "message": "Sponsor marka isimlerinden bahsetmekten sakının"
     },
     "category_chapter_guideline2": {
-        "message": "Genel bölümler için daha geniş kapsamlı bölüm başlıkları kullanın"
+        "message": "Genel kısımlar için daha uzun bölümler kullanın"
     },
     "category_chapter_guideline3": {
         "message": "Daha küçük bölümler daha büyük bölümlerin içine yerleştirilebilir"
