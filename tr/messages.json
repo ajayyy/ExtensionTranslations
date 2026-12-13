@@ -765,7 +765,7 @@
         "message": "Videonun ana içeriğini anlamak için gerekli olmayan, yalnızca geyik muhabbeti veya şakalardan oluşan sahneler. Bu, bağlam veya arka plan ayrıntılarını sağlayan kısımları içermemelidir. Bu, \"eğlence\" havasında olmadığınız zamanlar için tasarlanmış çok agresif bir kategoridir."
     },
     "category_filler_short": {
-        "message": "Konu dışı sohbetler"
+        "message": "Konudan sapmalar"
     },
     "category_filler_guideline1": {
         "message": "Geyik muhabbeti veya şakalar"
