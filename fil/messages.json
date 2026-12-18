@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Sigurado ka bang gusto mong tanggalin ito?  \n\n"
     },
-    "Unknown": {
-        "message": "May error na nagkaroon sa pagsusumite sa iyong sponsor times, subukang muli mamaya."
-    },
     "sponsorFound": {
         "message": "May mga segments sa database para sa video na ito!"
     },
@@ -947,8 +944,8 @@
         "message": "manu-manong itinago"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Hindi pa na-load ang Channel ID. Kung gumagamit ka ng naka-embed na video, subukang gamitin ang homepage ng YouTube sa halip. Maaari rin itong sanhi ng mga pagbabago sa layout ng YouTube, kung sa tingin mo ay ganoon, mag-iwan ng komento rito:"
+        "message": "Hindi pa na-load ang Channel ID. Kung gumagamit ka ng naka-embed na video, subukang gamitin ang homepage ng YouTube sa halip. Maaari rin itong sanhi ng mga pagbabago sa layout ng YouTube, kung sa tingin mo ay ganoon, mag-iwan ng komento rito:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Binawi ng browser ang pahintulot na kinakailangan upang gumana sa Invidious at iba pang 3rd-party na site. Mangyaring i-click ang button sa ibaba upang muling i-activate ang pahintulot na ito."
