@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Hlasovať pre tento príspevok"
     },
-    "reportButtonTitle": {
-        "message": "Nahlásiť"
-    },
     "reportButtonInfo": {
         "message": "Nahlásiť tento segment ako nesprávny."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Nikdy nezobrazovať"
-    },
-    "hitGoBack": {
-        "message": "Stlačte Nepreskočiť, aby ste sa vrátili na miesto pred preskočením."
     },
     "unskip": {
         "message": "Nepreskočiť"
@@ -107,9 +101,6 @@
     "voted": {
         "message": "Zahlasované!"
     },
-    "serverDown": {
-        "message": "Zdá sa, že server je nedostupný. Okamžite kontaktujte vývojára."
-    },
     "connectionError": {
         "message": "Došlo k chybe pripojenia.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -138,12 +129,6 @@
     "sortSegments": {
         "message": "Triedenie segmentov"
     },
-    "submitCheck": {
-        "message": "Naozaj to chcete odoslať?"
-    },
-    "voteOnTime": {
-        "message": "Hlasovať za segment"
-    },
     "Submissions": {
         "message": "Segmenty"
     },
@@ -163,9 +148,6 @@
     "popupHint": {
         "message": "Tip: V nastaveniach si môžete zmeniť klávesovú skratku pre odoslanie"
     },
-    "clearTimesButton": {
-        "message": "Vymazať časy"
-    },
     "Username": {
         "message": "Používateľské meno"
     },
@@ -183,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Zrušiť opakovanie kapitoly"
-    },
-    "hideThis": {
-        "message": "Skryť"
     },
     "collapseChapters": {
         "message": "Zbaliť vnútorné kapitoly"
@@ -235,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Uloží hlasovania proti zo súkromných/inkognito záložiek"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Dopyt podľa hash prefixu"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Namiesto dopytovania segmentov zo servera podľa videoID sa použijú prvé 4 znaky hashu videoID. Server odošle späť dáta za všetky videá s podobným hashom."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Zobraziť kategórie v odosielacom menu aj bez oprávnenia na odosielanie"
@@ -301,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Segment štart/stop",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Otvoriť menu pre odoslanie segmentov",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -405,12 +374,6 @@
     "voted_on": {
         "message": "Hlasované za {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Zakázať Automatické Preskočenie"
-    },
-    "enableAutoSkip": {
-        "message": "Povoliť Automatické Preskočenie"
     },
     "audioNotification": {
         "message": "Zvuková notifikácia pri preskočení"
@@ -941,8 +904,8 @@
         "message": "ručne skryté"
     },
     "channelDataNotFound": {
-        "message": "ID kanála sa ešte nenačítalo. Ak pozeráte video vložené na stránke, skúste ísť radšej priamo na YouTube. Problém mohli spôsobiť zmeny na YouTube. Ak je tomu tak, zanechajte komentár:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID kanála sa ešte nenačítalo. Ak pozeráte video vložené na stránke, skúste ísť radšej priamo na YouTube. Problém mohli spôsobiť zmeny na YouTube. Ak je tomu tak, zanechajte komentár:"
     },
     "invidiousPermissionRefresh": {
         "message": "Prehliadač odmietol oprávnenia potrebné pre Invidious a iné stránky 3. strany. Pre opätovnú aktiváciu oprávnení kliknite na tlačidlo nižšie."
@@ -1073,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Vždy keď preskočíte segment, tak dostanete oznam. Ak sa vám nepozdáva načasovanie, môžete o tom zahlasovať palcom dole! Zahlasovať tiež môžete vo vyskakovacom okne."
-    },
-    "Submitting": {
-        "message": "Odosielam"
     },
     "helpPageSubmitting1": {
         "message": "Segment môžete pridať kliknutím na logo SponsorBlocku v prehrávači videa."
