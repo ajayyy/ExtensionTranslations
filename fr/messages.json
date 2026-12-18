@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Voter pour cette soumission"
     },
-    "reportButtonTitle": {
-        "message": "Signaler"
-    },
     "reportButtonInfo": {
         "message": "Signaler cette contribution comme étant incorrecte."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Ne plus montrer"
-    },
-    "hitGoBack": {
-        "message": "Cliquez sur revenir en arrière pour revenir avant le saut du segment commercial."
     },
     "unskip": {
         "message": "Revenir en arrière"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "A voté !"
     },
-    "serverDown": {
-        "message": "Il semblerait que le serveur soit hors service. Contactez le développeur."
-    },
     "connectionError": {
         "message": "Une erreur de connexion est survenue.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Trier les segments"
     },
-    "submitCheck": {
-        "message": "Êtes-vous sûr de vouloir soumettre ces segments ?"
-    },
-    "voteOnTime": {
-        "message": "Voter pour un segment"
-    },
     "Submissions": {
         "message": "Contributions"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Astuce : Vous pouvez configurer les raccourcis clavier qui aident à la contribution dans les options"
     },
-    "clearTimesButton": {
-        "message": "Supprimer les temps"
-    },
     "Username": {
         "message": "Pseudo"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Ne plus lire le chapitre en boucle"
-    },
-    "hideThis": {
-        "message": "Cacher"
     },
     "collapseChapters": {
         "message": "Réduire les sous-chapitres"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Stocker les votes contre envoyés dans les onglets de navigation privée"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Requête par préfixe du hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Plutôt que de récupérer depuis le serveur les segments à sauter à l'aide de l'identifiant de la vidéo, les 4 premiers caractères du hash de l'identifiant de la vidéo sont envoyés. Le serveur renverra les données pour toutes les vidéos ayant des hash similaires."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Afficher les catégories nécessitant une autorisation dans le menu Contribution"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Commencer/arrêter le segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Ouvrir le menu Contribution",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "A voté sur {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Désactiver le passage automatique"
-    },
-    "enableAutoSkip": {
-        "message": "Activer le passage automatique"
     },
     "audioNotification": {
         "message": "Notification audio lors du passage"
@@ -944,8 +907,8 @@
         "message": "masqué manuellement"
     },
     "channelDataNotFound": {
-        "message": "Le Channel ID n'est pas encore chargé. Si vous utilisez une vidéo intégrée, essayez plutôt d'utiliser la page d'accueil de YouTube. Le problème peut également être causé par des changements dans l'interface de YouTube, si vous pensez que c'est le cas, écrivez un commentaire ici :",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Le Channel ID n'est pas encore chargé. Si vous utilisez une vidéo intégrée, essayez plutôt d'utiliser la page d'accueil de YouTube. Le problème peut également être causé par des changements dans l'interface de YouTube, si vous pensez que c'est le cas, écrivez un commentaire ici :"
     },
     "invidiousPermissionRefresh": {
         "message": "Le navigateur a refusé l'autorisation nécessaire pour pouvoir fonctionner sur Invidious et d'autres sites tiers. Veuillez cliquer sur le bouton ci-dessous pour réactiver cette autorisation."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "À chaque fois que vous passez un segment, vous en êtes averti-e. Si le timing semble incorrect, vous pouvez voter contre le segment ! Vous pouvez également voter dans l'encart d'aperçu."
-    },
-    "Submitting": {
-        "message": "Envoi en cours"
     },
     "helpPageSubmitting1": {
         "message": "Il est possible de soumettre un nouveau segment en cliquant sur le logo SponsorBlock dans le lecteur vidéo."
