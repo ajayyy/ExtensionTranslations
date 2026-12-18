@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Vai tiešām vēlaties to notīrīt?\n\n"
     },
-    "Unknown": {
-        "message": "Radās kļūda, iesniedzot jūsu sponsoru laikus. Lūdzu, mēģiniet vēlāk vēlreiz."
-    },
     "sponsorFound": {
         "message": "Šim videoklipam datubāzē ir segmenti!"
     },
@@ -947,8 +944,8 @@
         "message": "manuāli paslēpts"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Kanāla ID vēl nav ielādēts. Ja izmantojat iegultu video, tā vietā mēģiniet izmantot YouTube sākumlapu. To var izraisīt arī YouTube izkārtojuma izmaiņas; ja tā domājat, atstājiet komentāru šeit:"
+        "message": "Kanāla ID vēl nav ielādēts. Ja izmantojat iegultu video, tā vietā mēģiniet izmantot YouTube sākumlapu. To var izraisīt arī YouTube izkārtojuma izmaiņas; ja tā domājat, atstājiet komentāru šeit:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Pārlūkprogramma ir atsaukusi atļauju, kas nepieciešama darbībai Invidious un citās trešo pušu vietnēs. Lūdzu, noklikšķiniet uz pogas zemāk, lai atkārtoti aktivizētu šo atļauju."
