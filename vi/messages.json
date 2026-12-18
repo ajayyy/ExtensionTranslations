@@ -80,9 +80,6 @@
     "clearThis": {
         "message": "Bạn có chắc chắn muốn xóa không?\n\n"
     },
-    "Unknown": {
-        "message": "Có lỗi xảy ra khi đăng đoạn quảng cáo tài trợ, xin vui lòng thử lại sau."
-    },
     "sponsorFound": {
         "message": "Video này có đoạn quảng cáo trong kho dữ liệu rồi!"
     },
@@ -99,10 +96,10 @@
         "message": "Huỷ tạo phân đoạn"
     },
     "noVideoID": {
-        "message": "Không tìm thấy video nào.\nNếu sai, hãy thử tải lại thẻ này."
+        "message": "Không tìm thấy video YouTube nào.\nNếu điều này sai, hãy tải lại thẻ này."
     },
     "refreshSegments": {
-        "message": "Làm mới segments"
+        "message": "Làm mới các phân đoạn"
     },
     "success": {
         "message": "Thành công!"
@@ -176,7 +173,7 @@
         "message": "Đặt tên người dùng"
     },
     "copyPublicID": {
-        "message": "Sao chép Public UserID"
+        "message": "Sao chép UserID Công khai"
     },
     "copySegmentID": {
         "message": "Sao chép ID phân đoạn"
@@ -204,7 +201,7 @@
         "message": "Hiển thị nút trên trình chạy video Youtube"
     },
     "hideButtonsDescription": {
-        "message": "Không hiển thị nút trên trình chạy video Youtube để đăng đoạn quảng cáo."
+        "message": "Việc này ẩn nút trên trình chạy video Youtube để đăng đoạn bỏ qua."
     },
     "showSkipButton": {
         "message": "Hiện nút Nhảy tới Điểm/Mốc thời gian quan trọng trên trình phát"
@@ -213,19 +210,19 @@
         "message": "Hiển thị nút thông tin trên trình chạy video Youtube"
     },
     "autoHideInfoButton": {
-        "message": "Tự động ẩn nút Info"
+        "message": "Tự động ẩn nút thông tin"
     },
     "showDeleteButton": {
         "message": "Hiển thị nút xóa trên trình chạy video Youtube"
     },
     "enableViewTracking": {
-        "message": "Bật tính năng theo dõi số quảng cáo được bỏ qua"
+        "message": "Bật tính năng theo dõi số phân đoạn được bỏ qua"
     },
     "whatViewTracking": {
-        "message": "Tính năng này theo dõi những đoạn quảng cáo bạn đã bỏ qua để cho người dùng khác biết những đoạn họ đăng đã giúp người khác đến mức nào. Tính năng này, cùng với tính năng bầu chọn, còn được dùng làm thước đo để đảm bảo spam không lọt vào kho dữ liệu. Tiện ích mở rộng này gửi tín hiệu đến máy chủ mỗi lần bạn bỏ qua một đoạn quảng cáo. Mong là đa phần mọi người không thay đổi cài đặt này để thông số người xem được chính xác nhất. :)"
+        "message": "Tính năng này theo dõi những phân đoạn bạn đã bỏ qua để cho người dùng khác biết những đoạn họ đăng đã giúp người khác đến mức nào và được dùng làm thước đo để đảm bảo spam không lọt vào cơ sở dữ liệu. Tiện ích mở rộng này gửi tín hiệu đến máy chủ mỗi lần bạn bỏ qua một đoạn quảng cáo. Mong là đa phần mọi người không thay đổi cài đặt này để thông số người xem được chính xác nhất. :)"
     },
     "enableViewTrackingInPrivate": {
-        "message": "Bật việc theo dõi số lượng người bỏ qua phân đoạn trong tab Riêng tư/Ẩn danh"
+        "message": "Bật việc theo dõi số lượng phân đoạn được bỏ qua trong tab Riêng tư/Ẩn danh"
     },
     "enableTrackDownvotes": {
         "message": "Lưu trữ phiếu phản đối phân đoạn"
@@ -279,7 +276,7 @@
         "message": "Thông báo bỏ qua mờ cho tất cả các phân đoạn"
     },
     "longDescription": {
-        "message": "SponsorBlock giúp bạn bỏ qua quảng cáo từ nhà tài trợ, đoạn giới thiệu, đoạn kết, lời nhắc đăng ký kênh, và những phần khó chịu khác trong các video Youtube. SponsorBlock là một tiện ích mở rộng cho trình duyệt, cho phép tất cả người dùng đăng thời điểm bắt đầu và kết thúc của những đoạn quảng cáo từ nhà tài trợ và các đoạn khác trong video Youtube. Sau khi một người đăng thông tin này lên, tất cả mọi người dùng tiện ích mở rộng này sẽ bỏ qua đoạn quảng cáo đó. Bạn cũng có thể bỏ qua phần không có nhạc trong những video âm nhạc.",
+        "message": "SponsorBlock giúp bạn bỏ qua quảng cáo từ nhà tài trợ, đoạn giới thiệu, đoạn kết, lời nhắc đăng ký kênh, và những phần khó chịu khác trong các video YouTube. SponsorBlock là một tiện ích mở rộng được cộng đồng đóng góp, cho phép tất cả người dùng đăng thời điểm bắt đầu và kết thúc của những đoạn quảng cáo từ nhà tài trợ và các đoạn khác trong video YouTube. Sau khi một người đăng thông tin này lên, tất cả mọi người dùng tiện ích mở rộng này sẽ bỏ qua đoạn quảng cáo đó. Bạn cũng có thể bỏ qua phần không có nhạc trong những video âm nhạc.",
         "description": "Full description of the extension on the store pages."
     },
     "website": {
@@ -877,7 +874,7 @@
         "description": "Referring to submissions that have not been sent to the server yet."
     },
     "seekBarColor": {
-        "message": "Màu của thanh tìm kiếm"
+        "message": "Màu của thanh tua"
     },
     "category": {
         "message": "Thể loại"
@@ -944,8 +941,8 @@
         "message": "ẩn thủ công"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Không xác định được ID kênh. Nếu bạn đang xem video này trên 1 trang web thứ 3, hãy mở lại video này trên trang chủ Youtube rồi thử lại. Điều này cũng có thể do những thay đổi trong mã nguồn trang web YouTube, nếu bạn nghĩ vậy, hãy bình luận tại đây:"
+        "message": "Không xác định được ID kênh. Nếu bạn đang xem video này trên 1 trang web thứ 3, hãy mở lại video này trên trang chủ Youtube rồi thử lại. Điều này cũng có thể do những thay đổi trong mã nguồn trang web YouTube, nếu bạn nghĩ vậy, hãy bình luận tại đây:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Trình duyệt đã thu hồi quyền cần thiết để hoạt động trên Invidious và các trang web bên thứ ba khác. Vui lòng nhấp vào nút bên dưới để kích hoạt lại quyền này."
