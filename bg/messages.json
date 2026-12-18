@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Наистина ли искате да изчистите това?\n\n"
     },
-    "Unknown": {
-        "message": "Възникна грешка при подаването на вашите времена на спонсорства, моля, опитайте отново по-късно."
-    },
     "sponsorFound": {
         "message": "Този видеоклип има сегменти в базата данни!"
     },
@@ -947,8 +944,8 @@
         "message": "ръчно скрито"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ID на канала все още не е зареден. Ако използвате вграден видеоклип, опитайте вместо това да използвате началната страница на YouTube. Това може да бъде причинено и от промени в оформлението на YouTube, ако мислите така, направете коментар тук:"
+        "message": "ID на канала все още не е зареден. Ако използвате вграден видеоклип, опитайте вместо това да използвате началната страница на YouTube. Това може да бъде причинено и от промени в оформлението на YouTube, ако мислите така, направете коментар тук:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Браузърът е отменил разрешението, необходимо за функциониране на Invidious и други сайтове на трети страни. Моля, щракнете върху бутона по-долу, за да активирате отново това разрешение."
@@ -1833,6 +1830,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Можете да го активирате, като отидете в about:config и зададете стойността на \"webextensions.storage.sync.enabled\" и \"webextensions.storage.sync.kinto\" на true."
+    },
+    "storageFull": {
+        "message": "Изглежда, че мястото за съхранение на разширението е заето. Моля, уверете се, че имате достатъчно свободно място на основния системния диск, експортирайте настройките си в опциите на разширението (ако е възможно) и преинсталирайте разширението. Свържете се с нас в Discord, ако проблемът продължава."
     },
     "previewSegmentRequired": {
         "message": "Моля, прегледайте сегментите си, преди да ги изпратите. Можете да направите това, като кликнете върху бутона за преглед или като използвате следния пряк път:",
