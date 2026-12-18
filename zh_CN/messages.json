@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "为这个提交点赞"
     },
-    "reportButtonTitle": {
-        "message": "报告"
-    },
     "reportButtonInfo": {
         "message": "报告此提交不正确。"
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "不再显示"
-    },
-    "hitGoBack": {
-        "message": "点击取消跳过以回到您原来的样子。"
     },
     "unskip": {
         "message": "取消跳过"
@@ -107,9 +101,6 @@
     "voted": {
         "message": "已投票！"
     },
-    "serverDown": {
-        "message": "服务器似乎已宕机。请立即联系开发者。"
-    },
     "connectionError": {
         "message": "发生了连接错误。",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -138,12 +129,6 @@
     "sortSegments": {
         "message": "排序片段"
     },
-    "submitCheck": {
-        "message": "您确定要提交它吗？"
-    },
-    "voteOnTime": {
-        "message": "对片段投票"
-    },
     "Submissions": {
         "message": "提交数"
     },
@@ -163,9 +148,6 @@
     "popupHint": {
         "message": "提示：您可以在选项中为提交动作绑定按键"
     },
-    "clearTimesButton": {
-        "message": "清除时间"
-    },
     "Username": {
         "message": "用户名"
     },
@@ -183,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "取消章节循环"
-    },
-    "hideThis": {
-        "message": "隐藏它"
     },
     "collapseChapters": {
         "message": "收起内部章节"
@@ -235,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "在私人/隐身标签页中保存片段差评数"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "按哈希前缀查询"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "使用视频 ID 哈希值的前 4 个字符而非整个视频 ID 向服务器查询片段。服务器将返回所有具有类似哈希值的视频数据。"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "在提交菜单中显示类别，即使没有提交权限"
@@ -301,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "开始/停止片段",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "打开提交菜单",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -405,12 +374,6 @@
     "voted_on": {
         "message": "已投票 {0}个片段",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "禁用自动跳过"
-    },
-    "enableAutoSkip": {
-        "message": "启用自动跳过"
     },
     "audioNotification": {
         "message": "跳过时音频通知"
@@ -941,8 +904,8 @@
         "message": "手动隐藏"
     },
     "channelDataNotFound": {
-        "message": "未检测到频道 ID。如果您正在使用嵌入式视频播放器，请转到 YouTube 网站观看。也可能是 YouTube 更改了页面布局，如果您认为是此问题，请在此评论：",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "未检测到频道 ID。如果您正在使用嵌入式视频播放器，请转到 YouTube 网站观看。也可能是 YouTube 更改了页面布局，如果您认为是此问题，请在此评论："
     },
     "invidiousPermissionRefresh": {
         "message": "浏览器已撤销在 Invidious 及其他第三方网站运行所需的权限。请点击下方按钮重新激活权限。"
@@ -1073,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "当跳过片段时，您会收到提醒。如果时间不对，请点击差评！您也可以在插件弹窗中投票。"
-    },
-    "Submitting": {
-        "message": "提交中"
     },
     "helpPageSubmitting1": {
         "message": "可以通过点击视频播放器中的 SponsorBlock 图标进行提交。"
