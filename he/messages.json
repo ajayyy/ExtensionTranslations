@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "הצבע לדיווח הזה"
     },
-    "reportButtonTitle": {
-        "message": "דווח"
-    },
     "reportButtonInfo": {
         "message": "דווח על הגשה זו כלא נכונה."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "אל תציג אף פעם"
-    },
-    "hitGoBack": {
-        "message": "לחץ על כפתור בטל דילוג כדי לחזור למקום שממנו הגעת."
     },
     "unskip": {
         "message": "דלג אחורה"
@@ -107,9 +101,6 @@
     "voted": {
         "message": "הצבעת!"
     },
-    "serverDown": {
-        "message": "נראה שהשרת נפל. צור קשר עם המפתח מיד."
-    },
     "connectionError": {
         "message": "אירעה שגיאת חיבור.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -138,12 +129,6 @@
     "sortSegments": {
         "message": "מיון מקטעים"
     },
-    "submitCheck": {
-        "message": "האם אתה בטוח שברצונך להגיש את זה?"
-    },
-    "voteOnTime": {
-        "message": "הצבע על מקטע"
-    },
     "Submissions": {
         "message": "הגשות"
     },
@@ -163,9 +148,6 @@
     "popupHint": {
         "message": "רמז: אתה יכול להגדיר קיצורים מהמקלדת דרך תפריט אפשרויות כדי להזין זמנים"
     },
-    "clearTimesButton": {
-        "message": "ניקוי זמנים"
-    },
     "Username": {
         "message": "שם משתמש"
     },
@@ -183,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "פתח פרק"
-    },
-    "hideThis": {
-        "message": "להסתיר את זה"
     },
     "Options": {
         "message": "אפשרויות"
@@ -228,12 +207,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "אחסן הצבעות נמוכות של פלחים בכרטיסיות פרטיות/גלישה בסתר"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "שאילתה לפי גיבוב"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "במקום לבקש מקטעים מהשרת לפי מזהה סרטון, נשלחים ארבעת התווים הראשונים של ה-hash של מזהה הסרטון. שרת זה ישלח בחזרה נתונים לכל הסרטונים עם hash מתאים."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "הצג קטגוריה בתפריט ההגשה גם ללא הרשאת הגשה"
@@ -294,10 +267,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "התחל/עצור מקטע",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "פתח תפריט הגשה",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -398,12 +367,6 @@
     "voted_on": {
         "message": "הצביעו על {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "השבתת דילוג אוטומטי"
-    },
-    "enableAutoSkip": {
-        "message": "הפעלת דילוג אוטומטי"
     },
     "audioNotification": {
         "message": "הודעת שמע בעת דילוג"
@@ -914,8 +877,8 @@
         "message": "מוסתר ידנית"
     },
     "channelDataNotFound": {
-        "message": "מזהה הערוץ עדיין לא נטען. אם אתה משתמש בסרטון מוטמע, נסה להשתמש בדף הבית של יוטיוב במקום זאת. זה יכול להיגרם גם כתוצאה משינויים בעיצוב יוטיוב, אם אתה חושב שזה אפשרי, השאר כאן תגובה:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "מזהה הערוץ עדיין לא נטען. אם אתה משתמש בסרטון מוטמע, נסה להשתמש בדף הבית של יוטיוב במקום זאת. זה יכול להיגרם גם כתוצאה משינויים בעיצוב יוטיוב, אם אתה חושב שזה אפשרי, השאר כאן תגובה:"
     },
     "invidiousPermissionRefresh": {
         "message": "הדפדפן ביטל את ההרשאה הדרושה לתפקוד באתרי אינדיבידואיים ואחרים של צד שלישי. אנא לחץ על הכפתור למטה כדי להפעיל מחדש הרשאה זו."
@@ -1040,9 +1003,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "בכל פעם שתדלג על קטע, תבחין. אם התזמון נראה לא נכון הצבעה על ידי לחיצה על הדיסלייק! אתה יכול גם להצביע בלייק."
-    },
-    "Submitting": {
-        "message": "שולח"
     },
     "helpPageCopyOfDatabase2": {
         "message": "קוד המקור זמין באופן חופשי ובחינם. אז, אפילו אם משהו יקרה לי, המקטעים שהגשתם לא יאבדו."
