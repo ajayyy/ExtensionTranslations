@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "ಈ ಸಲ್ಲಿಕೆಗೆ ಸಹಮತ ಹೆಚ್ಚಿಸಿ"
     },
-    "reportButtonTitle": {
-        "message": "ವರದಿಮಾಡಿ"
-    },
     "reportButtonInfo": {
         "message": "ಈ ಸಲ್ಲಿಕೆಯು ತಪ್ಪಾಗಿದೆಯೆಂದು ವರದಿ ಮಾಡಿ."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "ಎಂದಿಗೂ ತೋರಿಸಬೇಡಿ"
-    },
-    "hitGoBack": {
-        "message": "ಬಂದಲ್ಲಿಗೆ ಹಿಂತಿರುಗಲು ಅನ್-ಸ್ಕಿಪ್ ಒತ್ತಿರಿ."
     },
     "unskip": {
         "message": "ಅನ್-ಸ್ಕಿಪ್"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "ಮತ ಚಲಾಯಿಸಲಾಗಿದೆ!"
     },
-    "serverDown": {
-        "message": "ಸರ್ವರ್ ನೆಲಕಚ್ಚಿದಂತೆ ಭಾಸವಾಗುತ್ತಿದೆ. ತಕ್ಷಣ ಅಭಿವರ್ಧಕರನ್ನು ಸಂಪರ್ಕಿಸಿ."
-    },
     "connectionError": {
         "message": "ಸಂಪರ್ಕ ದೋಷ ಸಂಭವಿಸಿದೆ.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "ವಿಭಾಗಗಳನ್ನು ವಿಂಗಡಿಸಿ"
     },
-    "submitCheck": {
-        "message": "ನೀವು ಇದನ್ನು ಸಲ್ಲಿಸಲು ಖಚಿತಪಡಿಸುವಿರಾ?"
-    },
-    "voteOnTime": {
-        "message": "ವಿಭಾಗಕ್ಕೆ ಮತ ಚಲಾಯಿಸಿ"
-    },
     "Submissions": {
         "message": "ಸಲ್ಲಿಕೆಗಳು"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "ಸೂಚನೆ: ಆಯ್ಕೆಗಳಲ್ಲಿ ಸಲ್ಲಿಸಲು ಕೀಬೈಂಡ್‌ಗಳನ್ನು ಸೆಟ್ ಮಾಡಬಹುದು"
     },
-    "clearTimesButton": {
-        "message": "ಸಮಯಗಳನ್ನು ಅಳಿಸಿ"
-    },
     "Username": {
         "message": "ಬಳಕೆದಾರಹೆಸರು"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "ಅಧ್ಯಾಯ ಲೂಪ್ ತೆಗೆದುಹಾಕಿ"
-    },
-    "hideThis": {
-        "message": "ಇದನ್ನು ಮರೆಮಾಡಿ"
     },
     "collapseChapters": {
         "message": "ಒಳಗಿನ ಅಧ್ಯಾಯಗಳನ್ನು ಕುಗ್ಗಿಸಿ"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "ಖಾಸಗಿ/ಇನ್ಕಾಗ್ನಿಟೊ ಟ್ಯಾಬ್‌ಗಳಲ್ಲಿ ವಿಭಾಗ ಡೌನ್‌ವೋಟ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "ಹ್ಯಾಶ್ ಪ್ರಿಫಿಕ್ಸ್ ಮೂಲಕ ಪ್ರಶ್ನೆ"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "videoID ಬಳಸಿ ಸರ್ವರ್‌ನಿಂದ ವಿಭಾಗಗಳನ್ನು ವಿನಂತಿಸುವ ಬದಲು, videoID ಯ ಹ್ಯಾಶ್‌ನ ಮೊದಲ 4 ಅಕ್ಷರಗಳನ್ನು ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಈ ಸರ್ವರ್ ಹೋಲುವ ಹ್ಯಾಶ್‌ಗಳಿರುವ ಎಲ್ಲಾ ವೀಡಿಯೊಗಳಿಗೆ ಡೇಟಾವನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತದೆ."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "ಸಲ್ಲಿಕೆ ಅನುಮತಿ ಇಲ್ಲದಿದ್ದರೂ ಸಲ್ಲಿಕೆ ಮೆನುವಿನಲ್ಲಿ ವರ್ಗಗಳನ್ನು ತೋರಿಸಿ"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "ವಿಭಾಗ ಪ್ರಾರಂಭ/ನಿಲ್ಲಿಸಿ",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "ಸಲ್ಲಿಕೆ ಮೆನು ತೆರೆಯಿರಿ",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0} ಮತ ಚಲಾಯಿಸಲಾಗಿದೆ",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "ಆಟೋಸ್ಕಿಪ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
-    },
-    "enableAutoSkip": {
-        "message": "ಆಟೋಸ್ಕಿಪ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
     },
     "audioNotification": {
         "message": "ಸ್ಕಿಪ್‌ ಮಾಡಿದಾಗ ಆಡಿಯೊ ಅಧಿಸೂಚನೆ ನೀಡಿ"
@@ -944,8 +907,8 @@
         "message": "ಕೈಯಿಂದ ಮರೆಮಾಡಲಾಗಿದೆ"
     },
     "channelDataNotFound": {
-        "message": "ಚಾನೆಲ್ ID ಇನ್ನೂ ಲೋಡ್ ಆಗಿಲ್ಲ. ನೀವು ಎಂಬೆಡ್ ಮಾಡಿದ ವೀಡಿಯೊ ಬಳಸುತ್ತಿದ್ದರೆ, ಬದಲಾಗಿ YouTube ಮುಖಪುಟ ಬಳಸಿ. ಇದು YouTube ಲೇಔಟ್‌ನಲ್ಲಿನ ಬದಲಾವಣೆಗಳಿಂದಲೂ ಆಗಿರಬಹುದು, ಹಾಗಿದ್ದರೆ ಇಲ್ಲಿ ಕಾಮೆಂಟ್ ಮಾಡಿ:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ಚಾನೆಲ್ ID ಇನ್ನೂ ಲೋಡ್ ಆಗಿಲ್ಲ. ನೀವು ಎಂಬೆಡ್ ಮಾಡಿದ ವೀಡಿಯೊ ಬಳಸುತ್ತಿದ್ದರೆ, ಬದಲಾಗಿ YouTube ಮುಖಪುಟ ಬಳಸಿ. ಇದು YouTube ಲೇಔಟ್‌ನಲ್ಲಿನ ಬದಲಾವಣೆಗಳಿಂದಲೂ ಆಗಿರಬಹುದು, ಹಾಗಿದ್ದರೆ ಇಲ್ಲಿ ಕಾಮೆಂಟ್ ಮಾಡಿ:"
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious ಮತ್ತು ಇತರ ತೃತೀಯ ಪಕ್ಷದ ಸೈಟ್‌ಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡಲು ಅಗತ್ಯವಿರುವ ಅನುಮತಿಯನ್ನು ಬ್ರೌಸರ್ ಹಿಂಪಡೆದಿದೆ. ಈ ಅನುಮತಿಯನ್ನು ಮತ್ತೆ ಸಕ್ರಿಯಗೊಳಿಸಲು ಕೆಳಗಿನ ಬಟನ್ ಕ್ಲಿಕ್ ಮಾಡಿ."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "ನೀವು ವಿಭಾಗವನ್ನು ಸ್ಕಿಪ್ ಮಾಡಿದಾಗಲೆಲ್ಲ ಸೂಚನೆ ಸಿಗುತ್ತದೆ. ಸಮಯ ತಪ್ಪಿದಂತೆ ಕಂಡರೆ ಡೌನ್‌ವೋಟ್ ಕ್ಲಿಕ್ ಮಾಡಿ ಡೌನ್‌ವೋಟ್ ಮಾಡಿ! ಪಾಪ್‌ಅಪ್‌ನಲ್ಲೂ ಮತ ಹಾಕಬಹುದು."
-    },
-    "Submitting": {
-        "message": "ಸಲ್ಲಿಸುವುದು"
     },
     "helpPageSubmitting1": {
         "message": "ವೀಡಿಯೊ ಪ್ಲೇಯರ್‌ನಲ್ಲಿರುವ SponsorBlock ಲೋಗೋ ಕ್ಲಿಕ್ ಮಾಡಿ ಸಲ್ಲಿಸಬಹುದು."
