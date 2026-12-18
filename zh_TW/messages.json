@@ -35,9 +35,6 @@
     "upvoteButtonInfo": {
         "message": "為這個提交按讚"
     },
-    "reportButtonTitle": {
-        "message": "檢舉"
-    },
     "reportButtonInfo": {
         "message": "將這個提交檢舉為不正確"
     },
@@ -49,9 +46,6 @@
     },
     "Hide": {
         "message": "永不顯示"
-    },
-    "hitGoBack": {
-        "message": "點擊取消跳過來回到您原本的位置"
     },
     "unskip": {
         "message": "取消跳過"
@@ -101,9 +95,6 @@
     "voted": {
         "message": "已投票！"
     },
-    "serverDown": {
-        "message": "看起來伺服器已離線。立即聯繫開發者"
-    },
     "connectionError": {
         "message": "發生連線錯誤。",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -132,12 +123,6 @@
     "sortSegments": {
         "message": "排序片段"
     },
-    "submitCheck": {
-        "message": "您確定要提交這個嗎？"
-    },
-    "voteOnTime": {
-        "message": "為分段投票"
-    },
     "Submissions": {
         "message": "提交數"
     },
@@ -157,9 +142,6 @@
     "popupHint": {
         "message": "小提醒：您可以為提交在設定裡綁定一個按鍵"
     },
-    "clearTimesButton": {
-        "message": "清除時間"
-    },
     "Username": {
         "message": "使用者名稱"
     },
@@ -174,9 +156,6 @@
     },
     "unloopChapter": {
         "message": "停止循環章節"
-    },
-    "hideThis": {
-        "message": "隱藏這"
     },
     "Options": {
         "message": "選項"
@@ -219,12 +198,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "在私密/無痕模式中儲存片段倒讚數"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "使用雜湊前綴查詢"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "與其使用影片 ID 來查詢片段，這會使用影片 ID 的雜湊前4碼來查詢。伺服器會送回所有有類似雜湊的影片片段資料"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "即使沒有提交權限，仍在提交選單中顯示類別"
@@ -285,10 +258,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "開始/停止片段",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "開啟提交選單",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -389,12 +358,6 @@
     "voted_on": {
         "message": "已對{0}投票",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "停用自動跳過"
-    },
-    "enableAutoSkip": {
-        "message": "啟用自動跳過"
     },
     "audioNotification": {
         "message": "跳過時發出聲響"
@@ -889,8 +852,8 @@
         "message": "手動隱藏"
     },
     "channelDataNotFound": {
-        "message": "未偵測到頻道ID，如果您正在使用嵌入式YouTube播放器，請移至YouTube網站上觀看本影片。此問題亦有可能是由於YouTube改變了系統架構，如果你認為這是造成此問題的原因，請留言告訴我們：",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "未偵測到頻道ID，如果您正在使用嵌入式YouTube播放器，請移至YouTube網站上觀看本影片。此問題亦有可能是由於YouTube改變了系統架構，如果你認為這是造成此問題的原因，請留言告訴我們："
     },
     "invidiousPermissionRefresh": {
         "message": "瀏覽器已收回 Invidious 和其他第三方網站運作所需的權限。請點選下方的按鈕重新啟用此權限。"
@@ -1012,9 +975,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "每當您跳過片段時，都會收到通知。如果時間似乎不正確，請點選倒讚按鈕投票！您也可以在彈出式視窗中投票。"
-    },
-    "Submitting": {
-        "message": "正在提交"
     },
     "helpPageCopyOfDatabase2": {
         "message": "原始碼是公開的。因此，即使作者發生任何狀況，您的提交內容也不會遺失。"
