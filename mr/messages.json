@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "तुम्हाला हे साफ करायचे आहे याची खात्री आहे का?\n\n"
     },
-    "Unknown": {
-        "message": "तुमचे प्रायोजक वेळा सबमिट करताना त्रुटी आली, कृपया नंतर पुन्हा प्रयत्न करा."
-    },
     "sponsorFound": {
         "message": "या व्हिडिओमध्ये डेटाबेसमध्ये विभाग आहेत!"
     },
@@ -947,8 +944,8 @@
         "message": "मॅन्युअली लपवले"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "चॅनल ID अजून लोड झालेले नाही. तुम्ही एम्बेडेड व्हिडिओ वापरत असल्यास, त्याऐवजी YouTube मुख्यपृष्ठ वापरून पहा. हे YouTube लेआउटमधील बदलांमुळे देखील होऊ शकते, असे वाटल्यास, येथे टिप्पणी करा:"
+        "message": "चॅनल ID अजून लोड झालेले नाही. तुम्ही एम्बेडेड व्हिडिओ वापरत असल्यास, त्याऐवजी YouTube मुख्यपृष्ठ वापरून पहा. हे YouTube लेआउटमधील बदलांमुळे देखील होऊ शकते, असे वाटल्यास, येथे टिप्पणी करा:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "ब्राउझरने Invidious आणि इतर तृतीय-पक्ष साइट्सवर कार्य करण्यासाठी आवश्यक परवानगी रद्द केली आहे. कृपया ही परवानगी पुन्हा सक्रिय करण्यासाठी खालील बटणावर क्लिक करा."
