@@ -4,7 +4,7 @@
         "description": "Name of the extension."
     },
     "Description": {
-        "message": "Fjern reklamer, subscriber tiggeri og mere i youtube videoer. Rapporter reklamer på de videoer du ser for at spare folks tid.",
+        "message": "Spring over sponsorer, abonnementstiggeri og andet på YouTube-videoer. Rapportér sponsorer på videoer, du ser, for at spare andres tid.",
         "description": "Description of the extension."
     },
     "400": {
@@ -78,13 +78,10 @@
         "message": "Sat på pause"
     },
     "confirmMSG": {
-        "message": "For at redigere eller slette individuelle værdier, så skal du klikke på info knappen eller åbne udvidelses popupet ved at klikke på udvidelses ikonet i øverste højre hjørne."
+        "message": "For at redigere eller slette enkelte værdier skal du klikke på infoknappen eller åbne udvidelsens pop op-vindue ved at klikke på udvidelsesikonet i øverste højre hjørne."
     },
     "clearThis": {
         "message": "Er du sikker på, at du vil fjerne dette?\n\n"
-    },
-    "Unknown": {
-        "message": "Der skete en fejl da du prøvede at indsende dine reklame tider, prøv lige igen."
     },
     "sponsorFound": {
         "message": "Denne video har segmenter i databasen!"
@@ -947,8 +944,8 @@
         "message": "manuelt skjult"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Kanal-ID er ikke indlæst endnu. Hvis du bruger en integreret video, så prøv i stedet at bruge YouTube-hjemmesiden. Dette kunne også være forårsaget af ændringer i YouTube-layout. Hvis du mener det, så lav en kommentar her:"
+        "message": "Kanal-ID er ikke indlæst endnu. Hvis du bruger en integreret video, så prøv i stedet at bruge YouTube-hjemmesiden. Dette kunne også være forårsaget af ændringer i YouTube-layout. Hvis du mener det, så lav en kommentar her:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Browseren har ophævet tilladelserne til at fungere på Invidious eller andre tredjepartssider. Klik venligst på knappen nedenfor for at genaktivere denne tilladelse."
