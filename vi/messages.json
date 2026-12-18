@@ -499,9 +499,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Bạn đang sắp thiết lập lại danh sách phiên bản Invidious"
     },
-    "invidiousDisabledSafari": {
-        "message": "Hỗ trợ cho Invidious hiện không khả dụng trên Safari do một lỗi trên Safari. Khi Apple khắc phục lỗi này, tính năng sẽ được thêm trở lại."
-    },
     "currentInstances": {
         "message": "Các phiên bản hiện tại:"
     },
@@ -1833,9 +1830,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Bạn có thể bật tính năng này bằng cách vào about:config và đặt giá trị của webextensions.storage.sync.enabled cùng webextensions.storage.sync.kinto thành true."
-    },
-    "storageFull": {
-        "message": "Bộ nhớ tiện ích mở rộng đã đầy. Vui lòng xóa một số phân đoạn chưa gửi trong tùy chọn."
     },
     "previewSegmentRequired": {
         "message": "Vui lòng xem trước các phân đoạn của bạn trước khi gửi. Bạn có thể thực hiện việc này bằng cách nhấp vào nút xem trước hoặc sử dụng phím tắt sau:",
