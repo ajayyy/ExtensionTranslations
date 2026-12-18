@@ -489,9 +489,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Zresetujesz listę instancji Invidious"
     },
-    "invidiousDisabledSafari": {
-        "message": "Wsparcie dla Invidious jest niedostępne w Safari z powodu błędu Safari. Zostanie dodane z powrotem, gdy Apple naprawi błąd."
-    },
     "currentInstances": {
         "message": "Obecne instancje:"
     },
@@ -1793,9 +1790,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "DeArrow nie będzie działać bez zapisania ustawień."
-    },
-    "storageFull": {
-        "message": "Pamięć rozszerzenia jest przepełniona. Wyczyść nieprzesłane segmenty w ustawieniach, aby zwolnić miejsce."
     },
     "previewSegmentRequired": {
         "message": "Sprawdź segmenty przed przesłaniem. Można to zrobić korzystając z przycisku „Podgląd” lub z następującego skrótu:",
