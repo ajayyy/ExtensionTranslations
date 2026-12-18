@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "ನೀವು ಇದನ್ನು ತೆರವುಗೊಳಿಸಲು ಖಚಿತಪಡಿಸುವಿರಾ?\n\n"
     },
-    "Unknown": {
-        "message": "ನಿಮ್ಮ ಪ್ರಾಯೋಜಕ ಸಮಯವನ್ನು ಸಲ್ಲಿಸುವಲ್ಲಿ ದೋಷವಿದೆ, ದಯವಿಟ್ಟು ಅನಂತರ ಮರುಪ್ರಯತ್ನಿಸಿ."
-    },
     "sponsorFound": {
         "message": "ಈ ವೀಡಿಯೊ ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ವಿಭಾಗಗಳನ್ನು ಹೊಂದಿದೆ!"
     },
@@ -947,8 +944,8 @@
         "message": "ಕೈಯಿಂದ ಮರೆಮಾಡಲಾಗಿದೆ"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ಚಾನೆಲ್ ID ಇನ್ನೂ ಲೋಡ್ ಆಗಿಲ್ಲ. ನೀವು ಎಂಬೆಡ್ ಮಾಡಿದ ವೀಡಿಯೊ ಬಳಸುತ್ತಿದ್ದರೆ, ಬದಲಾಗಿ YouTube ಮುಖಪುಟ ಬಳಸಿ. ಇದು YouTube ಲೇಔಟ್‌ನಲ್ಲಿನ ಬದಲಾವಣೆಗಳಿಂದಲೂ ಆಗಿರಬಹುದು, ಹಾಗಿದ್ದರೆ ಇಲ್ಲಿ ಕಾಮೆಂಟ್ ಮಾಡಿ:"
+        "message": "ಚಾನೆಲ್ ID ಇನ್ನೂ ಲೋಡ್ ಆಗಿಲ್ಲ. ನೀವು ಎಂಬೆಡ್ ಮಾಡಿದ ವೀಡಿಯೊ ಬಳಸುತ್ತಿದ್ದರೆ, ಬದಲಾಗಿ YouTube ಮುಖಪುಟ ಬಳಸಿ. ಇದು YouTube ಲೇಔಟ್‌ನಲ್ಲಿನ ಬದಲಾವಣೆಗಳಿಂದಲೂ ಆಗಿರಬಹುದು, ಹಾಗಿದ್ದರೆ ಇಲ್ಲಿ ಕಾಮೆಂಟ್ ಮಾಡಿ:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious ಮತ್ತು ಇತರ ತೃತೀಯ ಪಕ್ಷದ ಸೈಟ್‌ಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡಲು ಅಗತ್ಯವಿರುವ ಅನುಮತಿಯನ್ನು ಬ್ರೌಸರ್ ಹಿಂಪಡೆದಿದೆ. ಈ ಅನುಮತಿಯನ್ನು ಮತ್ತೆ ಸಕ್ರಿಯಗೊಳಿಸಲು ಕೆಳಗಿನ ಬಟನ್ ಕ್ಲಿಕ್ ಮಾಡಿ."
