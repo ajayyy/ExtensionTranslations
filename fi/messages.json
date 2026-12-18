@@ -502,9 +502,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Olet nollaamassa Invidious-instanssien listan"
     },
-    "invidiousDisabledSafari": {
-        "message": "Invidious-tuki ei ole tällä hetkellä käytettävissä Safarissa siinä olevan vian takia. Tuki palautetaan Applen korjattua vian."
-    },
     "currentInstances": {
         "message": "Nykyiset instanssit:"
     },
@@ -1832,9 +1829,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Voit ottaa sen käyttöön avaamalla about:config-sivun ja asettamalla \"webextension.storage.sync.enabled\" ja \"webextensions.storage.sync.kinto\" -asetukset todeksi."
-    },
-    "storageFull": {
-        "message": "Laajennuksen tallennustila on täynnä. Poista joitakin lähettämättömiä osioita asetuksista."
     },
     "previewSegmentRequired": {
         "message": "Esikatselethan osiosi ennen sen lähettämistä. Paina esikatsele painiketta tai käytä pikanäppäintä:",
