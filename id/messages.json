@@ -1429,8 +1429,5 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "DeArrow tidak akan berfunsi tanpa penyimpanan."
-    },
-    "storageFull": {
-        "message": "Penyimpanan sudah penuh. Mohon hapus beberapa segmen teraju di opsi."
     }
 }
