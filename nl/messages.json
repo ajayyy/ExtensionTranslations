@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Stemmen op deze inzending"
     },
-    "reportButtonTitle": {
-        "message": "Rapporteren"
-    },
     "reportButtonInfo": {
         "message": "Deze inzending als onjuist rapporteren."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Nooit weergeven"
-    },
-    "hitGoBack": {
-        "message": "Druk op \"overslaan ongedaan maken\" om terug te gaan naar waar u vandaan komt."
     },
     "unskip": {
         "message": "Overslaan ongedaan maken"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Gestemd!"
     },
-    "serverDown": {
-        "message": "Het lijkt erop dat de server offline is. Neem onmiddellijk contact op met de ontwikkelaar."
-    },
     "connectionError": {
         "message": "Er is een verbindingsfout opgetreden.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Segmenten sorteren"
     },
-    "submitCheck": {
-        "message": "Weet u zeker dat u dit wilt indienen?"
-    },
-    "voteOnTime": {
-        "message": "Stemmen op een segment"
-    },
     "Submissions": {
         "message": "Inzendingen"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Tip: u kunt sneltoetsen voor het indienen instellen in de opties"
     },
-    "clearTimesButton": {
-        "message": "Tijdstippen wissen"
-    },
     "Username": {
         "message": "Gebruikersnaam"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Hoofdstuk niet herhalen"
-    },
-    "hideThis": {
-        "message": "Dit verbergen"
     },
     "collapseChapters": {
         "message": "Binnenste hoofdstukken inklappen"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Segment downvotes opslaan in privé/incognito tabbladen"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Opvragen via hash-voorvoegsel"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "In plaats van segmenten op te vragen bij de server met behulp van de video-ID, worden de eerste 4 tekens van de hash van de video-ID verzonden. Deze server zal gegevens terugsturen voor alle video's met een vergelijkbare hash."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Categorieën in indieningsmenu weergeven, zelfs zonder toestemming voor indienen"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Segment starten/stoppen",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Inzending-menu openen",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Gestemd op {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Automatisch overslaan uitschakelen"
-    },
-    "enableAutoSkip": {
-        "message": "Automatisch overslaan inschakelen"
     },
     "audioNotification": {
         "message": "Geluidsmelding bij overslaan"
@@ -944,8 +907,8 @@
         "message": "handmatig verborgen"
     },
     "channelDataNotFound": {
-        "message": "Kanaal-ID is nog niet geladen. Als u een ingesloten video gebruikt, probeer dan in plaats daarvan de YouTube-homepagina. Dit kan ook worden veroorzaakt door wijzigingen in de YouTube-lay-out. Als u denkt dat dit het geval is, maak dan hier een opmerking:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Kanaal-ID is nog niet geladen. Als u een ingesloten video gebruikt, probeer dan in plaats daarvan de YouTube-homepagina. Dit kan ook worden veroorzaakt door wijzigingen in de YouTube-lay-out. Als u denkt dat dit het geval is, maak dan hier een opmerking:"
     },
     "invidiousPermissionRefresh": {
         "message": "De browser heeft de toestemming ingetrokken die nodig is om te functioneren op Invidious en andere sites van derden. Klik op de knop hieronder om deze toestemming opnieuw te activeren."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Als u een segment overslaat, krijgt u een bericht. Als de timing verkeerd lijkt, stem dan door op tegenstemmen te klikken! U kunt ook stemmen in de pop-up."
-    },
-    "Submitting": {
-        "message": "Indienen"
     },
     "helpPageSubmitting1": {
         "message": "Indienen kan worden gedaan door te klikken op het SponsorBlock logo in de videospeler."
