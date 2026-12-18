@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "இந்த சமர்ப்பிப்பை மேம்படுத்துங்கள்"
     },
-    "reportButtonTitle": {
-        "message": "அறிக்கை"
-    },
     "reportButtonInfo": {
         "message": "இந்த சமர்ப்பிப்பு தவறானது என புகாரளிக்கவும்."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "ஒருபோதும் அனுமதிக்காதே"
-    },
-    "hitGoBack": {
-        "message": "நீங்கள் எங்கிருந்து வந்தீர்கள் என்பதைத் தட்டவும்."
     },
     "unskip": {
         "message": "அன்ஸ்கிப்"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "வாக்களித்தார்!"
     },
-    "serverDown": {
-        "message": "சேவையகம் செயலிழந்துவிட்டதாகத் தெரிகிறது. டெவலப்பரை உடனடியாக தொடர்பு கொள்ளவும்."
-    },
     "connectionError": {
         "message": "இணைப்புப் பிழை ஏற்பட்டது.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "பிரிவுகளை வரிசைப்படுத்து"
     },
-    "submitCheck": {
-        "message": "இதை நிச்சயமாக சமர்ப்பிக்க விரும்புகிறீர்களா?"
-    },
-    "voteOnTime": {
-        "message": "ஒரு பிரிவில் வாக்களியுங்கள்"
-    },
     "Submissions": {
         "message": "சமர்ப்பிப்புகள்"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "குறிப்பு: விருப்பங்களில் சமர்ப்பிக்க விசைப்பலகைகளை அமைக்கலாம்"
     },
-    "clearTimesButton": {
-        "message": "நேரங்களை அழி"
-    },
     "Username": {
         "message": "பயனர்பெயர்"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "அத்தியாய சுழற்சியை நிறுத்து"
-    },
-    "hideThis": {
-        "message": "இதை மறை"
     },
     "collapseChapters": {
         "message": "உள் அத்தியாயங்களைச் சுருக்கு"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "தனிப்பட்ட/மறைநிலை தாவல்களில் பிரிவு எதிர்வாக்குகளைச் சேமி"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "ஹாஷ் முன்னொட்டு மூலம் வினவல்"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "வீடியோஐடியைப் பயன்படுத்தி சேவையகத்திலிருந்து பிரிவுகளைக் கோருவதற்கு பதிலாக, வீடியோஐடியின் ஹாஷின் முதல் 4 எழுத்துக்கள் அனுப்பப்படுகின்றன. இந்த சேவையகம் எல்லா வீடியோக்களுக்கும் ஒத்த ஹாஷ்கள் கொண்ட தரவை திருப்பி அனுப்பும்."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "சமர்ப்பிப்பு அனுமதி இல்லாமலும் சமர்ப்பிப்பு பட்டியில் வகைகளைக் காட்டு"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "துண்டத்தை ஆரம்பி/நிறுத்து",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "சமர்ப்பிப்பு பட்டியைத் திற",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0} மீது வாக்களிக்கப்பட்டது",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "ஆட்டோ ஸ்கிப்பை முடக்கு"
-    },
-    "enableAutoSkip": {
-        "message": "ஆட்டோ ஸ்கிப்பை இயக்கு"
     },
     "audioNotification": {
         "message": "தவிர்க்க ஆடியோ அறிவிப்பு"
@@ -944,8 +907,8 @@
         "message": "கைமுறையாக மறைக்கப்பட்டது"
     },
     "channelDataNotFound": {
-        "message": "சேனல் ID இன்னும் ஏற்றப்படவில்லை. நீங்கள் உட்பொதிக்கப்பட்ட வீடியோவைப் பயன்படுத்துகிறீர்கள் என்றால், YouTube முகப்புப்பக்கத்தைப் பயன்படுத்த முயற்சிக்கவும். YouTube தளவமைப்பில் மாற்றங்களாலும் இது ஏற்படலாம், அப்படி நினைத்தால், இங்கே கருத்து தெரிவிக்கவும்:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "சேனல் ID இன்னும் ஏற்றப்படவில்லை. நீங்கள் உட்பொதிக்கப்பட்ட வீடியோவைப் பயன்படுத்துகிறீர்கள் என்றால், YouTube முகப்புப்பக்கத்தைப் பயன்படுத்த முயற்சிக்கவும். YouTube தளவமைப்பில் மாற்றங்களாலும் இது ஏற்படலாம், அப்படி நினைத்தால், இங்கே கருத்து தெரிவிக்கவும்:"
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious மற்றும் பிற மூன்றாம் தரப்பு தளங்களில் செயல்பட தேவையான அனுமதியை உலாவி ரத்து செய்துவிட்டது. இந்த அனுமதியை மீண்டும் இயக்க கீழே உள்ள பொத்தானைக் கிளிக் செய்யவும்."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "நீங்கள் ஒரு பிரிவைத் தவிர்க்கும்போதெல்லாம், உங்களுக்கு அறிவிப்பு கிடைக்கும். நேரம் தவறாகத் தோன்றினால், எதிர்வாக்கு என்பதைக் கிளிக் செய்வதன் மூலம் எதிர்வாக்கு செய்யவும்! பாப்அப்பிலும் வாக்களிக்கலாம்."
-    },
-    "Submitting": {
-        "message": "சமர்ப்பிக்கிறது"
     },
     "helpPageSubmitting1": {
         "message": "வீடியோ பிளேயரில் உள்ள SponsorBlock லோகோவைக் கிளிக் செய்வதன் மூலம் சமர்ப்பிக்கலாம்."
