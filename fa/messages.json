@@ -35,9 +35,6 @@
     "upvoteButtonInfo": {
         "message": "امتیاز دادن به این گزارش ثبت‌شده"
     },
-    "reportButtonTitle": {
-        "message": "گزارش"
-    },
     "reportButtonInfo": {
         "message": "گزارش این ارسال به‌عنوان غیر صحیح."
     },
@@ -49,9 +46,6 @@
     },
     "Hide": {
         "message": "هرگز نمایش نده"
-    },
-    "hitGoBack": {
-        "message": "کلید عدم رد کردن را بزنید تا به جایی که بودید برگردید."
     },
     "unskip": {
         "message": "عدم رد کردن"
@@ -101,9 +95,6 @@
     "voted": {
         "message": "گزارش داده شد!"
     },
-    "serverDown": {
-        "message": "به‌نظر می‌رسد که ارتباط سرور قطع شده است. با توسعه‌دهنده سریعاً تماس بگیرید."
-    },
     "connectionError": {
         "message": "خطای ارتباطی رخ داد",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -120,12 +111,6 @@
     "closeIcon": {
         "message": "بستن آیکن"
     },
-    "submitCheck": {
-        "message": "مطمئن هستید که میخواهید این را ثبت کنید؟"
-    },
-    "voteOnTime": {
-        "message": "رأی دهی به یک بخش"
-    },
     "Submissions": {
         "message": "ارسالی‌ها"
     },
@@ -138,9 +123,6 @@
     "recordTimesDescription": {
         "message": "ثبت"
     },
-    "clearTimesButton": {
-        "message": "حذف دفعات"
-    },
     "Username": {
         "message": "نام‌کاربری"
     },
@@ -152,9 +134,6 @@
     },
     "unloopChapter": {
         "message": "توقف تکرار فصل"
-    },
-    "hideThis": {
-        "message": "مخفی‌سازی"
     },
     "Options": {
         "message": "گزینه‌ها"
@@ -381,9 +360,6 @@
     },
     "helpPageReviewOptions": {
         "message": "لطفاً تنظیمات زیر را بررسی کنید"
-    },
-    "Submitting": {
-        "message": "ثبت نمودن"
     },
     "helpPageCopyOfDatabase2": {
         "message": "سورس کد به‌صورت رایگان ارائه شده است. بنابراین، اگر اتفاقی برای من بیفتد، ارسالات شما از بین نمی‌روند."
