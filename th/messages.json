@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "เห็นด้วยกับรายงานนี้"
     },
-    "reportButtonTitle": {
-        "message": "รายงาน"
-    },
     "reportButtonInfo": {
         "message": "รายงานส่วนนี้ว่าไม่ถูกต้อง"
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "ไม่แสดงเสมอ"
-    },
-    "hitGoBack": {
-        "message": "กด \"ยกเลิกการข้าม\" เพื่อกลับไปที่เดิม"
     },
     "unskip": {
         "message": "ยกเลิกการข้าม"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "โหวตเรียบร้อยแล้ว"
     },
-    "serverDown": {
-        "message": "ดูเหมือนว่าเซิร์ฟเวอร์จะล่ม โปรดติดต่อผู้พัฒนาทันที"
-    },
     "connectionError": {
         "message": "เกิดข้อผิดพลาดในการเชื่อมต่อ",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "จัดช่วง"
     },
-    "submitCheck": {
-        "message": "คุณแน่ใจหรือไม่ว่าต้องการส่งสิ่งนี้"
-    },
-    "voteOnTime": {
-        "message": "โหวตส่วน"
-    },
     "Submissions": {
         "message": "การส่งข้อมูล"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "คำแนะนำ: คุณสามารถกำหนดปุ่มสำหรับการส่งได้ในการตั้งค่า"
     },
-    "clearTimesButton": {
-        "message": "ล้างเวลา"
-    },
     "Username": {
         "message": "ชื่อผู้ใช้"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "หยุดวนซ้ำส่วน"
-    },
-    "hideThis": {
-        "message": "ซ่อนสิ่งนี้"
     },
     "collapseChapters": {
         "message": "ยุบส่วนเนื้อหาย่อย"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "บันทึกส่วนที่ไม่เห็นด้วยในแท็บส่วนตัว/ไม่ระบุตัวตน"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "คิวรีตามคำนำหน้าแฮช"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "แทนที่จะใช้ videoID ในการขอส่วนจากเซิร์ฟเวอร์ จะมีเพียง 4 อักขระแรกจากแฮชของ videoID ที่ถูกส่ง เซิร์ฟเวอร์จะคืนข้อมูลวิดีโอทั้งหมดที่มีแฮชตรงกัน"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "แสดงหมวดหมู่ในเมนูการส่งแม้ว่าจะไม่ได้รับอนุญาตให้ส่ง"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "เริ่ม/หยุดส่วน",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "เปิดเมนูการส่ง",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "โหวต {0} แล้ว",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "ปิดการข้ามอัตโนมัติ"
-    },
-    "enableAutoSkip": {
-        "message": "เปิดการข้ามอัตโนมัติ"
     },
     "audioNotification": {
         "message": "เล่นเสียงแจ้งเตือนหลังข้ามส่วน"
@@ -944,8 +907,8 @@
         "message": "ซ่อนด้วยตนเอง"
     },
     "channelDataNotFound": {
-        "message": "ไม่สามารถโหลด Channel ID ได้ หากคุณกำลังพยายามใช้ตัวเล่นวิดีโอ YouTube แบบฝัง ให้ลองเปลี่ยนมาใช้ในหน้าแรกของเว็บไซต์ YouTube แทน สิ่งนี้อาจเกิดจากการปรับเปลี่ยนโครงสร้างหน้าเว็บ (Layout) ของ YouTube หากคุณมั่นใจว่าเป็นเช่นนั้น ลองแสดงความคิดเห็นตรงนี้:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ไม่สามารถโหลด Channel ID ได้ หากคุณกำลังพยายามใช้ตัวเล่นวิดีโอ YouTube แบบฝัง ให้ลองเปลี่ยนมาใช้ในหน้าแรกของเว็บไซต์ YouTube แทน สิ่งนี้อาจเกิดจากการปรับเปลี่ยนโครงสร้างหน้าเว็บ (Layout) ของ YouTube หากคุณมั่นใจว่าเป็นเช่นนั้น ลองแสดงความคิดเห็นตรงนี้:"
     },
     "invidiousPermissionRefresh": {
         "message": "เบราว์เซอร์ของคุณได้เพิกถอนสิทธิ์เข้าถึงที่สำคัญต่อการทำงานของ Invidious และเว็บไซต์บุคคลที่สามอื่น ๆ โปรดคลิกที่ปุ่มด้านล่างเพื่อให้สิทธิ์เข้าถึงนี้อีกครั้ง"
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "ทุกครั้งที่คุณข้ามส่วน ระบบจะแจ้งเตือนให้ทราบ หากคุณพบว่าส่วนกำหนดตำแหน่งเวลาไม่ถูกต้อง ให้รายงานโดยการคลิก \"รายงานส่วนนี้ว่าไม่ถูกต้อง\" (ไอคอนยกนิ้วลง) และหรือโหวตผ่านหน้าป๊อปอัปได้ทันที"
-    },
-    "Submitting": {
-        "message": "กำลังบันทึก"
     },
     "helpPageSubmitting1": {
         "message": "คุณสามารถเริ่มส่งช่วงเวลาได้ง่าย ๆ ได้ด้วยการคลิกที่โลโก้ SponsorBlock ในโปรแกรมเล่นวิดีโอ"
