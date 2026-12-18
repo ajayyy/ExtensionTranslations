@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Ali res želiš počistiti to?\n\n"
     },
-    "Unknown": {
-        "message": "Med tvojo oddajo pokroviteljskih časov je prišlo do napake. Prosimo, poskusi ponovno kasneje."
-    },
     "sponsorFound": {
         "message": "Ta posnetek ima zabeležene odseke v bazi!"
     },
@@ -947,8 +944,8 @@
         "message": "ročno skrito"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ID kanala še ni naložen. Če uporabljate vgrajeni video, poskusite z domačo stranjo YouTube. To je lahko tudi posledica sprememb postavitve YouTube; če menite, da je tako, komentirajte tukaj:"
+        "message": "ID kanala še ni naložen. Če uporabljate vgrajeni video, poskusite z domačo stranjo YouTube. To je lahko tudi posledica sprememb postavitve YouTube; če menite, da je tako, komentirajte tukaj:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Brskalnik je preklical dovoljenje, potrebno za delovanje na Invidious in drugih straneh tretjih oseb. Kliknite spodnji gumb, da znova aktivirate to dovoljenje."
