@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "ይህንን ማጽዳት እንደሚፈልጉ እርግጠኛ ነዎት?\n\n"
     },
-    "Unknown": {
-        "message": "የእርስዎን የስፖንሰር ጊዜያት በማስገባት ላይ ስህተት ተፈጥሯል፣ እባክዎ ቆየት ብለው ይሞክሩ።"
-    },
     "sponsorFound": {
         "message": "ይህ ቪዲዮ በውሂብ ጎታ ውስጥ ክፍሎች አሉት!"
     },
@@ -947,8 +944,8 @@
         "message": "በእጅ ተደብቋል"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "የቻናል መታወቂያ ገና አልተጫነም። የተከተተ ቪዲዮ እየተጠቀሙ ከሆነ፣ በምትኩ የዩቲዩብ መነሻ ገጽን ለመጠቀም ይሞክሩ። ይህ በዩቲዩብ አቀማመጥ ለውጦች ሊከሰት ይችላል፣ እንደዚያ ከሆነ እዚህ አስተያየት ይስጡ፦"
+        "message": "የቻናል መታወቂያ ገና አልተጫነም። የተከተተ ቪዲዮ እየተጠቀሙ ከሆነ፣ በምትኩ የዩቲዩብ መነሻ ገጽን ለመጠቀም ይሞክሩ። ይህ በዩቲዩብ አቀማመጥ ለውጦች ሊከሰት ይችላል፣ እንደዚያ ከሆነ እዚህ አስተያየት ይስጡ፦",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "አሳሹ በኢንቪዲየስ እና በሌሎች የሶስተኛ ወገን ጣቢያዎች ላይ ለመስራት የሚያስፈልገውን ፈቃድ አጥፏል። እባክዎ ይህንን ፈቃድ እንደገና ለማንቃት ከታች ያለውን አዝራር ይጫኑ።"
