@@ -492,9 +492,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "אתה עומד לאפס את רשימת המופעים של Invidious"
     },
-    "invidiousDisabledSafari": {
-        "message": "תמיכה ב-Invidious אינה זמינה ב-Safari כרגע עקב באג ב-Safari. כאשר אפל תתקן את הבאג, הוא יתווסף בחזרה."
-    },
     "currentInstances": {
         "message": "מופע נוכחי:"
     },
@@ -1762,9 +1759,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "DeArrow לא יפעל ללא אחסון."
-    },
-    "storageFull": {
-        "message": "שטח האחסון של התוסף מלא. אנא מחק קטעים שלא הוגשו מהאפשרויות."
     },
     "previewSegmentRequired": {
         "message": "אנא הצג תצוגה מקדימה של הקטעים שלך לפני שליחתם. ניתן לעשות זאת על ידי לחיצה על כפתור התצוגה המקדימה או באמצעות קיצור הדרך הבא:",
