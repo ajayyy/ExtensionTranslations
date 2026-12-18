@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Ar tikrai norite tai išvalyti?\n\n"
     },
-    "Unknown": {
-        "message": "Pateikiant rėmėjo laikus įvyko klaida, bandykite dar kartą vėliau."
-    },
     "sponsorFound": {
         "message": "Šis vaizdo įrašas turi segmentų duomenų bazėje!"
     },
@@ -947,8 +944,8 @@
         "message": "paslėpta rankiniu būdu"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Kanalo ID dar neįkeltas. Jei naudojate įterptą vaizdo įrašą, pabandykite naudoti „YouTube“ pagrindinį puslapį. Tai taip pat gali sukelti „YouTube“ išdėstymo pakeitimai; jei taip manote, palikite komentarą čia:"
+        "message": "Kanalo ID dar neįkeltas. Jei naudojate įterptą vaizdo įrašą, pabandykite naudoti „YouTube“ pagrindinį puslapį. Tai taip pat gali sukelti „YouTube“ išdėstymo pakeitimai; jei taip manote, palikite komentarą čia:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Naršyklė atšaukė leidimą, reikalingą veikti „Invidious“ ir kitose trečiųjų šalių svetainėse. Spustelėkite žemiau esantį mygtuką, kad vėl aktyvuotumėte šį leidimą."
