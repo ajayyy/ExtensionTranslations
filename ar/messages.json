@@ -496,9 +496,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "أنت على وشك إعادة تعيين قائمة حالات Invidious"
     },
-    "invidiousDisabledSafari": {
-        "message": "دعم انفيديوس (Invidious) غير متوفر على متصفح \"سفاري\" حاليًا بسبب خطأ برمجي في سفاري. حينما تقوم أبل بإصلاح الخطأ, سيتم إضافته مرة أخرى"
-    },
     "currentInstances": {
         "message": "الحالات الحالية:"
     },
@@ -1820,9 +1817,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "لن يعمل DeArrow بدون مساحة تخزين."
-    },
-    "storageFull": {
-        "message": "مساحة تخزين الاضافة ممتلئة. الرجاء حذف بعض الفقرات الغير مُقدمة في قائمة الخيارات."
     },
     "previewSegmentRequired": {
         "message": "الرجاء معاينة الفقرات قبل التقديم. يمكنك القيام بذلك بالنقر على زر المعاينة أو باستخدام الاختصار التالي:",
