@@ -80,9 +80,6 @@
     "clearThis": {
         "message": "Желите ли заиста да очистите ово?\n\n"
     },
-    "Unknown": {
-        "message": "Дошло је до грешке при подношењу сегмента, покушајте поново касније."
-    },
     "sponsorFound": {
         "message": "Овај видео снимак има сегменте у бази података!"
     },
@@ -944,8 +941,8 @@
         "message": "ручно скривено"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ID канала још није учитан. Ако користите уграђени видео снимак, покушајте да користите YouTube почетну страницу. Ово такође може бити узроковано променама у изгледу YouTube-а, ако тако мислите, оставите коментар овде:"
+        "message": "ID канала још није учитан. Ако користите уграђени видео снимак, покушајте да користите YouTube почетну страницу. Ово такође може бити узроковано променама у изгледу YouTube-а, ако тако мислите, оставите коментар овде:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Прегледач је опозвао дозволу потребну за функционисање на Invidious-у и другим сајтовима трећих страна. Кликните на дугме испод да бисте поново активирали ову дозволу."
