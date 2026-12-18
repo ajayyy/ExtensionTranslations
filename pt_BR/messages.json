@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Tem certeza de que deseja limpar isso?\n\n"
     },
-    "Unknown": {
-        "message": "Ocorreu um erro ao enviar seus segmentos, tente novamente mais tarde."
-    },
     "sponsorFound": {
         "message": "Este vídeo tem segmentos no banco de dados!"
     },
@@ -947,8 +944,8 @@
         "message": "oculto manualmente"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "O ID do canal ainda não foi carregado. Se você estiver usando um vídeo incorporado, tente usar a página inicial do YouTube. Isso também pode ser causado por mudanças no layout do YouTube, se este for o caso, comente aqui:"
+        "message": "O ID do canal ainda não foi carregado. Se você estiver usando um vídeo incorporado, tente usar a página inicial do YouTube. Isso também pode ser causado por mudanças no layout do YouTube, se este for o caso, comente aqui:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "O navegador revogou a permissão necessária para funcionar em Invidious e em outros sites de terceiros. Por favor, clique no botão abaixo para reativar essa permissão."
