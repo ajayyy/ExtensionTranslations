@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "ለዚህ ማስገቢያ ድምጽ ስጥ"
     },
-    "reportButtonTitle": {
-        "message": "ሪፖርት አድርግ"
-    },
     "reportButtonInfo": {
         "message": "ይህን ማስገቢያ እንደ የተሳሳተ ሪፖርት አድርግ።"
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "በጭራሽ አታሳይ"
-    },
-    "hitGoBack": {
-        "message": "ወደ መጡበት ቦታ ለመመለስ \"መዝለሉን ቀልብስ\" የሚለውን ይጫኑ።"
     },
     "unskip": {
         "message": "መዝለሉን ቀልብስ"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "ድምጽ ተሰጥቷል!"
     },
-    "serverDown": {
-        "message": "አገልጋዩ የቆመ ይመስላል። ወዲያውኑ ገንቢውን ያነጋግሩ።"
-    },
     "connectionError": {
         "message": "የግንኙነት ስህተት ተፈጥሯል።",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "ክፍሎችን ደርድር"
     },
-    "submitCheck": {
-        "message": "ይህንን ማስገባት እንደሚፈልጉ እርግጠኛ ነዎት?"
-    },
-    "voteOnTime": {
-        "message": "በአንድ ክፍል ላይ ድምጽ ስጥ"
-    },
     "Submissions": {
         "message": "ማስገቢያዎች"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "ፍንጭ፦ በአማራጮች ውስጥ ለማስገባት የቁልፍ መያዣዎችን ማዋቀር ይችላሉ"
     },
-    "clearTimesButton": {
-        "message": "ጊዜያትን አጽዳ"
-    },
     "Username": {
         "message": "መለያ ስም"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "የምዕራፍ ድገም አቁም"
-    },
-    "hideThis": {
-        "message": "ይህን ደብቅ"
     },
     "collapseChapters": {
         "message": "ውስጣዊ ምዕራፎችን አጭበርብር"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "በግላዊ/ኢንኮግኒቶ ትሮች ውስጥ የክፍል ድምጽ አለመስጠቶችን አስቀምጥ"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "በሃሽ ቅድመ-ቅጥያ መጠየቅ"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "ክፍሎችን ከአገልጋዩ በቪዲዮ መታወቂያ ከመጠየቅ ይልቅ፣ የቪዲዮ መታወቂያው ሃሽ የመጀመሪያዎቹ 4 ቁምፊዎች ይላካሉ። ይህ አገልጋይ ለሁሉም ተመሳሳይ ሃሽ ላላቸው ቪዲዮዎች መረጃ ይልካል።"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "የማስገባት ፈቃድ ባይኖርም በማስገቢያ ምናሌ ውስጥ ምድቦችን አሳይ"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "ክፍል ጀምር/አቁም",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "የማስገቢያ ምናሌ ክፈት",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "በ {0} ላይ ድምጽ ተሰጥቷል",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "ራስ-ሰር መዝለልን አሰናክል"
-    },
-    "enableAutoSkip": {
-        "message": "ራስ-ሰር መዝለልን አንቃ"
     },
     "audioNotification": {
         "message": "በመዝለል ጊዜ የድምጽ ማሳሰቢያ"
@@ -944,8 +907,8 @@
         "message": "በእጅ ተደብቋል"
     },
     "channelDataNotFound": {
-        "message": "የቻናል መታወቂያ ገና አልተጫነም። የተከተተ ቪዲዮ እየተጠቀሙ ከሆነ፣ በምትኩ የዩቲዩብ መነሻ ገጽን ለመጠቀም ይሞክሩ። ይህ በዩቲዩብ አቀማመጥ ለውጦች ሊከሰት ይችላል፣ እንደዚያ ከሆነ እዚህ አስተያየት ይስጡ፦",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "የቻናል መታወቂያ ገና አልተጫነም። የተከተተ ቪዲዮ እየተጠቀሙ ከሆነ፣ በምትኩ የዩቲዩብ መነሻ ገጽን ለመጠቀም ይሞክሩ። ይህ በዩቲዩብ አቀማመጥ ለውጦች ሊከሰት ይችላል፣ እንደዚያ ከሆነ እዚህ አስተያየት ይስጡ፦"
     },
     "invidiousPermissionRefresh": {
         "message": "አሳሹ በኢንቪዲየስ እና በሌሎች የሶስተኛ ወገን ጣቢያዎች ላይ ለመስራት የሚያስፈልገውን ፈቃድ አጥፏል። እባክዎ ይህንን ፈቃድ እንደገና ለማንቃት ከታች ያለውን አዝራር ይጫኑ።"
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "አንድ ክፍል በዘለሉ ቁጥር ማሳሰቢያ ያገኛሉ። ጊዜው የተሳሳተ ከመሰለ \"ድምጽ አትስጥ\" የሚለውን ጠቅ በማድረግ ድምጽ አይስጡ! እንዲሁም በብቅ ባዩ ውስጥ ድምጽ መስጠት ይችላሉ።"
-    },
-    "Submitting": {
-        "message": "በማስገባት ላይ"
     },
     "helpPageSubmitting1": {
         "message": "ማስገባት የሚቻለው በቪዲዮ አጫዋች ውስጥ ያለውን የስፖንሰርብሎክ አርማ ጠቅ በማድረግ ነው።"
