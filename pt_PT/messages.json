@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Aprovar este segmento"
     },
-    "reportButtonTitle": {
-        "message": "Reportar"
-    },
     "reportButtonInfo": {
         "message": "Denunciar este segmento como inválido."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Nunca mostrar"
-    },
-    "hitGoBack": {
-        "message": "Carregue em reverter salto para voltar a onde estava"
     },
     "unskip": {
         "message": "Reverter salto"
@@ -107,9 +101,6 @@
     "voted": {
         "message": "Votado!"
     },
-    "serverDown": {
-        "message": "Parece que o servidor está fora do ar. Entre em contato com o desenvolvedor imediatamente."
-    },
     "connectionError": {
         "message": "Ocorreu um erro de ligação.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -138,12 +129,6 @@
     "sortSegments": {
         "message": "Organizar segmentos"
     },
-    "submitCheck": {
-        "message": "Tem a certeza que pretende submeter?"
-    },
-    "voteOnTime": {
-        "message": "Votar em um segmento"
-    },
     "Submissions": {
         "message": "Envios"
     },
@@ -163,9 +148,6 @@
     "popupHint": {
         "message": "Dica: pode configurar as teclas de atalho ao submeter nas opções"
     },
-    "clearTimesButton": {
-        "message": "Limpar Intervalos"
-    },
     "Username": {
         "message": "Nome de utilizador"
     },
@@ -183,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Capítulo em iteração"
-    },
-    "hideThis": {
-        "message": "Esconder isto"
     },
     "collapseChapters": {
         "message": "Recolher capítulos internos"
@@ -235,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Armazenar segmento de votos negativos em separadores privados/incógnitos"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Consulta por prefixo de hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Em vez de solicitar segmentos do servidor usando o videoID, são enviados os 4 primeiros caracteres da hash do videoID. Este servidor enviará dados de volta para todos os vídeos com hashes similares."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Mostrar categorias no menu de envios mesmo sem permissão de envio"
@@ -301,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Iniciar/parar segmento",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Abrir menu de submissão",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -405,12 +374,6 @@
     "voted_on": {
         "message": "Votado em {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Desativar pulo automático"
-    },
-    "enableAutoSkip": {
-        "message": "Ativar pulo automático"
     },
     "audioNotification": {
         "message": "Notificação de áudio ao ignorar"
@@ -941,8 +904,8 @@
         "message": "oculto manualmente"
     },
     "channelDataNotFound": {
-        "message": "O ID do canal ainda não foi carregado. Se você estiver usando um vídeo incorporado, tente usar a página inicial do YouTube. Isso também pode ser causado por mudanças no layout do YouTube, se este for o caso, comente aqui:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "O ID do canal ainda não foi carregado. Se você estiver usando um vídeo incorporado, tente usar a página inicial do YouTube. Isso também pode ser causado por mudanças no layout do YouTube, se este for o caso, comente aqui:"
     },
     "invidiousPermissionRefresh": {
         "message": "O navegador revogou a permissão necessária para funcionar em Invidious e em outros sites de terceiros. Por favor, clique no botão abaixo para reativar essa permissão."
@@ -1073,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Sempre que ignorar um segmento, irá receber um aviso. Se o tempo estiver errado vote contra clicando no voto negativo! Também pode votar no pop-up."
-    },
-    "Submitting": {
-        "message": "Enviando"
     },
     "helpPageSubmitting1": {
         "message": "O envio pode ser feito clicando no logotipo do SponsorBlock no reprodutor de vídeo."
