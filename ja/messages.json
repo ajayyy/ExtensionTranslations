@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "この登録を高評価"
     },
-    "reportButtonTitle": {
-        "message": "報告"
-    },
     "reportButtonInfo": {
         "message": "不正確な登録として報告"
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "再度表示しない"
-    },
-    "hitGoBack": {
-        "message": "「スキップ取消」を押すと元の位置へ戻ります"
     },
     "unskip": {
         "message": "スキップ取消"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "投票しました！\n"
     },
-    "serverDown": {
-        "message": "サーバーがダウンしているようです。今すぐ開発者にお知らせください。"
-    },
     "connectionError": {
         "message": "通信エラーが発生しました。",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "セグメントを並び替え"
     },
-    "submitCheck": {
-        "message": "送信しますか？"
-    },
-    "voteOnTime": {
-        "message": "セグメントに投票"
-    },
     "Submissions": {
         "message": "登録数"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "ヒント: 登録用のキー割り当ても設定できます"
     },
-    "clearTimesButton": {
-        "message": "時間を消去"
-    },
     "Username": {
         "message": "ユーザー名"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "チャプターのループ解除"
-    },
-    "hideThis": {
-        "message": "非表示にする"
     },
     "collapseChapters": {
         "message": "内部のチャプターをたたむ"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "プライベート/シークレットタブにセグメントの反対票を保存"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "ハッシュプレフィックスを使って要求"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "動画IDを使用してサーバーからセグメントを要求する代わりに、動画IDのハッシュから最初の4文字が送信されます。それに対して、サーバーは類似したハッシュを持つすべての動画のデータを返却します。"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "登録権限のないカテゴリーも登録メニューに表示する"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "セグメントを開始/終了",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "登録メニューを開く",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0}の投票",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "自動スキップを無効化"
-    },
-    "enableAutoSkip": {
-        "message": "自動スキップを有効化"
     },
     "audioNotification": {
         "message": "スキップ時に通知音を鳴らす"
@@ -944,8 +907,8 @@
         "message": "手動で非表示"
     },
     "channelDataNotFound": {
-        "message": "チャンネルIDがまだ読み込まれていません。埋め込み動画でご覧になっている場合は、代わりにYouTubeの公式サイトで再生してみてください。この問題はYouTubeがレイアウトを変更した際にも発生する可能性があります。その場合は、こちらからお知らせください:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "チャンネルIDがまだ読み込まれていません。埋め込み動画でご覧になっている場合は、代わりにYouTubeの公式サイトで再生してみてください。この問題はYouTubeがレイアウトを変更した際にも発生する可能性があります。その場合は、こちらからお知らせください:"
     },
     "invidiousPermissionRefresh": {
         "message": "Invidiousなどのサードパーティーサイトで動作するために必要な権限が、ブラウザーによって取り消されました。この権限を再度有効にするには、下のボタンをクリックしてください。"
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "セグメントをスキップする度に通知が表示されます。セグメントの範囲がおかしいと思ったら、そのセグメントを低評価してください。ポップアップ画面でも同様に投票ができます。"
-    },
-    "Submitting": {
-        "message": "登録する"
     },
     "helpPageSubmitting1": {
         "message": "スポンサーブロックのロゴを動画プレーヤー内でクリックすることで、提出を行うことができます。"
