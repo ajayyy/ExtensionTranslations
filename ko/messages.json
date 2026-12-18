@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "이 제출을 추천해요"
     },
-    "reportButtonTitle": {
-        "message": "신고"
-    },
     "reportButtonInfo": {
         "message": "잘못된 제출로 신고해요"
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "창 닫기"
-    },
-    "hitGoBack": {
-        "message": "다시 돌아가려면 건너뛰지 않기를 누르세요."
     },
     "unskip": {
         "message": "건너뛰지 않기"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "투표 완료!"
     },
-    "serverDown": {
-        "message": "서버가 다운된 것 같아요. 개발자에게 연락해 주세요."
-    },
     "connectionError": {
         "message": "연결 오류가 발생했어요.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "구간 정렬"
     },
-    "submitCheck": {
-        "message": "정말로 이걸 제출할까요?"
-    },
-    "voteOnTime": {
-        "message": "구간 투표"
-    },
     "Submissions": {
         "message": "제출"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "도움말: 설정에서 제출용 단축키를 설정할 수 있어요"
     },
-    "clearTimesButton": {
-        "message": "구간 초기화"
-    },
     "Username": {
         "message": "사용자명"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "챕터 반복 해제"
-    },
-    "hideThis": {
-        "message": "숨기기"
     },
     "collapseChapters": {
         "message": "내부 챕터 접기"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "시크릿/사생활 보호 탭에서 비추천한 구간 저장"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "해시 접두사로 요청 전송"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "동영상 ID로 구간을 요청하는 대신, 동영상 ID의 첫 해시 4자리를 보내요. 서버가 유사한 해시가 포함된 모든 동영상의 데이터를 보낼 거예요."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "제출 권한이 없는 카테고리도 제출 메뉴에 표시"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "구간 시작/종료",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "제출 메뉴 열기",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0}에 투표 완료",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "자동 건너뛰기 사용 안 함"
-    },
-    "enableAutoSkip": {
-        "message": "자동 건너뛰기 사용"
     },
     "audioNotification": {
         "message": "건너뛸 때 소리 재생"
@@ -944,8 +907,8 @@
         "message": "수동으로 숨겨짐"
     },
     "channelDataNotFound": {
-        "message": "채널 ID를 불러오지 못했어요. 임베디드 동영상인 경우, YouTube 홈페이지에서 시도해보세요. YouTube 레이아웃 변화로 인해 발생한 문제일 수도 있어요. 그렇게 생각하신다면 다음 사이트에서 의견을 남겨주세요: ",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "채널 ID를 불러오지 못했어요. 임베디드 동영상인 경우, YouTube 홈페이지에서 시도해보세요. YouTube 레이아웃 변화로 인해 발생한 문제일 수도 있어요. 그렇게 생각하신다면 다음 사이트에서 의견을 남겨주세요: "
     },
     "invidiousPermissionRefresh": {
         "message": "브라우저가 Invidious와 다른 제삼자 사이트에서 동작하기 위한 권한을 회수했어요. 이 권한을 다시 부여하려면 아래 버튼을 눌러주세요."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "구간을 건너뛰면 알림을 받게 돼요. 알림 창에서 투표를 진행할 수 있어서, 구간의 시간이 잘못 입력됐다면 비추천 버튼을 누르실 수도 있답니다."
-    },
-    "Submitting": {
-        "message": "제출 방법"
     },
     "helpPageSubmitting1": {
         "message": "동영상 재생 바의 SponsorBlock 로고를 눌러서 제출할 수 있어요."
