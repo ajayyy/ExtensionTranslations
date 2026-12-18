@@ -80,9 +80,6 @@
     "clearThis": {
         "message": "您确定要清空它吗？\n\n"
     },
-    "Unknown": {
-        "message": "提交您的赞助商广告时间时出错。请稍后再试。"
-    },
     "sponsorFound": {
         "message": "此视频在数据库中存在可跳片段！"
     },
@@ -643,7 +640,7 @@
         "message": "跳过后的视频依然流畅，就好像跳过的片段不存在一样"
     },
     "category_sponsor": {
-        "message": "赞助商广告"
+        "message": "赞助/恰饭"
     },
     "category_sponsor_description": {
         "message": "付费推广、付费推荐和直接广告。不应用于自我推广或免费提及、推荐他们喜欢的事物/创作者/网站/产品。"
@@ -944,8 +941,8 @@
         "message": "手动隐藏"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "未检测到频道 ID。如果您正在使用嵌入式视频播放器，请转到 YouTube 网站观看。也可能是 YouTube 更改了页面布局，如果您认为是此问题，请在此评论："
+        "message": "未检测到频道 ID。如果您正在使用嵌入式视频播放器，请转到 YouTube 网站观看。也可能是 YouTube 更改了页面布局，如果您认为是此问题，请在此评论：",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "浏览器已撤销在 Invidious 及其他第三方网站运行所需的权限。请点击下方按钮重新激活权限。"
