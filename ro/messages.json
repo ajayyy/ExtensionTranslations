@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Apreciați propunerea"
     },
-    "reportButtonTitle": {
-        "message": "Semnalați"
-    },
     "reportButtonInfo": {
         "message": "Semnalați propunerea ca fiind incorectă."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Nu afișați din nou"
-    },
-    "hitGoBack": {
-        "message": "Apăsați butonul „Anulați“ pentru a reveni."
     },
     "unskip": {
         "message": "Anulați"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Vot trimis"
     },
-    "serverDown": {
-        "message": "Se pare că serverul este oprit. Contactează imediat dezvoltatorul."
-    },
     "connectionError": {
         "message": "A apărut o eroare de conexiune.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Sortare segmente"
     },
-    "submitCheck": {
-        "message": "Sigur predați aceste segmente?"
-    },
-    "voteOnTime": {
-        "message": "Votează pe un Segment"
-    },
     "Submissions": {
         "message": "Propuneri"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Sfat: În pagina de opțiuni, puteți configura combinații de taste pentru acțiunile de aici"
     },
-    "clearTimesButton": {
-        "message": "Clear Times"
-    },
     "Username": {
         "message": "Nume de utilizator"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Dezactivare buclă"
-    },
-    "hideThis": {
-        "message": "Ascunde asta"
     },
     "Options": {
         "message": "Opțiuni"
@@ -231,12 +210,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Rețineți propunerile neapreciate în file private"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Interogare după Prefix Hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Instead of requesting segments from the server using the videoID, the first 4 characters of the hash of the videoID are sent. This server will send back data for all videos with similar hashes."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Afișați categorii pentru care utilizatorul dv. nu are drept de propunere"
@@ -297,10 +270,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Delimitare segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Deschidere meniu de propuneri",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -401,12 +370,6 @@
     "voted_on": {
         "message": "Vot trimis pentru {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Dezactivare omitere automată"
-    },
-    "enableAutoSkip": {
-        "message": "Activare omitere automată"
     },
     "audioNotification": {
         "message": "Semnal sonor la omitere"
@@ -937,8 +900,8 @@
         "message": "ascuns manual"
     },
     "channelDataNotFound": {
-        "message": "ID-ul canalului nu este încă încărcat. Dacă utilizați un videoclip încorporat, încercați în schimb să utilizați pagina de pornire YouTube. Acest lucru ar putea fi cauzat și de modificările aduse aspectului YouTube, dacă credeți că faceți un comentariu aici:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID-ul canalului nu este încă încărcat. Dacă utilizați un videoclip încorporat, încercați în schimb să utilizați pagina de pornire YouTube. Acest lucru ar putea fi cauzat și de modificările aduse aspectului YouTube, dacă credeți că faceți un comentariu aici:"
     },
     "invidiousPermissionRefresh": {
         "message": "Browserul a revocat permisiunea necesară pentru a funcționa pe site-urile Invidioase și pe alte site-uri de 3 părți. Vă rugăm să faceți clic pe butonul de mai jos pentru a reactiva această permisiune."
@@ -1069,9 +1032,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Ori de câte ori săriți peste un segment, veți primi observație. Dacă sincronizarea pare greșită votând în jos făcând clic pe vot! De asemenea, poți vota în pop-up."
-    },
-    "Submitting": {
-        "message": "Se transmite"
     },
     "helpPageSubmitting1": {
         "message": "Pot fi trimise făcând clic pe logo-ul SponsorBlock din video player."
