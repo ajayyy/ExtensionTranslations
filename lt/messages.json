@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Balsuoti už šią pateikiamą"
     },
-    "reportButtonTitle": {
-        "message": "Pranešti"
-    },
     "reportButtonInfo": {
         "message": "Praneškite apie šį pateikimą kaip neteisingą."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Niekada nerodyti"
-    },
-    "hitGoBack": {
-        "message": "Paspauskite Grąžinti praleistą, kad grįžtumėte ten, iš kur buvote."
     },
     "unskip": {
         "message": "Grąžinti praleistą"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Balsuota!"
     },
-    "serverDown": {
-        "message": "Atrodo, serveris neveikia. Nedelsdami susisiekite su kūrėju."
-    },
     "connectionError": {
         "message": "Įvyko ryšio klaida.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Rikiuoti segmentus"
     },
-    "submitCheck": {
-        "message": "Ar tikrai norite tai pateikti?"
-    },
-    "voteOnTime": {
-        "message": "Balsuoti už segmentą"
-    },
     "Submissions": {
         "message": "Pateikimai"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Patarimas: nustatymuose galite priskirti klavišus pateikimui"
     },
-    "clearTimesButton": {
-        "message": "Išvalyti laikus"
-    },
     "Username": {
         "message": "Naudotojo vardas"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Nekartoti skyriaus"
-    },
-    "hideThis": {
-        "message": "Slėpti tai"
     },
     "collapseChapters": {
         "message": "Sutraukti vidinius skyrius"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Saugoti segmentų balsus prieš privačiuose/inkognito skirtukuose"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Užklausa pagal maišos prefiksą"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Užuot prašius segmentų iš serverio naudojant vaizdo įrašo ID, siunčiami pirmieji 4 vaizdo įrašo ID maišos simboliai. Šis serveris grąžins duomenis apie visus vaizdo įrašus su panašiomis maišomis."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Rodyti kategorijas pateikimo meniu net neturint pateikimo leidimo"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Pradėti / sustabdyti segmentą",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Atidaryti pateikimo meniu",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Balsuota už {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Išjungti automatinį praleidimą"
-    },
-    "enableAutoSkip": {
-        "message": "Įjungti automatinį praleidimą"
     },
     "audioNotification": {
         "message": "Garso pranešimas praleidus"
@@ -944,8 +907,8 @@
         "message": "paslėpta rankiniu būdu"
     },
     "channelDataNotFound": {
-        "message": "Kanalo ID dar neįkeltas. Jei naudojate įterptą vaizdo įrašą, pabandykite naudoti „YouTube“ pagrindinį puslapį. Tai taip pat gali sukelti „YouTube“ išdėstymo pakeitimai; jei taip manote, palikite komentarą čia:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Kanalo ID dar neįkeltas. Jei naudojate įterptą vaizdo įrašą, pabandykite naudoti „YouTube“ pagrindinį puslapį. Tai taip pat gali sukelti „YouTube“ išdėstymo pakeitimai; jei taip manote, palikite komentarą čia:"
     },
     "invidiousPermissionRefresh": {
         "message": "Naršyklė atšaukė leidimą, reikalingą veikti „Invidious“ ir kitose trečiųjų šalių svetainėse. Spustelėkite žemiau esantį mygtuką, kad vėl aktyvuotumėte šį leidimą."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Kiekvieną kartą praleidę segmentą gausite pranešimą. Jei laikas atrodo neteisingas, balsuokite prieš spustelėdami „Balsuoti prieš“! Taip pat galite balsuoti iškylančiajame lange."
-    },
-    "Submitting": {
-        "message": "Pateikiama"
     },
     "helpPageSubmitting1": {
         "message": "Pateikti galima spustelėjus „SponsorBlock“ logotipą vaizdo įrašo leistuve."
