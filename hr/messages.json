@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Jesi li siguran da želiš očistiti ovo?\n\n"
     },
-    "Unknown": {
-        "message": "Dogodila se pogreška pri unošenju tvojih vremena sponzora, molim te probaj ponovno kasnije."
-    },
     "sponsorFound": {
         "message": "Ovaj video ima isječke u bazi podataka!"
     },
@@ -947,8 +944,8 @@
         "message": "ručno skriveno"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ID kanala još nije učitan. Ako koristite ugrađeni video, pokušajte umjesto toga koristiti YouTube početnu stranicu. To također može biti uzrokovano promjenama u YouTube izgledu; ako mislite da je tako, ostavite komentar ovdje:"
+        "message": "ID kanala još nije učitan. Ako koristite ugrađeni video, pokušajte umjesto toga koristiti YouTube početnu stranicu. To također može biti uzrokovano promjenama u YouTube izgledu; ako mislite da je tako, ostavite komentar ovdje:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Preglednik je opozvao dopuštenje potrebno za funkcioniranje na Invidiousu i drugim stranicama trećih strana. Pritisni donji gumb za ponovno aktiviranje ove dozvole."
