@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "మీరు దీన్ని ఖచ్చితంగా క్లియర్ చేయాలనుకుంటున్నారా?\n\n"
     },
-    "Unknown": {
-        "message": "మీ స్పాన్సర్ సమయాన్ని సమర్పించడంలో లోపం ఉంది, దయచేసి తర్వాత మళ్లీ ప్రయత్నించండి."
-    },
     "sponsorFound": {
         "message": "ఈ వీడియో డేటాబేస్లో విభాగాలు ఉన్నాయి!"
     },
@@ -947,8 +944,8 @@
         "message": "మాన్యువల్గా దాచబడింది"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ఛానెల్ ID ఇంకా లోడ్ కాలేదు. మీరు ఎంబెడెడ్ వీడియోను ఉపయోగిస్తుంటే, బదులుగా YouTube హోమ్పేజీని ఉపయోగించి చూడండి. ఇది YouTube లేఅవుట్లో మార్పుల వల్ల కూడా సంభవించవచ్చు, అలా అనిపిస్తే, ఇక్కడ వ్యాఖ్య చేయండి:"
+        "message": "ఛానెల్ ID ఇంకా లోడ్ కాలేదు. మీరు ఎంబెడెడ్ వీడియోను ఉపయోగిస్తుంటే, బదులుగా YouTube హోమ్పేజీని ఉపయోగించి చూడండి. ఇది YouTube లేఅవుట్లో మార్పుల వల్ల కూడా సంభవించవచ్చు, అలా అనిపిస్తే, ఇక్కడ వ్యాఖ్య చేయండి:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious మరియు ఇతర మూడవ పక్ష సైట్లలో పనిచేయడానికి అవసరమైన అనుమతిని బ్రౌజర్ రద్దు చేసింది. ఈ అనుమతిని తిరిగి ప్రారంభించడానికి దిగువ బటన్ను క్లిక్ చేయండి."
