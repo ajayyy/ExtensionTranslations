@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Piga kura ya ndiyo kwa uwasilishaji huu"
     },
-    "reportButtonTitle": {
-        "message": "Ripoti"
-    },
     "reportButtonInfo": {
         "message": "Ripoti uwasilishaji huu kuwa si sahihi."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Usionyeshe Kamwe"
-    },
-    "hitGoBack": {
-        "message": "Bofya tengua kuruka ili kurudi ulikotoka."
     },
     "unskip": {
         "message": "Tengua kuruka"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Umepiga kura!"
     },
-    "serverDown": {
-        "message": "Inaonekana seva imesimama. Wasiliana na msanidi mara moja."
-    },
     "connectionError": {
         "message": "Hitilafu ya muunganisho imetokea.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Panga Sehemu"
     },
-    "submitCheck": {
-        "message": "Una uhakika unataka kuwasilisha hii?"
-    },
-    "voteOnTime": {
-        "message": "Piga Kura kwa Sehemu"
-    },
     "Submissions": {
         "message": "Uwasilishaji"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Kidokezo: Unaweza kuweka funguo za kibodi za kuwasilisha kwenye chaguzi"
     },
-    "clearTimesButton": {
-        "message": "Futa Nyakati"
-    },
     "Username": {
         "message": "Jina la mtumiaji"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Ondoa kurudia sura"
-    },
-    "hideThis": {
-        "message": "Ficha hii"
     },
     "collapseChapters": {
         "message": "Kunja sura za ndani"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Hifadhi kura za hapana za sehemu kwenye vichupo vya faragha"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Uliza kwa Kiambishi cha Hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Badala ya kuomba sehemu kutoka kwa seva kwa kutumia videoID, herufi 4 za kwanza za hash ya videoID hutumwa. Seva hii itarudisha data ya video zote zenye hash zinazofanana."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Onyesha kategoria kwenye menyu ya uwasilishaji hata bila ruhusa ya kuwasilisha"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Anza/simamisha sehemu",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Fungua menyu ya uwasilishaji",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Ilipigiwa kura kwa {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Zima Kuruka Kiotomatiki"
-    },
-    "enableAutoSkip": {
-        "message": "Washa Kuruka Kiotomatiki"
     },
     "audioNotification": {
         "message": "Taarifa ya sauti wakati wa kuruka"
@@ -944,8 +907,8 @@
         "message": "imefichwa kwa mkono"
     },
     "channelDataNotFound": {
-        "message": "ID ya chaneli haijapakiwa bado. Ikiwa unatumia video iliyopachikwa, jaribu kutumia ukurasa wa nyumbani wa YouTube badala yake. Hii inaweza pia kusababishwa na mabadiliko katika mpangilio wa YouTube, ikiwa unafikiri hivyo, toa maoni hapa:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID ya chaneli haijapakiwa bado. Ikiwa unatumia video iliyopachikwa, jaribu kutumia ukurasa wa nyumbani wa YouTube badala yake. Hii inaweza pia kusababishwa na mabadiliko katika mpangilio wa YouTube, ikiwa unafikiri hivyo, toa maoni hapa:"
     },
     "invidiousPermissionRefresh": {
         "message": "Kivinjari kimebatilisha ruhusa inayohitajika kufanya kazi kwenye Invidious na tovuti zingine za wengine. Tafadhali bofya kitufe hapa chini ili kuwasha tena ruhusa hii."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Kila unaporuka sehemu, utapata taarifa. Ikiwa muda unaonekana si sahihi piga kura ya hapana kwa kubofya kura ya hapana! Unaweza pia kupiga kura kwenye dirisha ibukizi."
-    },
-    "Submitting": {
-        "message": "Inawasilisha"
     },
     "helpPageSubmitting1": {
         "message": "Kuwasilisha kunaweza kufanywa kwa kubofya nembo ya SponsorBlock kwenye kicheza video."
