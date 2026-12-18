@@ -176,7 +176,7 @@
         "message": "设定用户名"
     },
     "copyPublicID": {
-        "message": "复制公开的用户ID"
+        "message": "复制公开用户 ID"
     },
     "copySegmentID": {
         "message": "复制片段 ID"
@@ -303,7 +303,7 @@
         "description": "Keybind label"
     },
     "setStartSponsorShortcut": {
-        "message": "片段开始/停止",
+        "message": "开始/停止片段",
         "description": "Keybind label"
     },
     "setOpenSubmissionMenuKeybind": {
@@ -498,9 +498,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "您将会重置 Invidious 实例列表"
-    },
-    "invidiousDisabledSafari": {
-        "message": "由于 Safari 存在一个漏洞，当前 Safari 暂不支持 Invidious。Apple 修复该漏洞后，将重新添加该功能。"
     },
     "currentInstances": {
         "message": "当前实例："
@@ -1833,9 +1830,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "你可以通过访问 about:config 来启用，将 \"webextensions.storage.sync.enabled\" 和 \"webextensions.storage.sync.kinto\" 的值设置为 true。"
-    },
-    "storageFull": {
-        "message": "扩展存储空间已满。请在设置中删除一些没有提交的片段。"
     },
     "previewSegmentRequired": {
         "message": "请在提交前预览您的片段。你可以点击预览按钮或使用以下快捷键进行预览：",
