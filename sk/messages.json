@@ -499,9 +499,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Chystáte sa obnoviť zoznam inštancií Invidious"
     },
-    "invidiousDisabledSafari": {
-        "message": "Podpora Invidious momentálne nie je dostupná v prehliadači Safari kvôli chybe v prehliadači. Akonáhle Apple chybu opraví, funkcia bude pridaná späť."
-    },
     "currentInstances": {
         "message": "Aktuálne inštancie:"
     },
@@ -1833,9 +1830,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Môžete ho povoliť tak, že prejdete na about:config a nastavíte hodnotu \"webextensions.storage.sync.enabled\" a \"webextensions.storage.sync.kinto\" na true."
-    },
-    "storageFull": {
-        "message": "Úložisko rozšírenia je plné. Prosím, odstráňte niektoré neodoslané segmenty v možnostiach."
     },
     "previewSegmentRequired": {
         "message": "Skontrolujte si segmenty pred odoslaním. Môžete tak spraviť kliknutím na tlačidlo Náhľad alebo použite tento odkaz:",
