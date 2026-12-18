@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "ഇത് മായ്‌ക്കണമെന്ന് നിങ്ങൾക്ക് ഉറപ്പാണോ?\n\n"
     },
-    "Unknown": {
-        "message": "നിങ്ങളുടെ സ്പോൺസർ സമയം സമർപ്പിക്കുന്നതിൽ ഒരു പിശക് ഉണ്ടായിരുന്നു, ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
-    },
     "sponsorFound": {
         "message": "ഈ വീഡിയോയ്ക്ക് ഡാറ്റാബേസിൽ സെഗ്‌മെന്റുകളുണ്ട്!"
     },
@@ -947,8 +944,8 @@
         "message": "സ്വമേധയാ മറച്ചിരിക്കുന്നു"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ചാനൽ ഐഡി ഇതുവരെ ലോഡ് ചെയ്തിട്ടില്ല. നിങ്ങൾ ഒരു എംബെഡ് ചെയ്ത വീഡിയോ ഉപയോഗിക്കുകയാണെങ്കിൽ, പകരം YouTube ഹോംപേജ് ഉപയോഗിക്കാൻ ശ്രമിക്കുക. YouTube ലേയൗട്ടിലെ മാറ്റങ്ങളും ഇതിന് കാരണമാകാം, അങ്ങനെ തോന്നിയാൽ, ഇവിടെ ഒരു കമന്റ് ഇടുക:"
+        "message": "ചാനൽ ഐഡി ഇതുവരെ ലോഡ് ചെയ്തിട്ടില്ല. നിങ്ങൾ ഒരു എംബെഡ് ചെയ്ത വീഡിയോ ഉപയോഗിക്കുകയാണെങ്കിൽ, പകരം YouTube ഹോംപേജ് ഉപയോഗിക്കാൻ ശ്രമിക്കുക. YouTube ലേയൗട്ടിലെ മാറ്റങ്ങളും ഇതിന് കാരണമാകാം, അങ്ങനെ തോന്നിയാൽ, ഇവിടെ ഒരു കമന്റ് ഇടുക:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious-ലും മറ്റ് തേർഡ്-പാർട്ടി സൈറ്റുകളിലും പ്രവർത്തിക്കാൻ ആവശ്യമായ അനുമതി ബ്രൗസർ റദ്ദാക്കി. ഈ അനുമതി വീണ്ടും സജീവമാക്കാൻ ദയവായി താഴെയുള്ള ബട്ടണിൽ ക്ലിക്ക് ചെയ്യുക."
