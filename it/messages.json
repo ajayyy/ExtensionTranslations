@@ -499,9 +499,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Stai per reimpostare la lista di istanze di Invidious"
     },
-    "invidiousDisabledSafari": {
-        "message": "Al momento il supporto Invidious non è disponibile in Safari a causa di un difetto in Safari. Quando Apple correggerà il difetto, sarà aggiunto di nuovo."
-    },
     "currentInstances": {
         "message": "Istanze Attuali:"
     },
@@ -1833,9 +1830,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Puoi abilitarlo andando in about: config e impostando i valori di \"webextensions.storage.sync.enabled\" e \"webextensions.storage.sync.kinto\" a true."
-    },
-    "storageFull": {
-        "message": "L'archiviazione dell'estensione è piena. Ti preghiamo di eliminare qualche segmento non inviato nelle opzioni."
     },
     "previewSegmentRequired": {
         "message": "Si prega di visualizzare i segmenti prima di inviarli. È possibile farlo cliccando sul pulsante di anteprima o utilizzando la seguente scorciatoia:",
