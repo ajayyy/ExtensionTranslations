@@ -7,6 +7,9 @@
         "message": "跳過 YouTube 影片中的贊助、訂閱提醒等內容。回報您觀看影片中的贊助內容，以節省其他人的時間。",
         "description": "Description of the extension."
     },
+    "409": {
+        "message": "這之前已經提交過了。"
+    },
     "Segment": {
         "message": "片段"
     },
@@ -171,6 +174,9 @@
     },
     "copySegmentID": {
         "message": "複製片段 ID"
+    },
+    "unloopChapter": {
+        "message": "停止循環章節"
     },
     "hideThis": {
         "message": "隱藏這"
@@ -1710,9 +1716,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "沒有儲存空間，DeArrow 將無法運作。"
-    },
-    "storageFull": {
-        "message": "擴充功能儲存空間已滿。請在選項中刪除一些未提交的片段。"
     },
     "previewSegmentRequired": {
         "message": "提交前請先預覽您的片段。您可以點選預覽按鈕或使用以下快捷鍵：",
