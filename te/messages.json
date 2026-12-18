@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "ఈ సమర్పణను పెంచండి"
     },
-    "reportButtonTitle": {
-        "message": "నివేదిక"
-    },
     "reportButtonInfo": {
         "message": "ఈ సమర్పణ తప్పు అని నివేదించండి."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "నెవర్ షో"
-    },
-    "hitGoBack": {
-        "message": "మీరు ఎక్కడి నుండి వచ్చారో అన్‌స్కిప్ నొక్కండి."
     },
     "unskip": {
         "message": "అన్‌స్కిప్"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "ఓటు వేశారు!"
     },
-    "serverDown": {
-        "message": "సర్వర్ డౌన్ అయిందనిపిస్తోంది. వెంటనే డెవలపర్‌ను సంప్రదించండి."
-    },
     "connectionError": {
         "message": "కనెక్షన్ లోపం సంభవించింది.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "సెగ్మెంట్లను క్రమబద్ధీరకం చేయి"
     },
-    "submitCheck": {
-        "message": "మీరు దీన్ని ఖచ్చితంగా సమర్పించాలనుకుంటున్నారా?"
-    },
-    "voteOnTime": {
-        "message": "ఒక విభాగంలో ఓటు వేయండి"
-    },
     "Submissions": {
         "message": "సమర్పణలు"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "సూచన: మీరు ఎంపికలలో సమర్పించడానికి కీబైండ్లను సెటప్ చేయవచ్చు"
     },
-    "clearTimesButton": {
-        "message": "టైమ్స్ క్లియర్"
-    },
     "Username": {
         "message": "వినియోగదారు పేరు"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "అధ్యాయ లూప్ను తీసివేయి"
-    },
-    "hideThis": {
-        "message": "దీన్ని దాచండి"
     },
     "collapseChapters": {
         "message": "లోపలి అధ్యాయాలను కుదించు"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "ప్రైవేట్/ఇన్కోగ్నిటో ట్యాబ్లలో సెగ్మెంట్ డౌన్వోట్లను నిల్వ చేయి"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "హాష్ ఉపసర్గ ద్వారా ప్రశ్న"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "వీడియోఐడిని ఉపయోగించి సర్వర్ నుండి విభాగాలను అభ్యర్థించే బదులు, వీడియోఐడి యొక్క హాష్ యొక్క మొదటి 4 అక్షరాలు పంపబడతాయి. ఈ సర్వర్ సారూప్య హాష్‌లతో ఉన్న అన్ని వీడియోల కోసం డేటాను తిరిగి పంపుతుంది."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "సమర్పణ అనుమతి లేకుండా కూడా సమర్పణ మెనూలో వర్గాలను చూపించు"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "సెగ్మెంట్ ప్రారంభించు/ఆపు",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "సమర్పణ మెనూను తెరువు",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0}పై ఓటు వేయబడింది",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "ఆటో దాటవేయిని ఆపివేయి"
-    },
-    "enableAutoSkip": {
-        "message": "ఆటో దాటవేయిని ప్రారంభించండి"
     },
     "audioNotification": {
         "message": "దాటవేసిన ఆడియో నోటిఫికేషన్"
@@ -944,8 +907,8 @@
         "message": "మాన్యువల్గా దాచబడింది"
     },
     "channelDataNotFound": {
-        "message": "ఛానెల్ ID ఇంకా లోడ్ కాలేదు. మీరు ఎంబెడెడ్ వీడియోను ఉపయోగిస్తుంటే, బదులుగా YouTube హోమ్పేజీని ఉపయోగించి చూడండి. ఇది YouTube లేఅవుట్లో మార్పుల వల్ల కూడా సంభవించవచ్చు, అలా అనిపిస్తే, ఇక్కడ వ్యాఖ్య చేయండి:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ఛానెల్ ID ఇంకా లోడ్ కాలేదు. మీరు ఎంబెడెడ్ వీడియోను ఉపయోగిస్తుంటే, బదులుగా YouTube హోమ్పేజీని ఉపయోగించి చూడండి. ఇది YouTube లేఅవుట్లో మార్పుల వల్ల కూడా సంభవించవచ్చు, అలా అనిపిస్తే, ఇక్కడ వ్యాఖ్య చేయండి:"
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious మరియు ఇతర మూడవ పక్ష సైట్లలో పనిచేయడానికి అవసరమైన అనుమతిని బ్రౌజర్ రద్దు చేసింది. ఈ అనుమతిని తిరిగి ప్రారంభించడానికి దిగువ బటన్ను క్లిక్ చేయండి."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "మీరు ఒక సెగ్మెంట్ను దాటవేసినప్పుడల్లా, మీకు నోటీసు వస్తుంది. సమయం తప్పుగా అనిపిస్తే డౌన్వోట్ క్లిక్ చేసి డౌన్వోట్ చేయండి! మీరు పాప్అప్లో కూడా ఓటు వేయవచ్చు."
-    },
-    "Submitting": {
-        "message": "సమర్పిస్తోంది"
     },
     "helpPageSubmitting1": {
         "message": "వీడియో ప్లేయర్లోని SponsorBlock లోగోను క్లిక్ చేయడం ద్వారా సమర్పించవచ్చు."
