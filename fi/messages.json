@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Äänestä lähetystä"
     },
-    "reportButtonTitle": {
-        "message": "Ilmoita"
-    },
     "reportButtonInfo": {
         "message": "Ilmoita tämän lähetyksen olevan virheellinen."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Älä näytä koskaan"
-    },
-    "hitGoBack": {
-        "message": "Paina 'älä ohita' palataksesi kohtaan, jossa olit."
     },
     "unskip": {
         "message": "Älä ohita"
@@ -82,6 +76,9 @@
     },
     "clearThis": {
         "message": "Haluatko varmasti poistaa tämän?\n\n"
+    },
+    "Unknown": {
+        "message": "Sponsoriaikojen lähettämisessä tapahtui virhe, yritä myöhemmin uudelleen."
     },
     "sponsorFound": {
         "message": "Tällä videolla on osioita tietokannassa!"
@@ -109,9 +106,6 @@
     },
     "voted": {
         "message": "Äänestetty!"
-    },
-    "serverDown": {
-        "message": "Palvelin näyttää olevan alhaalla. Ota heti yhteyttä kehittäjään."
     },
     "connectionError": {
         "message": "Yhteysvirhe on tapahtunut.",
@@ -141,12 +135,6 @@
     "sortSegments": {
         "message": "Järjestä osiot"
     },
-    "submitCheck": {
-        "message": "Haluatko varmasti lähettää tämän?"
-    },
-    "voteOnTime": {
-        "message": "Äänestä osiota"
-    },
     "Submissions": {
         "message": "Lähetykset"
     },
@@ -166,9 +154,6 @@
     "popupHint": {
         "message": "Vihje: Voit määrittää lähetyksen pikanäppäimet asetuksista"
     },
-    "clearTimesButton": {
-        "message": "Tyhjennä ajat"
-    },
     "Username": {
         "message": "Käyttäjänimi"
     },
@@ -186,9 +171,6 @@
     },
     "unloopChapter": {
         "message": "Lopeta kappaleen jatkuva toisto"
-    },
-    "hideThis": {
-        "message": "Piilota tämä"
     },
     "collapseChapters": {
         "message": "Tiivistä sisäiset kappaleet"
@@ -238,12 +220,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Säilytä osioiden alaäänet yksityisissä/incognito-välilehdissä"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Kysely tiiviste-etuliittellä"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Sen sijaan, että videoID:tä käyttäen pyydettäisiin osioita palvelimelta, videoID:n tiivisteen 4 ensimmäistä merkkiä lähetetään. Palvelin lähettää takaisin dataa kaikista videoista, joilla on samankaltaiset tiivisteet."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Näytä kategoriat lähetysvalikossa myös ilman lähetyslupaa"
@@ -304,10 +280,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Aloita/lopeta osio",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Avaa lähetys-valikko",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +380,6 @@
     "voted_on": {
         "message": "{0} äänestetty",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Poista automaattinen ohitus käytöstä"
-    },
-    "enableAutoSkip": {
-        "message": "Ota automaattinen ohitus käyttöön"
     },
     "audioNotification": {
         "message": "Ääni-ilmoitus ohitettaessa"
@@ -944,8 +910,8 @@
         "message": "manuaalisesti piilotettu"
     },
     "channelDataNotFound": {
-        "message": "Kanavan ID ei ole vielä latautunut. Jos käytät upotettua videota, kokeile sen sijaan käyttää YouTuben kotisivua. Tämä voi myös johtua muutoksista YouTuben ulkoasussa. Jos luulet luulet niin, tee kommenti tänne:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Kanavan ID ei ole vielä latautunut. Jos käytät upotettua videota, kokeile sen sijaan käyttää YouTuben kotisivua. Tämä voi myös johtua muutoksista YouTuben ulkoasussa. Jos luulet luulet niin, tee kommenti tänne:"
     },
     "invidiousPermissionRefresh": {
         "message": "Selain on perunut laajennuksen oikeuden toimia Invidious- ja muilla kolmannen osapuolen sivustoilla. Palauta käyttöoikeus painamalla alla olevaa painiketta."
@@ -1076,9 +1042,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Aina kun ohitat osion, saat ilmoituksen. Jos ajoitus näyttää väärältä, äänestä alaspäin klikkaamalla 👎! Voit myös äänestää ponnahdusikkunassa."
-    },
-    "Submitting": {
-        "message": "Lähettäminen"
     },
     "helpPageSubmitting1": {
         "message": "Lähettäminen voidaan tehdä klikkaamalla SponsorBlock logoa videosoittimessa."
