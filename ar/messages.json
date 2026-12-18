@@ -77,9 +77,6 @@
     "clearThis": {
         "message": "هل أنت متأكد أنك تريد حذف هذا؟\n\n"
     },
-    "Unknown": {
-        "message": "حدث خطأ في تقديم توقيت الرعاية، الرجاء المحاولة مرة أخرى لاحقاً."
-    },
     "sponsorFound": {
         "message": "يحتوي هذا الفيديو على فقرات في قاعدة البيانات!"
     },
@@ -941,8 +938,8 @@
         "message": "مخفي يدوياً"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "لم يتم تحميل معرف القناة بعد. إذا كنت تستخدم \"فيديو مضمن\"، حاول استخدام الصفحة الرئيسية على اليوتيوب بدلاً منه. قد يكون السبب في ذلك أيضًا تغييرات في واجهة اليوتيوب، إذا كنت تعتقد ذلك، قم بتقديم تعليق هنا:"
+        "message": "لم يتم تحميل معرف القناة بعد. إذا كنت تستخدم \"فيديو مضمن\"، حاول استخدام الصفحة الرئيسية على اليوتيوب بدلاً منه. قد يكون السبب في ذلك أيضًا تغييرات في واجهة اليوتيوب، إذا كنت تعتقد ذلك، قم بتقديم تعليق هنا:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "قام المتصفح بإلغاء التصاريح المطلوبة للعمل على Invidious وغيرها من مواقع الطرف الثالث. الرجاء النقر على الزر أدناه لإعادة تنشيط هذا التصريح."
