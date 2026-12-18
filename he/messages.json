@@ -1,10 +1,10 @@
 {
     "fullName": {
-        "message": "חוסם פרסומות ליוטיוב - דלג על החסויות",
+        "message": "חוסם תוכן ממומן ביוטיוב - דילוג על פרסומות",
         "description": "Name of the extension."
     },
     "Description": {
-        "message": "דלג על החסויות, ההתחננויות לעשות מנוי ועוד בסרטוני יוטיוב. דווח על ספונסרים בסרטונים שאתה צופה בהם כדי לחסוך לאחרים זמן.",
+        "message": "דלג על החסויות, בקשות לעשות מנוי ועוד בסרטוני יוטיוב. דווח על ספונסרים בסרטונים שאתה צופה בהם כדי לחסוך לאחרים זמן.",
         "description": "Description of the extension."
     },
     "400": {
@@ -14,7 +14,7 @@
         "message": "זה כבר הוגש בעבר."
     },
     "Segment": {
-        "message": "מקטע"
+        "message": "קטע"
     },
     "Segments": {
         "message": "מקטעים"
@@ -45,7 +45,7 @@
         "message": "דווח"
     },
     "reportButtonInfo": {
-        "message": "דווח על הדיווח הזה כלא נכון."
+        "message": "דווח על הגשה זו כלא נכונה."
     },
     "Dismiss": {
         "message": "סגור"
@@ -57,7 +57,7 @@
         "message": "אל תציג אף פעם"
     },
     "hitGoBack": {
-        "message": "לחץ על דלג אחורה כדי להגיע מאיפה שבאת."
+        "message": "לחץ על כפתור בטל דילוג כדי לחזור למקום שממנו הגעת."
     },
     "unskip": {
         "message": "דלג אחורה"
@@ -79,9 +79,6 @@
     },
     "clearThis": {
         "message": "אתה בטוח שאתה רוצה לנקות את זה?\n\n"
-    },
-    "Unknown": {
-        "message": "אירעה שגיאה בדיווח הזמנים, נסה שוב מאוחר יותר."
     },
     "sponsorFound": {
         "message": "לסרטון הזה יש קטעים במאגר הנתונים!"
@@ -142,13 +139,13 @@
         "message": "מיון מקטעים"
     },
     "submitCheck": {
-        "message": "אתה בטוח שאתה רוצה להזין את זה?"
+        "message": "האם אתה בטוח שברצונך להגיש את זה?"
     },
     "voteOnTime": {
         "message": "הצבע על מקטע"
     },
     "Submissions": {
-        "message": "הזנות"
+        "message": "הגשות"
     },
     "savedPeopleFrom": {
         "message": "הצלת אנשים מ "
@@ -197,13 +194,13 @@
         "message": "הצגת כפתורים על הנגן של יוטיוב"
     },
     "hideButtonsDescription": {
-        "message": "זה מחביא את הכפתורים שמופיעים בנגן YouTube להגיש מקטעי דילוג."
+        "message": "זה מסתיר את הכפתורים שמופיעים בנגן YouTube להגיש מקטעי דילוג."
     },
     "showSkipButton": {
         "message": "השארת כפתור הדילוג להדגשה על הנגן"
     },
     "showInfoButton": {
-        "message": "הראה כפתור מידע בנגן YouTube"
+        "message": "הצג כפתור מידע בנגן YouTube"
     },
     "autoHideInfoButton": {
         "message": "הסתרה אוטומטית של כפתורי אינפורמציה"
@@ -917,8 +914,8 @@
         "message": "מוסתר ידנית"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "מזהה הערוץ עדיין לא נטען. אם אתה משתמש בסרטון מוטמע, נסה להשתמש בדף הבית של יוטיוב במקום זאת. זה יכול להיגרם גם כתוצאה משינויים בעיצוב יוטיוב, אם אתה חושב שזה אפשרי, השאר כאן תגובה:"
+        "message": "מזהה הערוץ עדיין לא נטען. אם אתה משתמש בסרטון מוטמע, נסה להשתמש בדף הבית של יוטיוב במקום זאת. זה יכול להיגרם גם כתוצאה משינויים בעיצוב יוטיוב, אם אתה חושב שזה אפשרי, השאר כאן תגובה:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "הדפדפן ביטל את ההרשאה הדרושה לתפקוד באתרי אינדיבידואיים ואחרים של צד שלישי. אנא לחץ על הכפתור למטה כדי להפעיל מחדש הרשאה זו."
