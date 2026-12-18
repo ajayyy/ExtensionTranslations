@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "શું તમે ખરેખર આ સાફ કરવા માંગો છો?\n\n"
     },
-    "Unknown": {
-        "message": "તમારા સ્પોન્સર સમય સબમિટ કરવામાં ભૂલ આવી, કૃપા કરીને પછીથી ફરી પ્રયાસ કરો."
-    },
     "sponsorFound": {
         "message": "આ વિડિઓમાં ડેટાબેઝમાં સેગમેન્ટ્સ છે!"
     },
@@ -947,8 +944,8 @@
         "message": "મેન્યુઅલી છુપાયેલ"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ચેનલ ID હજી લોડ થયું નથી. જો તમે એમ્બેડેડ વિડિઓનો ઉપયોગ કરી રહ્યા છો, તો તેના બદલે YouTube હોમપેજનો ઉપયોગ કરવાનો પ્રયાસ કરો. આ YouTube લેઆઉટમાં ફેરફારને કારણે પણ થઈ શકે છે, જો તમને એમ લાગે તો, અહીં ટિપ્પણી કરો:"
+        "message": "ચેનલ ID હજી લોડ થયું નથી. જો તમે એમ્બેડેડ વિડિઓનો ઉપયોગ કરી રહ્યા છો, તો તેના બદલે YouTube હોમપેજનો ઉપયોગ કરવાનો પ્રયાસ કરો. આ YouTube લેઆઉટમાં ફેરફારને કારણે પણ થઈ શકે છે, જો તમને એમ લાગે તો, અહીં ટિપ્પણી કરો:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "બ્રાઉઝરે Invidious અને અન્ય તૃતીય-પક્ષ સાઇટ્સ પર કાર્ય કરવા માટે જરૂરી પરવાનગી રદ કરી છે. આ પરવાનગી ફરીથી સક્રિય કરવા માટે કૃપા કરીને નીચેના બટન પર ક્લિક કરો."
