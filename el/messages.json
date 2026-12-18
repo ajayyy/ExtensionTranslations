@@ -80,9 +80,6 @@
     "clearThis": {
         "message": "Θέλετε σίγουρα να σβήσετε τη φόρμα υποβολής τμημάτων;\n\n"
     },
-    "Unknown": {
-        "message": "Παρουσιάστηκε ένα σφάλμα κατά την υποβολή των τμημάτων χορηγιών, παρακαλώ προσπαθήστε ξανά αργότερα."
-    },
     "sponsorFound": {
         "message": "Υπάρχουν τμήματα στη βάση δεδομένων για αυτό το βίντεο!"
     },
@@ -944,8 +941,8 @@
         "message": "χειροκίνητη απόκρυψη"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Η ταυτότητα καναλιού δεν έχει φορτώσει ακόμα. Εάν χρησιμοποιείτε ενσωματωμένο βίντεο, δοκιμάστε αντιθέτως να το ανοίξετε στο YouTube. Μπορεί επίσης να ευθύνονται αλλαγές στη διάταξη του YouTube, εάν το πιστεύετε, γράψτε ένα σχόλιο εδώ:"
+        "message": "Η ταυτότητα καναλιού δεν έχει φορτώσει ακόμα. Εάν χρησιμοποιείτε ενσωματωμένο βίντεο, δοκιμάστε αντιθέτως να το ανοίξετε στο YouTube. Μπορεί επίσης να ευθύνονται αλλαγές στη διάταξη του YouTube, εάν το πιστεύετε, γράψτε ένα σχόλιο εδώ:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Το πρόγραμμα περιήγησης έχει ανακαλέσει την άδεια που απαιτείται για να λειτουργήσει σε Invidious και άλλους ιστότοπους τρίτων. Παρακαλώ κάντε κλικ στο παρακάτω κουμπί για να επανενεργοποιήσετε αυτή την άδεια."
