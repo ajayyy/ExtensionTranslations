@@ -68,9 +68,6 @@
     "clearThis": {
         "message": "Adakah anda pasti mahu membersihkannya?\n\n"
     },
-    "Unknown": {
-        "message": "Terdapat kesalahan semasa menghantar masa penaja anda, sila cuba sebentar lagi."
-    },
     "sponsorFound": {
         "message": "Video ini mempunyai segmen dalam pangkalan data!"
     },
@@ -789,8 +786,8 @@
         "message": "disembunyikan secara manual"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ID saluran tidak dimuatkan lagi. Jika anda menggunakan video terbenam, cuba gunakan laman utama YouTube sebaliknya. Ini juga boleh disebabkan perubahan di dalam susun atur YouTube, jika anda fikir begitu, buat komen di sini:"
+        "message": "ID saluran tidak dimuatkan lagi. Jika anda menggunakan video terbenam, cuba gunakan laman utama YouTube sebaliknya. Ini juga boleh disebabkan perubahan di dalam susun atur YouTube, jika anda fikir begitu, buat komen di sini:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Pelayar telah membatalkan kebenaran diperlukan untuk berfungsi di Invidious dan laman pihak ke-3 yang lain. Sila tekan butang di bawah untuk aktifkan semula kebenaran ini."
