@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "इस प्रस्तुतीकरण को वॉट दें"
     },
-    "reportButtonTitle": {
-        "message": "रिपोर्ट"
-    },
     "reportButtonInfo": {
         "message": "इस प्रस्तुतीकरण को गलत रिपोर्ट करें"
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "कभी नही दिखाएँ"
-    },
-    "hitGoBack": {
-        "message": "जहाँ से आप आये थी वहां पर जाने के लिए अनस्किप दबाएं।"
     },
     "unskip": {
         "message": "अनस्किप"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "वॉट किया!"
     },
-    "serverDown": {
-        "message": "ऐसा लगता है की सर्वर डाउन है। कृपया डेवलपर से तुरंत संपर्क करें।"
-    },
     "connectionError": {
         "message": "कनेक्शन त्रुटि हुई है।",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "खंड छांटें"
     },
-    "submitCheck": {
-        "message": "क्या आप वाकई इसे दर्ज करना चाहते हैं?"
-    },
-    "voteOnTime": {
-        "message": "एक खंड को वॉट करें"
-    },
     "Submissions": {
         "message": "प्रविष्टियां"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "संकेत: आप विकल्पों में सबमिट करने के लिए कुंजीबाइंड सेट कर सकते हैं"
     },
-    "clearTimesButton": {
-        "message": "समय साफ़ करें"
-    },
     "Username": {
         "message": "उपयोगकर्ता नाम"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "अध्याय अनलूप करें"
-    },
-    "hideThis": {
-        "message": "इसे छिपाएँ"
     },
     "collapseChapters": {
         "message": "आंतरिक अध्याय संकुचित करें"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "निजी/गुप्त टैब में सेगमेंट डाउनवोट संग्रहीत करें"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "हैश प्रीफ़िक्स से क्वेरी करें"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "videoID का उपयोग करके सर्वर से सेगमेंट माँगने के बजाय videoID के हैश के पहले 4 अक्षर भेजे जाते हैं। यह सर्वर समान हैश वाले सभी वीडियो के लिए डेटा वापस भेजेगा।"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "सबमिशन अनुमति के बिना भी सबमिशन मेनू में श्रेणियाँ दिखाएँ"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "सेगमेंट शुरू/रोकें",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "सबमिशन मेनू खोलें",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0} पर वोट किया",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "ऑटो स्किप अक्षम करें"
-    },
-    "enableAutoSkip": {
-        "message": "ऑटो स्किप सक्षम करें"
     },
     "audioNotification": {
         "message": "छोड़ने पर ऑडियो सूचना"
@@ -944,8 +907,8 @@
         "message": "मैन्युअल रूप से छिपा"
     },
     "channelDataNotFound": {
-        "message": "चैनल ID अभी लोड नहीं हुआ है। यदि आप एम्बेडेड वीडियो उपयोग कर रहे हैं, तो YouTube होमपेज आज़माएँ। यह YouTube लेआउट में बदलाव के कारण भी हो सकता है, यदि आपको ऐसा लगे, तो यहाँ टिप्पणी करें:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "चैनल ID अभी लोड नहीं हुआ है। यदि आप एम्बेडेड वीडियो उपयोग कर रहे हैं, तो YouTube होमपेज आज़माएँ। यह YouTube लेआउट में बदलाव के कारण भी हो सकता है, यदि आपको ऐसा लगे, तो यहाँ टिप्पणी करें:"
     },
     "invidiousPermissionRefresh": {
         "message": "ब्राउज़र ने Invidious और अन्य तृतीय-पक्ष साइटों पर काम करने के लिए आवश्यक अनुमति रद्द कर दी है। कृपया इस अनुमति को फिर सक्रिय करने के लिए नीचे बटन पर क्लिक करें।"
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "जब भी आप कोई सेगमेंट छोड़ते हैं, आपको सूचना मिलेगी। यदि समय गलत लगे तो डाउनवोट पर क्लिक करके डाउनवोट करें! आप पॉपअप में भी वोट कर सकते हैं।"
-    },
-    "Submitting": {
-        "message": "सबमिट करना"
     },
     "helpPageSubmitting1": {
         "message": "वीडियो प्लेयर में SponsorBlock लोगो पर क्लिक करके सबमिट किया जा सकता है।"
