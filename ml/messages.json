@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "ഈ സമർപ്പണം ഉയർത്തുക"
     },
-    "reportButtonTitle": {
-        "message": "റിപ്പോർട്ട് ചെയ്യുക"
-    },
     "reportButtonInfo": {
         "message": "ഈ സമർപ്പിക്കൽ തെറ്റാണെന്ന് റിപ്പോർട്ടുചെയ്യുക."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "ഒരിക്കലും കാണിക്കരുത്"
-    },
-    "hitGoBack": {
-        "message": "നിങ്ങൾ എവിടെ നിന്നാണ് വന്നതെന്ന് അൺസ്‌കിപ്പ് അമർത്തുക."
     },
     "unskip": {
         "message": "അൺ‌സ്കിപ്പ്"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "വോട്ട് ചെയ്തു!"
     },
-    "serverDown": {
-        "message": "സെർവർ പ്രവർത്തനരഹിതമാണെന്ന് തോന്നുന്നു. ദേവിനെ ഉടൻ ബന്ധപ്പെടുക."
-    },
     "connectionError": {
         "message": "ഒരു കണക്ഷൻ പിശക് സംഭവിച്ചു.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "ഭാഗങ്ങൾ തരം തിരിക്കുക"
     },
-    "submitCheck": {
-        "message": "ഇത് സമർപ്പിക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുണ്ടോ?"
-    },
-    "voteOnTime": {
-        "message": "ഒരു സെഗ്‌മെന്റിൽ വോട്ടുചെയ്യുക"
-    },
     "Submissions": {
         "message": "സമർപ്പിക്കലുകൾ"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "സൂചന: ഓപ്ഷനുകളിൽ സമർപ്പിക്കുന്നതിന് നിങ്ങൾക്ക് കീബൈൻഡുകൾ സജ്ജമാക്കാൻ കഴിയും"
     },
-    "clearTimesButton": {
-        "message": "ടൈംസ് മായ്‌ക്കുക"
-    },
     "Username": {
         "message": "ഉപയോക്തൃനാമം"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "അധ്യായം അൺലൂപ്പ് ചെയ്യുക"
-    },
-    "hideThis": {
-        "message": "ഇത് മറയ്ക്കുക"
     },
     "collapseChapters": {
         "message": "ആന്തരിക അധ്യായങ്ങൾ ചുരുക്കുക"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "സ്വകാര്യ/ഇൻകോഗ്നിറ്റോ ടാബുകളിൽ സെഗ്മെന്റ് ഡൗൺവോട്ടുകൾ സൂക്ഷിക്കുക"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "ഹാഷ് പ്രിഫിക്‌സ് പ്രകാരം അന്വേഷണം"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "വീഡിയോ ഐഡി ഉപയോഗിച്ച് സെർവറിൽ നിന്ന് സെഗ്‌മെന്റുകൾ അഭ്യർത്ഥിക്കുന്നതിനുപകരം, വീഡിയോ ഐഡിയുടെ ഹാഷിന്റെ ആദ്യ 4 പ്രതീകങ്ങൾ അയയ്‌ക്കുന്നു. സമാന ഹാഷുകളുള്ള എല്ലാ വീഡിയോകൾക്കുമായുള്ള ഡാറ്റ ഈ സെർവർ തിരികെ അയയ്ക്കും."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "സമർപ്പണ അനുമതിയില്ലാതെയും സമർപ്പണ മെനുവിൽ വിഭാഗങ്ങൾ കാണിക്കുക"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "സെഗ്മെന്റ് ആരംഭിക്കുക/നിർത്തുക",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "സമർപ്പണ മെനു തുറക്കുക",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0} ന് വോട്ട് ചെയ്തു",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "യാന്ത്രിക ഒഴിവാക്കൽ പ്രവർത്തനരഹിതമാക്കുക"
-    },
-    "enableAutoSkip": {
-        "message": "യാന്ത്രിക ഒഴിവാക്കൽ പ്രവർത്തനക്ഷമമാക്കുക"
     },
     "audioNotification": {
         "message": "ഒഴിവാക്കുന്ന ഓഡിയോ അറിയിപ്പ്"
@@ -944,8 +907,8 @@
         "message": "സ്വമേധയാ മറച്ചിരിക്കുന്നു"
     },
     "channelDataNotFound": {
-        "message": "ചാനൽ ഐഡി ഇതുവരെ ലോഡ് ചെയ്തിട്ടില്ല. നിങ്ങൾ ഒരു എംബെഡ് ചെയ്ത വീഡിയോ ഉപയോഗിക്കുകയാണെങ്കിൽ, പകരം YouTube ഹോംപേജ് ഉപയോഗിക്കാൻ ശ്രമിക്കുക. YouTube ലേയൗട്ടിലെ മാറ്റങ്ങളും ഇതിന് കാരണമാകാം, അങ്ങനെ തോന്നിയാൽ, ഇവിടെ ഒരു കമന്റ് ഇടുക:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ചാനൽ ഐഡി ഇതുവരെ ലോഡ് ചെയ്തിട്ടില്ല. നിങ്ങൾ ഒരു എംബെഡ് ചെയ്ത വീഡിയോ ഉപയോഗിക്കുകയാണെങ്കിൽ, പകരം YouTube ഹോംപേജ് ഉപയോഗിക്കാൻ ശ്രമിക്കുക. YouTube ലേയൗട്ടിലെ മാറ്റങ്ങളും ഇതിന് കാരണമാകാം, അങ്ങനെ തോന്നിയാൽ, ഇവിടെ ഒരു കമന്റ് ഇടുക:"
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious-ലും മറ്റ് തേർഡ്-പാർട്ടി സൈറ്റുകളിലും പ്രവർത്തിക്കാൻ ആവശ്യമായ അനുമതി ബ്രൗസർ റദ്ദാക്കി. ഈ അനുമതി വീണ്ടും സജീവമാക്കാൻ ദയവായി താഴെയുള്ള ബട്ടണിൽ ക്ലിക്ക് ചെയ്യുക."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "നിങ്ങൾ ഒരു സെഗ്മെന്റ് സ്കിപ്പ് ചെയ്യുമ്പോഴെല്ലാം, നിങ്ങൾക്ക് അറിയിപ്പ് ലഭിക്കും. സമയം തെറ്റാണെന്ന് തോന്നിയാൽ ഡൗൺവോട്ട് ക്ലിക്ക് ചെയ്ത് ഡൗൺവോട്ട് ചെയ്യുക! നിങ്ങൾക്ക് പോപ്പ്അപ്പിലും വോട്ട് ചെയ്യാം."
-    },
-    "Submitting": {
-        "message": "സമർപ്പിക്കുന്നു"
     },
     "helpPageSubmitting1": {
         "message": "വീഡിയോ പ്ലെയറിലെ SponsorBlock ലോഗോ ക്ലിക്ക് ചെയ്ത് സമർപ്പിക്കാം."
