@@ -499,9 +499,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Управо ћете ресетовати Invidious листу инстанци"
     },
-    "invidiousDisabledSafari": {
-        "message": "Тренутно није доступна подршка за Invidious у Safari-ју због грешке у Safari-ју. Када Apple исправи грешку, подршка ће бити поново додата."
-    },
     "currentInstances": {
         "message": "Тренутне инстанце:"
     },
@@ -1829,9 +1826,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Можете је омогућити тако што ћете отићи на страницу about:config и подесити вредност за „webextensions.storage.sync.enabled” и за „webextensions.storage.sync.kinto” на true."
-    },
-    "storageFull": {
-        "message": "Меморија додатка је пуна. Избришите неке неподнесене сегменте у опцијама."
     },
     "previewSegmentRequired": {
         "message": "Прегледајте своје сегменте пре слања. То можете учинити кликом на дугме „Прегледај” или коришћењем следеће пречице:",
