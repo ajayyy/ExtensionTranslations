@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Haluatko varmasti poistaa tämän?\n\n"
     },
-    "Unknown": {
-        "message": "Sponsorointiaikoja lähetettäessä tapahtui virhe, yritä myöhemmin uudelleen."
-    },
     "sponsorFound": {
         "message": "Tällä videolla on osioita tietokannassa!"
     },
@@ -947,8 +944,8 @@
         "message": "manuaalisesti piilotettu"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Kanavan ID ei ole vielä latautunut. Jos käytät upotettua videota, kokeile sen sijaan käyttää YouTuben kotisivua. Tämä voi myös johtua muutoksista YouTuben ulkoasussa. Jos luulet luulet niin, tee kommenti tänne:"
+        "message": "Kanavan ID ei ole vielä latautunut. Jos käytät upotettua videota, kokeile sen sijaan käyttää YouTuben kotisivua. Tämä voi myös johtua muutoksista YouTuben ulkoasussa. Jos luulet luulet niin, tee kommenti tänne:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Selain on perunut laajennuksen oikeuden toimia Invidious- ja muilla kolmannen osapuolen sivustoilla. Palauta käyttöoikeus painamalla alla olevaa painiketta."
@@ -1829,6 +1826,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Voit ottaa sen käyttöön avaamalla about:config-sivun ja asettamalla \"webextension.storage.sync.enabled\" ja \"webextensions.storage.sync.kinto\" -asetukset todeksi."
+    },
+    "storageFull": {
+        "message": "Laajennusten tallennustilaa ei pysty käyttää. Varmista, että sinulla on riittävästi tilaa järjestelmäsi päälevyllä. Vie asetuksesi laajennuksen asetuksista (jos mahdollista) ja asenna laajennus uudelleen. Ota meihin yhteyttä Discordin kautta jos ongelma jatkuu."
     },
     "previewSegmentRequired": {
         "message": "Esikatselethan osiosi ennen sen lähettämistä. Paina esikatsele painiketta tai käytä pikanäppäintä:",
