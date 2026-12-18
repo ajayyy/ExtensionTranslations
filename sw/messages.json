@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Una uhakika unataka kufuta hii?\n\n"
     },
-    "Unknown": {
-        "message": "Kuna hitilafu wakati wa kuwasilisha nyakati zako za wafadhili, tafadhali jaribu tena baadaye."
-    },
     "sponsorFound": {
         "message": "Video hii ina sehemu kwenye hifadhidata!"
     },
@@ -947,8 +944,8 @@
         "message": "imefichwa kwa mkono"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ID ya chaneli haijapakiwa bado. Ikiwa unatumia video iliyopachikwa, jaribu kutumia ukurasa wa nyumbani wa YouTube badala yake. Hii inaweza pia kusababishwa na mabadiliko katika mpangilio wa YouTube, ikiwa unafikiri hivyo, toa maoni hapa:"
+        "message": "ID ya chaneli haijapakiwa bado. Ikiwa unatumia video iliyopachikwa, jaribu kutumia ukurasa wa nyumbani wa YouTube badala yake. Hii inaweza pia kusababishwa na mabadiliko katika mpangilio wa YouTube, ikiwa unafikiri hivyo, toa maoni hapa:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Kivinjari kimebatilisha ruhusa inayohitajika kufanya kazi kwenye Invidious na tovuti zingine za wengine. Tafadhali bofya kitufe hapa chini ili kuwasha tena ruhusa hii."
