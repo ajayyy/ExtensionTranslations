@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Biztosan törölni szeretnéd?\n\n"
     },
-    "Unknown": {
-        "message": "Hiba történt a szponzoridők beküldésekor. Kérjük, próbáld újra később."
-    },
     "sponsorFound": {
         "message": "Ennek a videónak már vannak szegmensei az adatbázisban!"
     },
@@ -947,8 +944,8 @@
         "message": "kézzel elrejtve"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "A csatorna ID még nem került betöltésre. Ha beágyazott videót használsz, próbáld meg inkább a YouTube oldalon keresztül. Ezt okozhatja még a YouTube elrendezésének változása is. Ha így gondolod, hagyj egy kommentet itt:"
+        "message": "A csatorna ID még nem került betöltésre. Ha beágyazott videót használsz, próbáld meg inkább a YouTube oldalon keresztül. Ezt okozhatja még a YouTube elrendezésének változása is. Ha így gondolod, hagyj egy kommentet itt:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "A böngésző visszavonta az engedélyt, ami az Invidious és egyéb oldalakon való működéshez szükséges. Kérjük, kattints a lenti gombra az engedély újbóli megadásához!"
