@@ -38,9 +38,6 @@
     "upvoteButtonInfo": {
         "message": "Upvote submisi ini"
     },
-    "reportButtonTitle": {
-        "message": "Laporkan"
-    },
     "reportButtonInfo": {
         "message": "Laporkan submisi ini sebagai kesalahan."
     },
@@ -52,9 +49,6 @@
     },
     "Hide": {
         "message": "Jangan tampilkan"
-    },
-    "hitGoBack": {
-        "message": "Tekan jangan lewati untuk kembali ke asal."
     },
     "unskip": {
         "message": "Jangan Lewati"
@@ -104,9 +98,6 @@
     "voted": {
         "message": "Divote!"
     },
-    "serverDown": {
-        "message": "Sepertinya server sedang down. Kontak pengembang segera."
-    },
     "connectionError": {
         "message": "Kesalahan koneksi terjadi.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -135,12 +126,6 @@
     "sortSegments": {
         "message": "Urutkan Segmen"
     },
-    "submitCheck": {
-        "message": "Apakah anda yakin ingin mengirim ini?"
-    },
-    "voteOnTime": {
-        "message": "Beri Segmen Vote"
-    },
     "Submissions": {
         "message": "Submisi"
     },
@@ -160,9 +145,6 @@
     "popupHint": {
         "message": "Petunjuk: Anda dapat mengatur keybinds untuk pengiriman dalam opsi"
     },
-    "clearTimesButton": {
-        "message": "Hapus Waktu"
-    },
     "Username": {
         "message": "Nama pengguna"
     },
@@ -180,9 +162,6 @@
     },
     "unloopChapter": {
         "message": "Batalkan Mengulang bab"
-    },
-    "hideThis": {
-        "message": "Sembunyikan ini"
     },
     "Options": {
         "message": "Opsi"
@@ -225,12 +204,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Simpan penilaian negatif terhadap segmen dalam tab privat/penyamaran"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Kueri dengan Hash Prefix"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Daripada meminta segmen dari server menggunakan videoID, 4 huruf pertama dari hash dari videoID dikirim. Server akan mengirim kembali data untuk semua video dengan hash yang mirip."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Tampilkan kategori di dalam menu submisi bahkan tanpa izin submisi"
@@ -291,10 +264,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Mulai/hentikan segmen",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Buka menu submisi",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -387,12 +356,6 @@
     "voted_on": {
         "message": "Dinilai di {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Nonaktifkan Lewati Otomatis"
-    },
-    "enableAutoSkip": {
-        "message": "Aktifkan Lewati Otomatis"
     },
     "audioNotification": {
         "message": "Notifikasi Audio Saat Dilewati"
@@ -891,8 +854,8 @@
         "message": "disembunyikan sendiri"
     },
     "channelDataNotFound": {
-        "message": "ID Channel belum dimuat. Apabila anda menggunakan video yang tersematkan, coba menggunakan halaman utama YouTube. Hal ini juga dapat disebabkan oleh perubahan yang ada pada tampilan YouTUbe, apabila anda mengira seperti itu, buat komentar disini:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID Channel belum dimuat. Apabila anda menggunakan video yang tersematkan, coba menggunakan halaman utama YouTube. Hal ini juga dapat disebabkan oleh perubahan yang ada pada tampilan YouTUbe, apabila anda mengira seperti itu, buat komentar disini:"
     },
     "invidiousPermissionRefresh": {
         "message": "Peramban telah mencabut izin yang diperlukan untuk berfungsi di Invidious dan situs pihak ketiga lainnya. Klik tombol di bawah untuk mengaktifkan kembali izin ini."
@@ -1014,9 +977,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Kapanpun Anda melewati segmen, Anda akan mendapatkan pemberitahuan. Jika pengaturan waktu terlihat salah tolak dengan mengklik jempol bawah! Anda juga dapat memilih dalam popup."
-    },
-    "Submitting": {
-        "message": "Mengajukan"
     },
     "helpPageCopyOfDatabase": {
         "message": "Ke mana kiriman dikirim?"
