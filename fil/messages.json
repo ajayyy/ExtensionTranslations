@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "I-upvote ang submission na ito"
     },
-    "reportButtonTitle": {
-        "message": "I-report"
-    },
     "reportButtonInfo": {
         "message": "I-report ang submission na ito bilang mali."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Hindi ipakita"
-    },
-    "hitGoBack": {
-        "message": "Pindutin ang \"unskip\" para bumalik ka sa iyong dating posisyon sa video."
     },
     "unskip": {
         "message": "I-unskip"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Bumoto na!"
     },
-    "serverDown": {
-        "message": "Mukhang hindi gumagana ang server. Makipag-ugnayan agad sa developer."
-    },
     "connectionError": {
         "message": "Nagkaroon ng error sa koneksyon.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "I-sort yung segments"
     },
-    "submitCheck": {
-        "message": "Sigurado ka bang gusto mong isumite ito?"
-    },
-    "voteOnTime": {
-        "message": "I-boto ang mga Segment"
-    },
     "Submissions": {
         "message": "Mga submissions"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Hinto: Maaari kang mag-set up ng mga keybinds para i-pagsusumite sa options"
     },
-    "clearTimesButton": {
-        "message": "Burahin ang mga Oras"
-    },
     "Username": {
         "message": "Username"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "I-unloop ang kabanata"
-    },
-    "hideThis": {
-        "message": "Itago ito"
     },
     "collapseChapters": {
         "message": "I-collapse ang mga panloob na kabanata"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "I-store sa mga na-downvote ng segments sa private/incognito tabs"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Mag-query Gamit ang Hash Prefix"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Sa halip na humiling ng mga segment mula sa server gamit ang videoID, ang unang 4 na character ng hash ng videoID ang ipinapadala. Magbabalik ang server na ito ng data para sa lahat ng video na may katulad na hash."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Ipakita ang mga kategorya sa menu ng pagsusumite kahit walang pahintulot sa pagsusumite"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "I-simula o I-tigil yung segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Buksan ang menu ng pagsusumite",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Na-vote ng {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "I-disable ang Awtomatikong Paglaktaw"
-    },
-    "enableAutoSkip": {
-        "message": "Paganahin ang Awtomatikong Paglaktaw"
     },
     "audioNotification": {
         "message": "Notipikasyon gamit ang tunog sa paglaktaw"
@@ -944,8 +907,8 @@
         "message": "manu-manong itinago"
     },
     "channelDataNotFound": {
-        "message": "Hindi pa na-load ang Channel ID. Kung gumagamit ka ng naka-embed na video, subukang gamitin ang homepage ng YouTube sa halip. Maaari rin itong sanhi ng mga pagbabago sa layout ng YouTube, kung sa tingin mo ay ganoon, mag-iwan ng komento rito:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Hindi pa na-load ang Channel ID. Kung gumagamit ka ng naka-embed na video, subukang gamitin ang homepage ng YouTube sa halip. Maaari rin itong sanhi ng mga pagbabago sa layout ng YouTube, kung sa tingin mo ay ganoon, mag-iwan ng komento rito:"
     },
     "invidiousPermissionRefresh": {
         "message": "Binawi ng browser ang pahintulot na kinakailangan upang gumana sa Invidious at iba pang 3rd-party na site. Mangyaring i-click ang button sa ibaba upang muling i-activate ang pahintulot na ito."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Sa tuwing lumalaktaw ka ng segment, makakatanggap ka ng paunawa. Kung mukhang mali ang timing, bumoto ng salungat sa pamamagitan ng pag-click sa downvote! Maaari ka ring bumoto sa popup."
-    },
-    "Submitting": {
-        "message": "Pagsusumite"
     },
     "helpPageSubmitting1": {
         "message": "Maaaring magsumite sa pamamagitan ng pag-click sa logo ng SponsorBlock sa video player."
