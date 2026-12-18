@@ -44,11 +44,8 @@
     "upvoteButtonInfo": {
         "message": "Upvote this submission"
     },
-    "reportButtonTitle": {
-        "message": "Report"
-    },
     "reportButtonInfo": {
-        "message": "Report this submission as incorrect."
+        "message": "Report this submission as incorrect"
     },
     "Dismiss": {
         "message": "Dismiss"
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Never Show"
-    },
-    "hitGoBack": {
-        "message": "Hit unskip to get to where you came from."
     },
     "unskip": {
         "message": "Unskip"
@@ -113,9 +107,6 @@
     "voted": {
         "message": "Voted!"
     },
-    "serverDown": {
-        "message": "It seems the server is down. Contact the dev immediately."
-    },
     "connectionError": {
         "message": "A connection error has occurred.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -144,12 +135,6 @@
     "sortSegments": {
         "message": "Sort Segments"
     },
-    "submitCheck": {
-        "message": "Are you sure you want to submit this?"
-    },
-    "voteOnTime": {
-         "message": "Vote On A Segment"
-    },
     "Submissions": {
          "message": "Submissions"
     },
@@ -169,9 +154,6 @@
     "popupHint": {
          "message": "Hint: You can setup keybinds for submitting in the options"
     },
-    "clearTimesButton": {
-        "message": "Clear Times"
-    },
     "Username": {
         "message": "Username"
     },
@@ -189,9 +171,6 @@
     },
     "unloopChapter":{
         "message": "Unloop chapter"
-    },
-    "hideThis": {
-        "message": "Hide this"
     },
     "collapseChapters": {
         "message": "Collapse inner chapters"
@@ -241,12 +220,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Store segment downvotes in private/incognito tabs"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Query By Hash Prefix"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Instead of requesting segments from the server using the videoID, the first 4 characters of the hash of the videoID are sent. This server will send back data for all videos with similar hashes."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Show categories in submission menu even without submission permission"
@@ -307,10 +280,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Start/stop segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Open submission menu",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -411,12 +380,6 @@
     "voted_on": {
         "message": "Voted on {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Disable Auto Skip"
-    },
-    "enableAutoSkip": {
-        "message": "Enable Auto Skip"
     },
     "audioNotification": {
         "message": "Audio notification on skip"
@@ -731,7 +694,7 @@
         "message": "Preview/Recap"
     },
     "category_preview_description": {
-        "message": "Collection of clips that show what is coming up in in this video or other videos in a series where all information is repeated later in the video."
+        "message": "Collection of clips that show what is coming up in this video or other videos in a series where all information is repeated later in the video."
     },
     "category_preview_guideline1": {
         "message": "Clips that appear later, or in a future video"
@@ -1078,13 +1041,10 @@
         "message": "All sponsors are submitted by users like you. You can see the list of submitted sponsors in the database by opening the popup in the top right of your browser."
     },
     "helpPageHowSkippingWorks2": {
-        "message": "Whenever you skip a segment, you will get notice. If the timing seems wrong vote down by clicking downvote! You can also vote in the popup."
-    },
-    "Submitting": {
-        "message": "Submitting"
+        "message": "Whenever you skip a segment, you will get a notice. If the timing seems wrong vote down by clicking downvote! You can also vote in the popup."
     },
     "helpPageSubmitting1": {
-        "message": "Submitting can be made by clicking the SponsorBlock logo in the video player."
+        "message": "Submissions can be made by clicking the SponsorBlock logo in the video player."
     },
     "helpPageSubmitting2": {
         "message": "Clicking the play button indicates the start of a segment and clicking the stop icon indicates the end. Click the up arrow button to open the submission menu where you can verify your segments by previewing and editing them to be perfect. Precision is important, make sure to read the guidelines before submitting."
