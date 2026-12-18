@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Voteu millor aquesta submissió"
     },
-    "reportButtonTitle": {
-        "message": "Informa"
-    },
     "reportButtonInfo": {
         "message": "Notifiqueu que aquest enviament és incorrecte."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "No mostris mai"
-    },
-    "hitGoBack": {
-        "message": "Premeu \"no saltar\" per tornar on estàveu."
     },
     "unskip": {
         "message": "No saltar"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Votat!"
     },
-    "serverDown": {
-        "message": "Sembla que ha caigut el servidor. Contacteu el desenvolupador immediatament."
-    },
     "connectionError": {
         "message": "S'ha produït un error de connexió.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Ordena els segments"
     },
-    "submitCheck": {
-        "message": "Segur que voleu enviar això?"
-    },
-    "voteOnTime": {
-        "message": "Vota un segment"
-    },
     "Submissions": {
         "message": "Propostes"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Consell: Podeu crear tecles de drecera per enviar en \"opcions\""
     },
-    "clearTimesButton": {
-        "message": "Esborra temps"
-    },
     "Username": {
         "message": "Nom d'usuari"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Deixa de repetir el capítol"
-    },
-    "hideThis": {
-        "message": "Amaga això"
     },
     "collapseChapters": {
         "message": "Replega els capítols interiors"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Emmagatzema els vots negatius dels segments en pestanyes privades/d'incògnit"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Consulta per prefix de hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "En lloc de sol·licitar segments al servidor utilitzant l'ID del vídeo, s'envien els primers 4 caràcters del hash de l'ID del vídeo. Aquest servidor retornarà dades de tots els vídeos amb hashes similars."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Mostra les categories al menú d'enviament fins i tot sense permís d'enviament"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Inicia/atura el segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Obre el menú d'enviament",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Votat a {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Desactiva el salt automàtic"
-    },
-    "enableAutoSkip": {
-        "message": "Activa el salt automàtic"
     },
     "audioNotification": {
         "message": "Notificació d'àudio en saltar"
@@ -944,8 +907,8 @@
         "message": "ocultat manualment"
     },
     "channelDataNotFound": {
-        "message": "L'ID del canal encara no s'ha carregat. Si estàs utilitzant un vídeo incrustat, prova d'utilitzar la pàgina d'inici de YouTube. Això també podria ser causat per canvis en el disseny de YouTube; si ho creus així, deixa un comentari aquí:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "L'ID del canal encara no s'ha carregat. Si estàs utilitzant un vídeo incrustat, prova d'utilitzar la pàgina d'inici de YouTube. Això també podria ser causat per canvis en el disseny de YouTube; si ho creus així, deixa un comentari aquí:"
     },
     "invidiousPermissionRefresh": {
         "message": "El navegador ha revocat el permís necessari per funcionar a Invidious i altres llocs de tercers. Fes clic al botó de sota per reactivar aquest permís."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Sempre que saltis un segment, rebràs un avís. Si el temps sembla incorrecte, vota negativament fent clic a vot negatiu! També pots votar a la finestra emergent."
-    },
-    "Submitting": {
-        "message": "S'està enviant"
     },
     "helpPageSubmitting1": {
         "message": "Es pot enviar fent clic al logotip de SponsorBlock al reproductor de vídeo."
