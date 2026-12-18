@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Tán thành phân đoạn này"
     },
-    "reportButtonTitle": {
-        "message": "Báo cáo"
-    },
     "reportButtonInfo": {
         "message": "Báo cáo đoạn này đăng sai."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Không hiển thị nữa"
-    },
-    "hitGoBack": {
-        "message": "Ấn hủy bỏ qua để quay lại đoạn ban nãy."
     },
     "unskip": {
         "message": "Hủy bỏ qua"
@@ -107,9 +101,6 @@
     "voted": {
         "message": "Đã bầu chọn!"
     },
-    "serverDown": {
-        "message": "Có vẻ máy chủ đang không hoạt động. Hãy liên hệ nhà phát triển ngay lập tức."
-    },
     "connectionError": {
         "message": "Đã xảy ra lỗi kết nối.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -138,12 +129,6 @@
     "sortSegments": {
         "message": "Sắp xếp phân đoạn"
     },
-    "submitCheck": {
-        "message": "Bạn có chắc chắn muốn gửi không?"
-    },
-    "voteOnTime": {
-        "message": "Bầu chọn một phân đoạn"
-    },
     "Submissions": {
         "message": "Các phân đoạn"
     },
@@ -163,9 +148,6 @@
     "popupHint": {
         "message": "Gợi ý: Bạn có thể thêm phím tắt để gửi trong phần tuỳ chọn"
     },
-    "clearTimesButton": {
-        "message": "Xóa thời gian"
-    },
     "Username": {
         "message": "Tên người dùng"
     },
@@ -183,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Hủy lặp chương"
-    },
-    "hideThis": {
-        "message": "Đóng lại"
     },
     "collapseChapters": {
         "message": "Thu gon các chương con"
@@ -235,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Lưu trữ các bình chọn phản đối của phân đoạn trong tab ẩn danh"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Truy vấn theo Hash Prefix"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Thay vì yêu cầu phân đoạn từ máy chủ bằng cách sử dụng videoID, 4 ký tự đầu tiên của hash của videoID sẽ được gửi. Máy chủ sau đó sẽ gửi dữ liệu cho tất cả video với các hash tương tự."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Hiện danh mục trong menu phân đoạn đã gửi mà không cần sự cho phép gửi phân đoạn đó"
@@ -301,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Bắt đầu/dừng phân đoạn",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Mở menu phân đoạn đã gửi",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -405,12 +374,6 @@
     "voted_on": {
         "message": "Đã bình chọn đoạn {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Tắt tự động bỏ qua"
-    },
-    "enableAutoSkip": {
-        "message": "Bật tự động bỏ qua"
     },
     "audioNotification": {
         "message": "Thông báo bằng âm thanh khi bỏ qua"
@@ -941,8 +904,8 @@
         "message": "ẩn thủ công"
     },
     "channelDataNotFound": {
-        "message": "Không xác định được ID kênh. Nếu bạn đang xem video này trên 1 trang web thứ 3, hãy mở lại video này trên trang chủ Youtube rồi thử lại. Điều này cũng có thể do những thay đổi trong mã nguồn trang web YouTube, nếu bạn nghĩ vậy, hãy bình luận tại đây:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Không xác định được ID kênh. Nếu bạn đang xem video này trên 1 trang web thứ 3, hãy mở lại video này trên trang chủ Youtube rồi thử lại. Điều này cũng có thể do những thay đổi trong mã nguồn trang web YouTube, nếu bạn nghĩ vậy, hãy bình luận tại đây:"
     },
     "invidiousPermissionRefresh": {
         "message": "Trình duyệt đã thu hồi quyền cần thiết để hoạt động trên Invidious và các trang web bên thứ ba khác. Vui lòng nhấp vào nút bên dưới để kích hoạt lại quyền này."
@@ -1073,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Bất cứ khi nào bỏ qua một phân đoạn, bạn sẽ nhận được thông báo. Nếu thời gian phân đoạn có vẻ sai, hãy bỏ phiếu bằng cách nhấp vào nút phản đối! Bạn cũng có thể bỏ phiếu trong cửa sổ bật lên."
-    },
-    "Submitting": {
-        "message": "Việc gửi lên"
     },
     "helpPageSubmitting1": {
         "message": "Việc gửi có thể được thực hiện bằng cách nhấp vào logo SponsorBlock trên trình phát video."
