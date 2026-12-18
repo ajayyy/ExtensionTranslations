@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Balsot par šo iesniegumu"
     },
-    "reportButtonTitle": {
-        "message": "Sūdzēties"
-    },
     "reportButtonInfo": {
         "message": "Ziņot, ka šis iesniegums ir nepareizs."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Nekad Nerādīt"
-    },
-    "hitGoBack": {
-        "message": "Nospiediet atcelt izlaišanu, lai atgrieztos tur, no kurienes nācāt."
     },
     "unskip": {
         "message": "Atcelt izlaišanu"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Nobalsots!"
     },
-    "serverDown": {
-        "message": "Šķiet, ka serveris nedarbojas. Nekavējoties sazinieties ar izstrādātāju."
-    },
     "connectionError": {
         "message": "Radusies savienojuma kļūda.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Kārtot Segmentus"
     },
-    "submitCheck": {
-        "message": "Vai tiešām vēlaties to iesniegt?"
-    },
-    "voteOnTime": {
-        "message": "Balsot Par Segmentu"
-    },
     "Submissions": {
         "message": "Iesniegumi"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Padoms: iestatījumos varat iestatīt taustiņu saistījumus iesniegšanai"
     },
-    "clearTimesButton": {
-        "message": "Notīrīt laikus"
-    },
     "Username": {
         "message": "Lietotājvārds"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Pārtraukt nodaļas atkārtošanu"
-    },
-    "hideThis": {
-        "message": "Slēpt šo"
     },
     "collapseChapters": {
         "message": "Sakļaut iekšējās nodaļas"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Saglabāt segmentu nobalsojumus pret privātajās/inkognito cilnēs"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Vaicājums pēc jaucējkoda prefiksa"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Tā vietā, lai pieprasītu segmentus no servera, izmantojot videoID, tiek nosūtīti pirmie 4 videoID jaucējkoda rakstzīmes. Šis serveris atgriezīs datus par visiem videoklipiem ar līdzīgiem jaucējkodiem."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Rādīt kategorijas iesniegšanas izvēlnē pat bez iesniegšanas atļaujas"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Sākt/apturēt segmentu",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Atvērt iesniegšanas izvēlni",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Nobalsots par {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Atspējot Automātisko Izlaišanu"
-    },
-    "enableAutoSkip": {
-        "message": "Iespējot Automātisko Izlaišanu"
     },
     "audioNotification": {
         "message": "Audio paziņojums izlaišanas laikā"
@@ -944,8 +907,8 @@
         "message": "manuāli paslēpts"
     },
     "channelDataNotFound": {
-        "message": "Kanāla ID vēl nav ielādēts. Ja izmantojat iegultu video, tā vietā mēģiniet izmantot YouTube sākumlapu. To var izraisīt arī YouTube izkārtojuma izmaiņas; ja tā domājat, atstājiet komentāru šeit:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Kanāla ID vēl nav ielādēts. Ja izmantojat iegultu video, tā vietā mēģiniet izmantot YouTube sākumlapu. To var izraisīt arī YouTube izkārtojuma izmaiņas; ja tā domājat, atstājiet komentāru šeit:"
     },
     "invidiousPermissionRefresh": {
         "message": "Pārlūkprogramma ir atsaukusi atļauju, kas nepieciešama darbībai Invidious un citās trešo pušu vietnēs. Lūdzu, noklikšķiniet uz pogas zemāk, lai atkārtoti aktivizētu šo atļauju."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Ikreiz, kad izlaižat segmentu, jūs saņemsiet paziņojumu. Ja laiks šķiet nepareizs, nobalsojiet pret, noklikšķinot uz \"Nobalsot pret\"! Varat arī balsot uznirstošajā logā."
-    },
-    "Submitting": {
-        "message": "Iesniegšana"
     },
     "helpPageSubmitting1": {
         "message": "Iesniegšanu var veikt, noklikšķinot uz SponsorBlock logotipa video atskaņotājā."
