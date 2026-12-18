@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Проголосовать за этот сегмент"
     },
-    "reportButtonTitle": {
-        "message": "Пожаловаться"
-    },
     "reportButtonInfo": {
         "message": "Сообщить об ошибке в этом сегменте."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Больше не показывать"
-    },
-    "hitGoBack": {
-        "message": "Нажмите «Назад», чтобы вернуться обратно."
     },
     "unskip": {
         "message": "Назад"
@@ -82,6 +76,9 @@
     },
     "clearThis": {
         "message": "Вы уверены, что хотите это удалить?\n\n"
+    },
+    "Unknown": {
+        "message": "При отправке сегмента произошла ошибка. Попытайтесь отправить его позже."
     },
     "sponsorFound": {
         "message": "В базе есть сегменты для этого видео!"
@@ -109,9 +106,6 @@
     },
     "voted": {
         "message": "Голос засчитан!"
-    },
-    "serverDown": {
-        "message": "Кажется, сервер не отвечает. Свяжитесь с разработчиком."
     },
     "connectionError": {
         "message": "Ошибка соединения.",
@@ -141,12 +135,6 @@
     "sortSegments": {
         "message": "Сортировать сегменты"
     },
-    "submitCheck": {
-        "message": "Вы уверены, что хотите это отправить?"
-    },
-    "voteOnTime": {
-        "message": "Проголосовать за сегмент"
-    },
     "Submissions": {
         "message": "Отправлено сегментов"
     },
@@ -166,9 +154,6 @@
     "popupHint": {
         "message": "Подсказка: Вы можете настроить сочетания клавиш для отправки в настройках"
     },
-    "clearTimesButton": {
-        "message": "Очистить время"
-    },
     "Username": {
         "message": "Имя пользователя"
     },
@@ -186,9 +171,6 @@
     },
     "unloopChapter": {
         "message": "Снять зацикливание"
-    },
-    "hideThis": {
-        "message": "Скрыть это"
     },
     "collapseChapters": {
         "message": "Свернуть вложенные эпизоды"
@@ -238,12 +220,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Хранить голоса против в приватных/инкогнито вкладках"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Запрос по префиксу хэша"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Вместо отправки на сервер ID видео, для получения сегментов будут использоваться первые 4 символа хэша ID. Сервер вернёт данные для всех видео с похожими хэшами."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Показывать категории в меню отправки даже без разрешения на публикацию"
@@ -304,10 +280,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Начало/конец сегмента",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Открыть меню отправки",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +380,6 @@
     "voted_on": {
         "message": "Голос за категорию {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Отключить автоматический пропуск"
-    },
-    "enableAutoSkip": {
-        "message": "Включить автоматический пропуск"
     },
     "audioNotification": {
         "message": "Аудио уведомление при пропуске"
@@ -944,8 +910,8 @@
         "message": "скрыто вручную"
     },
     "channelDataNotFound": {
-        "message": "ID канала еще не загружен. Если вы используете встроенное видео, попробуйте вместо этого воспользоваться домашней страницей YouTube. Это также может быть вызвано изменениями в дизайне YouTube, если вы считаете, что это так, оставьте комментарий здесь:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID канала еще не загружен. Если вы используете встроенное видео, попробуйте вместо этого воспользоваться домашней страницей YouTube. Это также может быть вызвано изменениями в дизайне YouTube, если вы считаете, что это так, оставьте комментарий здесь:"
     },
     "invidiousPermissionRefresh": {
         "message": "Браузер отозвал разрешение, необходимое для работы на Invidious и других сторонних сайтах. Пожалуйста, нажмите на кнопку ниже, чтобы восстановить это разрешение."
@@ -1076,9 +1042,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Когда вы будете пропускать сегмент, вы получите уведомление. Если время покажется вам неправильным, проголосуйте против, нажав на палец вниз! Вы также можете проголосовать во всплывающем окне."
-    },
-    "Submitting": {
-        "message": "Отправка"
     },
     "helpPageSubmitting1": {
         "message": "Отправка осуществляется нажатием на логотип SponsorBlock в проигрывателе видео."
