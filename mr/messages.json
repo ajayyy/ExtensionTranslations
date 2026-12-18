@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "या सबमिशनला अपव्होट करा"
     },
-    "reportButtonTitle": {
-        "message": "रिपोर्ट"
-    },
     "reportButtonInfo": {
         "message": "हे सबमिशन चुकीचे म्हणून रिपोर्ट करा."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "कधीही दाखवू नका"
-    },
-    "hitGoBack": {
-        "message": "तुम्ही आलेल्या ठिकाणी परत जाण्यासाठी अनस्किप दाबा."
     },
     "unskip": {
         "message": "अनस्किप"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "मत दिले!"
     },
-    "serverDown": {
-        "message": "असे वाटते की सर्व्हर बंद आहे. त्वरित डेव्हलपरशी संपर्क करा."
-    },
     "connectionError": {
         "message": "कनेक्शन त्रुटी आली आहे.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "विभाग क्रमवारी लावा"
     },
-    "submitCheck": {
-        "message": "तुम्हाला हे सबमिट करायचे आहे याची खात्री आहे का?"
-    },
-    "voteOnTime": {
-        "message": "विभागावर मत द्या"
-    },
     "Submissions": {
         "message": "सबमिशन"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "संकेत: तुम्ही पर्यायांमध्ये सबमिट करण्यासाठी कीबाइंड सेट करू शकता"
     },
-    "clearTimesButton": {
-        "message": "वेळा साफ करा"
-    },
     "Username": {
         "message": "वापरकर्तानाव"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "प्रकरण अनलूप करा"
-    },
-    "hideThis": {
-        "message": "हे लपवा"
     },
     "collapseChapters": {
         "message": "आंतरिक प्रकरणे संकुचित करा"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "खाजगी/इन्कॉग्निटो टॅबमध्ये विभाग डाउनव्होट संग्रहित करा"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "हॅश उपसर्गाने क्वेरी करा"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "videoID वापरून सर्व्हरकडून विभाग मागण्याऐवजी, videoID च्या हॅशचे पहिले 4 वर्ण पाठवले जातात. हा सर्व्हर समान हॅश असलेल्या सर्व व्हिडिओंसाठी डेटा परत पाठवेल."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "सबमिशन परवानगी नसतानाही सबमिशन मेनूमध्ये श्रेणी दाखवा"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "विभाग सुरू/थांबवा",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "सबमिशन मेनू उघडा",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0} वर मत दिले",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "स्वयं वगळणे अक्षम करा"
-    },
-    "enableAutoSkip": {
-        "message": "स्वयं वगळणे सक्षम करा"
     },
     "audioNotification": {
         "message": "वगळल्यावर ऑडिओ सूचना"
@@ -944,8 +907,8 @@
         "message": "मॅन्युअली लपवले"
     },
     "channelDataNotFound": {
-        "message": "चॅनल ID अजून लोड झालेले नाही. तुम्ही एम्बेडेड व्हिडिओ वापरत असल्यास, त्याऐवजी YouTube मुख्यपृष्ठ वापरून पहा. हे YouTube लेआउटमधील बदलांमुळे देखील होऊ शकते, असे वाटल्यास, येथे टिप्पणी करा:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "चॅनल ID अजून लोड झालेले नाही. तुम्ही एम्बेडेड व्हिडिओ वापरत असल्यास, त्याऐवजी YouTube मुख्यपृष्ठ वापरून पहा. हे YouTube लेआउटमधील बदलांमुळे देखील होऊ शकते, असे वाटल्यास, येथे टिप्पणी करा:"
     },
     "invidiousPermissionRefresh": {
         "message": "ब्राउझरने Invidious आणि इतर तृतीय-पक्ष साइट्सवर कार्य करण्यासाठी आवश्यक परवानगी रद्द केली आहे. कृपया ही परवानगी पुन्हा सक्रिय करण्यासाठी खालील बटणावर क्लिक करा."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "तुम्ही विभाग वगळल्यावर तुम्हाला सूचना मिळेल. वेळ चुकीची वाटल्यास डाउनव्होट क्लिक करून डाउनव्होट करा! तुम्ही पॉपअपमध्ये देखील मत देऊ शकता."
-    },
-    "Submitting": {
-        "message": "सबमिट करत आहे"
     },
     "helpPageSubmitting1": {
         "message": "व्हिडिओ प्लेयरमधील SponsorBlock लोगोवर क्लिक करून सबमिट करता येते."
