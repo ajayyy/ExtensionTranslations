@@ -38,9 +38,6 @@
     "upvoteButtonInfo": {
         "message": "تصويت إيجابي على هذه المشاركة"
     },
-    "reportButtonTitle": {
-        "message": "إبلاغ"
-    },
     "reportButtonInfo": {
         "message": "الإبلاغ عن هذه المشاركة كغير صحيحة."
     },
@@ -52,9 +49,6 @@
     },
     "Hide": {
         "message": "لا تظهر أبداً"
-    },
-    "hitGoBack": {
-        "message": "قم الضغط على الرجوع في التخطي للوصول إلى المكان الذي أتيت منه."
     },
     "unskip": {
         "message": "الرجوع في التخطي"
@@ -104,9 +98,6 @@
     "voted": {
         "message": "تم التصويت!"
     },
-    "serverDown": {
-        "message": "يبدو أن الخادم معطل. تواصل مع المطوّر على الفور."
-    },
     "connectionError": {
         "message": "حدث خطأ في الاتصال.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -135,12 +126,6 @@
     "sortSegments": {
         "message": "فرز الفقرات"
     },
-    "submitCheck": {
-        "message": "هل أنت متأكد أنك تريد إرسال هذا؟"
-    },
-    "voteOnTime": {
-        "message": "صوّت لفقرة"
-    },
     "Submissions": {
         "message": "المشاركات"
     },
@@ -160,9 +145,6 @@
     "popupHint": {
         "message": "تلميح: يمكنك إعداد اختصارات مفاتيح للتقديم في الخيارات"
     },
-    "clearTimesButton": {
-        "message": "مسح الأوقات"
-    },
     "Username": {
         "message": "اسم المستخدم"
     },
@@ -180,9 +162,6 @@
     },
     "unloopChapter": {
         "message": "إلغاء تكرار الفصل"
-    },
-    "hideThis": {
-        "message": "إخفاء هذا"
     },
     "collapseChapters": {
         "message": "أنهِر الفصول الداخلية"
@@ -232,12 +211,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "حفظ الأصوات السلبية للفقرات التي تقدم في وضع التصفح المتخفي"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "الاستعلام عن طريق بادئة التجزئة"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "بدلاً من طلب الفقرات من الخادم باستخدام معرف الفيديو ، يتم إرسال الأحرف الأربعة الأولى من تجزئة معرف الفيديو. سيرسل هذا الخادم بالمقابل بينات كل الفيديوهات بتجزئات مشابهة."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "إظهار الفئات في قائمة التقديم حتى دون إذن التقديم"
@@ -298,10 +271,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "بدء/إيقاف الفقرة",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "قتح قائمة التقديم",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -402,12 +371,6 @@
     "voted_on": {
         "message": "صوت على {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "تعطيل التخطي التلقائي"
-    },
-    "enableAutoSkip": {
-        "message": "تفعيل التخطي التلقائي"
     },
     "audioNotification": {
         "message": "إشعار صوتي عند التخطي"
@@ -938,8 +901,8 @@
         "message": "مخفي يدوياً"
     },
     "channelDataNotFound": {
-        "message": "لم يتم تحميل معرف القناة بعد. إذا كنت تستخدم \"فيديو مضمن\"، حاول استخدام الصفحة الرئيسية على اليوتيوب بدلاً منه. قد يكون السبب في ذلك أيضًا تغييرات في واجهة اليوتيوب، إذا كنت تعتقد ذلك، قم بتقديم تعليق هنا:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "لم يتم تحميل معرف القناة بعد. إذا كنت تستخدم \"فيديو مضمن\"، حاول استخدام الصفحة الرئيسية على اليوتيوب بدلاً منه. قد يكون السبب في ذلك أيضًا تغييرات في واجهة اليوتيوب، إذا كنت تعتقد ذلك، قم بتقديم تعليق هنا:"
     },
     "invidiousPermissionRefresh": {
         "message": "قام المتصفح بإلغاء التصاريح المطلوبة للعمل على Invidious وغيرها من مواقع الطرف الثالث. الرجاء النقر على الزر أدناه لإعادة تنشيط هذا التصريح."
@@ -1067,9 +1030,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "كلما تتخطى فقرة، ستحصل على إشعار. إذا بدا التوقيت خاطئا بإمكانك التصويت سلبيا عبر ضغط زر التصويت السلبي! يمكنك أيضا التصويت في المنبثق."
-    },
-    "Submitting": {
-        "message": "تقديم"
     },
     "helpPageSubmitting1": {
         "message": "يمكن تقديم الشعار عن طريق النقر على شعار SponsorBlock في مشغّل الفيديو."
