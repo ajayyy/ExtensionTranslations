@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Stem for dette forslag"
     },
-    "reportButtonTitle": {
-        "message": "Anmeld"
-    },
     "reportButtonInfo": {
         "message": "Anmeld dette forslag som forkert."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Vis aldrig"
-    },
-    "hitGoBack": {
-        "message": "Tryk på unskip for at gå tilbage til hvor du kom fra."
     },
     "unskip": {
         "message": "Annuller overspring"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Stemt!"
     },
-    "serverDown": {
-        "message": "Det ser ud til at serveren er nede. Kontakt udvikleren straks."
-    },
     "connectionError": {
         "message": "En forbindelsesfejl er opstået.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Sortér segmenter"
     },
-    "submitCheck": {
-        "message": "Er du sikker på, at du vil indsende dette?"
-    },
-    "voteOnTime": {
-        "message": "Stem På Et Segment"
-    },
     "Submissions": {
         "message": "Indsendelser"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Tip: Du kan opsætte tastebindinger til indsendelse i indstillingerne"
     },
-    "clearTimesButton": {
-        "message": "Ryd tider"
-    },
     "Username": {
         "message": "Brugernavn"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Gentag ikke kapitel"
-    },
-    "hideThis": {
-        "message": "Skjul dette"
     },
     "collapseChapters": {
         "message": "Skjul underkapitler"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Gem segment-downvotes i inkognitofaner (private faner)"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Søg via hashpræfiks"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "I stedet for at anmode serveren om segmenter med videoID’et, sendes kun de første 4 tegn af videoID’ets hash. Serveren returnerer derefter data for alle videoer med lignende hashes."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Vis kategorier i indsendelsesmenuen, selv uden indsendelsestilladelse"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Start/stop segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Åbn indsendelsesmenu",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Stemt på {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Deaktiver automatisk overspringning"
-    },
-    "enableAutoSkip": {
-        "message": "Aktiver automatisk overspringning"
     },
     "audioNotification": {
         "message": "Lydnotifikation ved overspringning"
@@ -944,8 +907,8 @@
         "message": "manuelt skjult"
     },
     "channelDataNotFound": {
-        "message": "Kanal-ID er ikke indlæst endnu. Hvis du bruger en integreret video, så prøv i stedet at bruge YouTube-hjemmesiden. Dette kunne også være forårsaget af ændringer i YouTube-layout. Hvis du mener det, så lav en kommentar her:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Kanal-ID er ikke indlæst endnu. Hvis du bruger en integreret video, så prøv i stedet at bruge YouTube-hjemmesiden. Dette kunne også være forårsaget af ændringer i YouTube-layout. Hvis du mener det, så lav en kommentar her:"
     },
     "invidiousPermissionRefresh": {
         "message": "Browseren har ophævet tilladelserne til at fungere på Invidious eller andre tredjepartssider. Klik venligst på knappen nedenfor for at genaktivere denne tilladelse."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Når du springer et segment over, får du besked, når du springer et segment over. Hvis timingen virker forkert, kan du stemme ned ved at klikke på nedstem! Du kan også stemme i popup-vinduet."
-    },
-    "Submitting": {
-        "message": "Indsendelse"
     },
     "helpPageSubmitting1": {
         "message": "Du kan indsende ved at klikke på SponsorBlock-logoet i videoafspilleren."
