@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Одобряване на това предложение"
     },
-    "reportButtonTitle": {
-        "message": "Докладване"
-    },
     "reportButtonInfo": {
         "message": "Подайте сигнал за неправилно предложение."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Никога да не се показва"
-    },
-    "hitGoBack": {
-        "message": "Натиснете „връщане“, за да се върнете там, където бяхте."
     },
     "unskip": {
         "message": "Връщане"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Гласувахте!"
     },
-    "serverDown": {
-        "message": "Изглежда, че сървърът не работи. Свържете се с програмиста незабавно."
-    },
     "connectionError": {
         "message": "Възникна грешка с връзката.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Сортиране на сегментите"
     },
-    "submitCheck": {
-        "message": "Наистина ли искате да изпратите това?"
-    },
-    "voteOnTime": {
-        "message": "Гласувайте за сегмент"
-    },
     "Submissions": {
         "message": "Изпратени сегменти"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Съвет: Можете да настроите клавиши за изпращане в опциите"
     },
-    "clearTimesButton": {
-        "message": "Изчистване на времената"
-    },
     "Username": {
         "message": "Потребител"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Без повтаряне на главата"
-    },
-    "hideThis": {
-        "message": "Скриване на това"
     },
     "collapseChapters": {
         "message": "Сгъване на вътрешните глави"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Съхраняване на гласовете против за сегменти в частни/инкогнито раздели"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Заявка по префикс на хеш"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Вместо да се изискват сегменти от сървъра с помощта на videoID, се изпращат първите 4 знака от хеша на videoID. Този сървър ще изпрати обратно данни за всички видеоклипове с подобни хешове."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Показване на категории в менюто за изпращане дори без разрешение за изпращане"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Начало/край на сегмент",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Отваряне на менюто за изпращане",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Глас за {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Деактивиране на автоматичното пропускане"
-    },
-    "enableAutoSkip": {
-        "message": "Активиране на автоматичното пропускане"
     },
     "audioNotification": {
         "message": "Звуково известие при пропускане"
@@ -944,8 +907,8 @@
         "message": "ръчно скрито"
     },
     "channelDataNotFound": {
-        "message": "ID на канала все още не е зареден. Ако използвате вграден видеоклип, опитайте вместо това да използвате началната страница на YouTube. Това може да бъде причинено и от промени в оформлението на YouTube, ако мислите така, направете коментар тук:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID на канала все още не е зареден. Ако използвате вграден видеоклип, опитайте вместо това да използвате началната страница на YouTube. Това може да бъде причинено и от промени в оформлението на YouTube, ако мислите така, направете коментар тук:"
     },
     "invidiousPermissionRefresh": {
         "message": "Браузърът е отменил разрешението, необходимо за функциониране на Invidious и други сайтове на трети страни. Моля, щракнете върху бутона по-долу, за да активирате отново това разрешение."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Всеки път, когато пропуснете сегмент, ще получите известие. Ако времето изглежда грешно, гласувайте против, като щракнете на палец надолу! Можете също така да гласувате в изскачащия прозорец."
-    },
-    "Submitting": {
-        "message": "Изпращане"
     },
     "helpPageSubmitting1": {
         "message": "Подаването може да стане, като кликнете върху логото на SponsorBlock във видео плейъра."
