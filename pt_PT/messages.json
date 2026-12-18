@@ -499,9 +499,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Você está prestes a redefinir a lista de instâncias do Invidious"
     },
-    "invidiousDisabledSafari": {
-        "message": "O suporte ao Invidious não está disponível no Safari de momento devido a um erro no próprio Safari. Quando a Apple corrigir esse erro, o suporte será novamente disponibilizado."
-    },
     "currentInstances": {
         "message": "Instâncias atuais:"
     },
@@ -1833,9 +1830,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Pode ativar, acedendo a about:config e definindo o valor de \"webextensions.storage.sync.enabled\" como verdadeiro."
-    },
-    "storageFull": {
-        "message": "O armazenamento da extensão está cheio. Elimine alguns segmentos não submetidos nas opções."
     },
     "previewSegmentRequired": {
         "message": "Pré-visualize os seus segmentos antes de submeter. Pode fazer isto ao clicar no botão pré-visualizar ou usando o seguinte atalho:",
