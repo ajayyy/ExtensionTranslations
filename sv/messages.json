@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Är du säker på att du vill rensa detta?\n\n"
     },
-    "Unknown": {
-        "message": "Ett fel uppstod vid inskickningen av sponsortiderna, försök igen senare."
-    },
     "sponsorFound": {
         "message": "Denna video har segment i databasen!"
     },
@@ -497,7 +494,7 @@
         "message": "Detta är en ogiltig domän. Den ska ENDAST inkludera domändelen. Exempelvis: invidious.ajay.app"
     },
     "resetInvidiousInstance": {
-        "message": "Återställa Invidious instanslista"
+        "message": "Återställ Invidious instanslista"
     },
     "resetInvidiousInstanceAlert": {
         "message": "Du kommer nu att återställa Invidious instanslista"
@@ -947,8 +944,8 @@
         "message": "manuellt dold"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Kanal-ID:t är inte laddat ännu. Om du använder en inbäddad video, prova att använda YouTube-hemsidan istället. Detta kan också bero på förändringar i layouten hos YouTube och om du tror så är fallet kommentera det här:"
+        "message": "Kanal-ID:t är inte laddat ännu. Om du använder en inbäddad video, prova att använda YouTube-hemsidan istället. Detta kan också bero på förändringar i layouten hos YouTube och om du tror så är fallet kommentera det här:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Webbläsaren har återkallat behörigheten som behövs för att fungera på Invidious och andra tredjepartssajter. Klicka på knappen nedan för att återaktivera denna behörighet."
