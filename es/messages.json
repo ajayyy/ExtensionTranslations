@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "¿Estas seguro de que quieres eliminar esto?\n\n"
     },
-    "Unknown": {
-        "message": "Se ha producido un error enviando tus tiempos de sponsor, por favor inténtalo de nuevo más tarde."
-    },
     "sponsorFound": {
         "message": "¡Este video tiene segmentos en la base de datos!"
     },
@@ -646,7 +643,7 @@
         "message": "Reproduce como si nada se omitiera"
     },
     "category_sponsor": {
-        "message": "Sponsor"
+        "message": "Patrocinador"
     },
     "category_sponsor_description": {
         "message": "Promoción pagada, recomendaciones pagadas y anuncios directos. No para promoción propia o agradecimientos gratuitos a causas/creadores/sitios web/productos que les gusten."
@@ -947,8 +944,8 @@
         "message": "manualmente oculto"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "El ID del canal no está cargado todavía. Si está usando un vídeo incrustado, intente usar la página de inicio de YouTube en su lugar. Esto también podría ser causado por cambios en el diseño de YouTube, si lo cree, haga un comentario aquí:"
+        "message": "El ID del canal no está cargado todavía. Si está usando un vídeo incrustado, intente usar la página de inicio de YouTube en su lugar. Esto también podría ser causado por cambios en el diseño de YouTube, si lo cree, haga un comentario aquí:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "El navegador ha revocado el permiso necesario para funcionar en Invidious y otros sitios de terceros. Por favor, haga clic en el botón de abajo para reactivar este permiso."
