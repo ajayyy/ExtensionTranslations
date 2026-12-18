@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Θετική ψήφος για αυτήν την υποβολή"
     },
-    "reportButtonTitle": {
-        "message": "Αναφορά"
-    },
     "reportButtonInfo": {
         "message": "Αναφορά αυτής της υποβολής ως λανθασμένης."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Να μην ξαναεμφανιστεί"
-    },
-    "hitGoBack": {
-        "message": "Πατήστε αναίρεση παράλειψης για να επιστρέψετε όπου βρισκόσασταν."
     },
     "unskip": {
         "message": "Αναίρεση παράλειψης"
@@ -107,9 +101,6 @@
     "voted": {
         "message": "Ψηφίστηκε!"
     },
-    "serverDown": {
-        "message": "Φαίνεται ότι ο διακομιστής έχει πέσει. Παρακαλώ επικοινωνήστε με τον προγραμματιστή αμέσως."
-    },
     "connectionError": {
         "message": "Παρουσιάστηκε ένα σφάλμα σύνδεσης.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -138,12 +129,6 @@
     "sortSegments": {
         "message": "Ταξινόμηση Τμημάτων"
     },
-    "submitCheck": {
-        "message": "Σίγουρα θέλετε να το υποβάλετε αυτό;"
-    },
-    "voteOnTime": {
-        "message": "Ψηφίστε για κάποιο τμήμα"
-    },
     "Submissions": {
         "message": "Υποβολές"
     },
@@ -163,9 +148,6 @@
     "popupHint": {
         "message": "Συμβουλή: Μπορείτε να ρυθμίσετε συντομεύσεις πλήκτρων για υποβολή στις ρυθμίσεις"
     },
-    "clearTimesButton": {
-        "message": "Σβήσιμο τμημάτων"
-    },
     "Username": {
         "message": "Όνομα χρήστη"
     },
@@ -183,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Ακύρωση επανάληψης κεφαλαίου"
-    },
-    "hideThis": {
-        "message": "Απόκρυψη"
     },
     "collapseChapters": {
         "message": "Σύμπτυξη εσωτερικών κεφαλαίων"
@@ -235,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Αποθήκευσε τις αρνητικές ψήφους των τμημάτων σε ιδιωτικές/ανώνυμες καρτέλες"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Αιτήματα μέσω προθέματος Hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Αντί να ζητάτε τα τμήματα από τον διακομιστή μέσω ολόκληρης της ταυτότητας του βίντεο, στέλνονται μόνο οι πρώτοι 4 κομμένοι χαρακτήρες από την ταυτότητα του βίντεο. Ο διακομιστής στέλνει πίσω δεδομένα για όλα τα βίντεο με παρόμοιους κομμένους χαρακτήρες."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Εμφάνιση κατηγοριών στο μενού υποβολής ακόμα και χωρίς άδεια υποβολής"
@@ -301,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Έναρξη/Τέλος τμήματος",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Άνοιγμα μενού υποβολής",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -405,12 +374,6 @@
     "voted_on": {
         "message": "Ψηφίστηκε το {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Απενεργοποίηση Αυτόματης Παράλειψης"
-    },
-    "enableAutoSkip": {
-        "message": "Ενεργοποίηση Αυτόματης Παράλειψης"
     },
     "audioNotification": {
         "message": "Ηχητική ειδοποίηση κατά την παράληψη"
@@ -941,8 +904,8 @@
         "message": "χειροκίνητη απόκρυψη"
     },
     "channelDataNotFound": {
-        "message": "Η ταυτότητα καναλιού δεν έχει φορτώσει ακόμα. Εάν χρησιμοποιείτε ενσωματωμένο βίντεο, δοκιμάστε αντιθέτως να το ανοίξετε στο YouTube. Μπορεί επίσης να ευθύνονται αλλαγές στη διάταξη του YouTube, εάν το πιστεύετε, γράψτε ένα σχόλιο εδώ:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "Η ταυτότητα καναλιού δεν έχει φορτώσει ακόμα. Εάν χρησιμοποιείτε ενσωματωμένο βίντεο, δοκιμάστε αντιθέτως να το ανοίξετε στο YouTube. Μπορεί επίσης να ευθύνονται αλλαγές στη διάταξη του YouTube, εάν το πιστεύετε, γράψτε ένα σχόλιο εδώ:"
     },
     "invidiousPermissionRefresh": {
         "message": "Το πρόγραμμα περιήγησης έχει ανακαλέσει την άδεια που απαιτείται για να λειτουργήσει σε Invidious και άλλους ιστότοπους τρίτων. Παρακαλώ κάντε κλικ στο παρακάτω κουμπί για να επανενεργοποιήσετε αυτή την άδεια."
@@ -1073,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Κάθε φορά που παραλείπετε κάποιο τμήμα, θα λαμβάνετε ειδοποίηση. Εάν ο συγχρονισμός σας φαίνεται λάθος, ψηφίστε αρνητικά πατώντας το εικονίδιο! Μπορείτε επίσης να ψηφίσετε μέσω του αναδυόμενου παράθυρου."
-    },
-    "Submitting": {
-        "message": "Υποβολή"
     },
     "helpPageSubmitting1": {
         "message": "Η υποβολή μπορεί να γίνει κάνοντας κλικ στο λογότυπο του SponsorBlock στο πρόγραμμα αναπαραγωγής βίντεο."
