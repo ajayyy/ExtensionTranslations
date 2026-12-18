@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "இதை அழிக்க விரும்புகிறீர்களா?\n\n"
     },
-    "Unknown": {
-        "message": "உங்கள் ஸ்பான்சர் நேரங்களைச் சமர்ப்பிப்பதில் பிழை ஏற்பட்டது, தயவுசெய்து பின்னர் மீண்டும் முயற்சிக்கவும்."
-    },
     "sponsorFound": {
         "message": "இந்த வீடியோவில் தரவுத்தளத்தில் பகுதிகள் உள்ளன!"
     },
@@ -947,8 +944,8 @@
         "message": "கைமுறையாக மறைக்கப்பட்டது"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "சேனல் ID இன்னும் ஏற்றப்படவில்லை. நீங்கள் உட்பொதிக்கப்பட்ட வீடியோவைப் பயன்படுத்துகிறீர்கள் என்றால், YouTube முகப்புப்பக்கத்தைப் பயன்படுத்த முயற்சிக்கவும். YouTube தளவமைப்பில் மாற்றங்களாலும் இது ஏற்படலாம், அப்படி நினைத்தால், இங்கே கருத்து தெரிவிக்கவும்:"
+        "message": "சேனல் ID இன்னும் ஏற்றப்படவில்லை. நீங்கள் உட்பொதிக்கப்பட்ட வீடியோவைப் பயன்படுத்துகிறீர்கள் என்றால், YouTube முகப்புப்பக்கத்தைப் பயன்படுத்த முயற்சிக்கவும். YouTube தளவமைப்பில் மாற்றங்களாலும் இது ஏற்படலாம், அப்படி நினைத்தால், இங்கே கருத்து தெரிவிக்கவும்:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Invidious மற்றும் பிற மூன்றாம் தரப்பு தளங்களில் செயல்பட தேவையான அனுமதியை உலாவி ரத்து செய்துவிட்டது. இந்த அனுமதியை மீண்டும் இயக்க கீழே உள்ள பொத்தானைக் கிளிக் செய்யவும்."
