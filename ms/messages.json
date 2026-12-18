@@ -29,9 +29,6 @@
     "upvoteButtonInfo": {
         "message": "Sokong penyerahan ini"
     },
-    "reportButtonTitle": {
-        "message": "Lapor"
-    },
     "reportButtonInfo": {
         "message": "Laporkan penyerahan ini sebagai tidak betul."
     },
@@ -43,9 +40,6 @@
     },
     "Hide": {
         "message": "Jangan Tunjukkan"
-    },
-    "hitGoBack": {
-        "message": "Tekan langgan untuk sampai ke tempat asal anda."
     },
     "unskip": {
         "message": "Hentikan"
@@ -95,9 +89,6 @@
     "voted": {
         "message": "Mengundi!"
     },
-    "serverDown": {
-        "message": "Nampaknya pelayan tidak berfungsi. Segera hubungi dev."
-    },
     "segmentsStillLoading": {
         "message": "Segmen masih dimuatkan..."
     },
@@ -115,12 +106,6 @@
     },
     "sortSegments": {
         "message": "Susun Segmen"
-    },
-    "submitCheck": {
-        "message": "Adakah anda pasti mahu menghantarnya?"
-    },
-    "voteOnTime": {
-        "message": "Undi Segmen"
     },
     "Submissions": {
         "message": "Penyerahan"
@@ -141,9 +126,6 @@
     "popupHint": {
         "message": "Petunjuk: Anda boleh menetapkan kunci untuk dihantar dalam pilihan"
     },
-    "clearTimesButton": {
-        "message": "Jelas Masa"
-    },
     "Username": {
         "message": "Nama pengguna"
     },
@@ -155,9 +137,6 @@
     },
     "copySegmentID": {
         "message": "Salin ID Segmen"
-    },
-    "hideThis": {
-        "message": "Sembunyikan ini"
     },
     "Options": {
         "message": "Pilihan"
@@ -197,12 +176,6 @@
     },
     "trackDownvotesWarning": {
         "message": "Amaran: Melumpuhkan ini akan padam semua undi turun yang tersimpan sebelum ini"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Pertanyaan Oleh Awalan Hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Daripada meminta segmen dari pelayan menggunakan videoID, 4 watak pertama hash videoID dihantar. Pelayan ini akan menghantar kembali data untuk semua video dengan hash yang serupa."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Tunjuk kategori dalam menu penghantaran walaupun tanpa kebenaran penghantaran"
@@ -324,12 +297,6 @@
     "skipped_to_category": {
         "message": "Melangkau kepada {0}",
         "description": "Used for skipping to things (Skipped to Highlight)"
-    },
-    "disableAutoSkip": {
-        "message": "Lumpuhkan Langkau Auto"
-    },
-    "enableAutoSkip": {
-        "message": "Dayakan Langkau Auto"
     },
     "audioNotification": {
         "message": "Pemberitahuan Audio Semasa Langkau"
@@ -786,8 +753,8 @@
         "message": "disembunyikan secara manual"
     },
     "channelDataNotFound": {
-        "message": "ID saluran tidak dimuatkan lagi. Jika anda menggunakan video terbenam, cuba gunakan laman utama YouTube sebaliknya. Ini juga boleh disebabkan perubahan di dalam susun atur YouTube, jika anda fikir begitu, buat komen di sini:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID saluran tidak dimuatkan lagi. Jika anda menggunakan video terbenam, cuba gunakan laman utama YouTube sebaliknya. Ini juga boleh disebabkan perubahan di dalam susun atur YouTube, jika anda fikir begitu, buat komen di sini:"
     },
     "invidiousPermissionRefresh": {
         "message": "Pelayar telah membatalkan kebenaran diperlukan untuk berfungsi di Invidious dan laman pihak ke-3 yang lain. Sila tekan butang di bawah untuk aktifkan semula kebenaran ini."
@@ -900,9 +867,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Apabila anda melangkau sebuah segmen, anda akan dapat notis. Jika masa nampak salah mengundi turun dengan menekan undi turun! Anda boleh juga undi di dalam pop timbul."
-    },
-    "Submitting": {
-        "message": "Menghantar"
     },
     "helpPageCopyOfDatabase2": {
         "message": "Kod sumber tersedia secara percuma. Jadi, walaupun sesuatu berlaku pada saya, penghantaran anda tidak hilang."
