@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "આ સબમિશનને અપવોટ કરો"
     },
-    "reportButtonTitle": {
-        "message": "રિપોર્ટ કરો"
-    },
     "reportButtonInfo": {
         "message": "આ સબમિશનને ખોટા તરીકે રિપોર્ટ કરો."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "ક્યારેય બતાવો નહીં"
-    },
-    "hitGoBack": {
-        "message": "તમે જ્યાંથી આવ્યા છો ત્યાં પાછા જવા માટે અનસ્કિપ દબાવો."
     },
     "unskip": {
         "message": "અનસ્કિપ"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "વોટ કર્યું!"
     },
-    "serverDown": {
-        "message": "એવું લાગે છે કે સર્વર ડાઉન છે. તરત જ ડેવલપરનો સંપર્ક કરો."
-    },
     "connectionError": {
         "message": "કનેક્શન ભૂલ આવી છે.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "સેગમેન્ટ્સ ગોઠવો"
     },
-    "submitCheck": {
-        "message": "શું તમે ખરેખર આ સબમિટ કરવા માંગો છો?"
-    },
-    "voteOnTime": {
-        "message": "સેગમેન્ટ પર વોટ કરો"
-    },
     "Submissions": {
         "message": "સબમિશન્સ"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "સંકેત: તમે વિકલ્પોમાં સબમિટ કરવા માટે કીબાઇન્ડ સેટ કરી શકો છો"
     },
-    "clearTimesButton": {
-        "message": "સમય સાફ કરો"
-    },
     "Username": {
         "message": "વપરાશકર્તાનામ"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "પ્રકરણ અનલૂપ કરો"
-    },
-    "hideThis": {
-        "message": "આ છુપાવો"
     },
     "collapseChapters": {
         "message": "આંતરિક પ્રકરણો સંકુચિત કરો"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "ખાનગી/ઇનકોગ્નિટો ટૅબ્સમાં સેગમેન્ટ ડાઉનવોટ્સ સ્ટોર કરો"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "હેશ પ્રીફિક્સ દ્વારા ક્વેરી કરો"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "વિડિઓ ID નો ઉપયોગ કરીને સર્વરથી સેગમેન્ટ્સની વિનંતી કરવાને બદલે, વિડિઓ ID ના હેશના પ્રથમ 4 અક્ષરો મોકલવામાં આવે છે. આ સર્વર સમાન હેશ ધરાવતા બધા વિડિઓઝ માટે ડેટા પાછો મોકલશે."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "સબમિશન પરવાનગી વિના પણ સબમિશન મેનુમાં શ્રેણીઓ બતાવો"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "સેગમેન્ટ શરૂ/બંધ કરો",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "સબમિશન મેનુ ખોલો",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "{0} પર વોટ કર્યું",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "ઓટો સ્કિપ અક્ષમ કરો"
-    },
-    "enableAutoSkip": {
-        "message": "ઓટો સ્કિપ સક્ષમ કરો"
     },
     "audioNotification": {
         "message": "સ્કિપ પર ઓડિયો સૂચના"
@@ -944,8 +907,8 @@
         "message": "મેન્યુઅલી છુપાયેલ"
     },
     "channelDataNotFound": {
-        "message": "ચેનલ ID હજી લોડ થયું નથી. જો તમે એમ્બેડેડ વિડિઓનો ઉપયોગ કરી રહ્યા છો, તો તેના બદલે YouTube હોમપેજનો ઉપયોગ કરવાનો પ્રયાસ કરો. આ YouTube લેઆઉટમાં ફેરફારને કારણે પણ થઈ શકે છે, જો તમને એમ લાગે તો, અહીં ટિપ્પણી કરો:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ચેનલ ID હજી લોડ થયું નથી. જો તમે એમ્બેડેડ વિડિઓનો ઉપયોગ કરી રહ્યા છો, તો તેના બદલે YouTube હોમપેજનો ઉપયોગ કરવાનો પ્રયાસ કરો. આ YouTube લેઆઉટમાં ફેરફારને કારણે પણ થઈ શકે છે, જો તમને એમ લાગે તો, અહીં ટિપ્પણી કરો:"
     },
     "invidiousPermissionRefresh": {
         "message": "બ્રાઉઝરે Invidious અને અન્ય તૃતીય-પક્ષ સાઇટ્સ પર કાર્ય કરવા માટે જરૂરી પરવાનગી રદ કરી છે. આ પરવાનગી ફરીથી સક્રિય કરવા માટે કૃપા કરીને નીચેના બટન પર ક્લિક કરો."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "જ્યારે પણ તમે સેગમેન્ટ છોડો છો, ત્યારે તમને સૂચના મળશે. જો સમય ખોટો લાગે તો ડાઉનવોટ પર ક્લિક કરીને ડાઉનવોટ કરો! તમે પોપઅપમાં પણ વોટ કરી શકો છો."
-    },
-    "Submitting": {
-        "message": "સબમિટ કરી રહ્યું છે"
     },
     "helpPageSubmitting1": {
         "message": "વિડિઓ પ્લેયરમાં SponsorBlock લોગો પર ક્લિક કરીને સબમિટ કરી શકાય છે."
