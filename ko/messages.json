@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "정말로 초기화할까요?\n\n"
     },
-    "Unknown": {
-        "message": "\"후원이나 협찬\" 구간을 제출하는 동안 오류가 발생했어요. 나중에 다시 시도해주세요."
-    },
     "sponsorFound": {
         "message": "이 동영상은 데이터베이스에 있는 구간을 포함해요!"
     },
@@ -947,8 +944,8 @@
         "message": "수동으로 숨겨짐"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "채널 ID를 불러오지 못했어요. 임베디드 동영상인 경우, YouTube 홈페이지에서 시도해보세요. YouTube 레이아웃 변화로 인해 발생한 문제일 수도 있어요. 그렇게 생각하신다면 다음 사이트에서 의견을 남겨주세요: "
+        "message": "채널 ID를 불러오지 못했어요. 임베디드 동영상인 경우, YouTube 홈페이지에서 시도해보세요. YouTube 레이아웃 변화로 인해 발생한 문제일 수도 있어요. 그렇게 생각하신다면 다음 사이트에서 의견을 남겨주세요: ",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "브라우저가 Invidious와 다른 제삼자 사이트에서 동작하기 위한 권한을 회수했어요. 이 권한을 다시 부여하려면 아래 버튼을 눌러주세요."
