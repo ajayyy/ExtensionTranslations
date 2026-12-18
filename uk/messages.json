@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Ви впевнені, що хочете очистити це?\n\n"
     },
-    "Unknown": {
-        "message": "При надсиланні спонсорського сегмента сталася помилка. Будь ласка, спробуйте пізніше."
-    },
     "sponsorFound": {
         "message": "У базі є сегменти для цього відео!"
     },
@@ -947,8 +944,8 @@
         "message": "приховано вручну"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "ID каналу ще не завантажено. Якщо ви переглядаєте вбудоване відео, спробуйте відкрити його безпосередньо на YouTube. Це також може бути наслідком змін у дизайні YouTube; якщо ви так вважаєте, залиште коментар тут:"
+        "message": "ID каналу ще не завантажено. Якщо ви переглядаєте вбудоване відео, спробуйте відкрити його безпосередньо на YouTube. Це також може бути наслідком змін у дизайні YouTube; якщо ви так вважаєте, залиште коментар тут:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "Браузер скасував дозволи, необхідні для роботи на Invidious та інших сторонніх ресурсах. Будь ласка, натисніть кнопку нижче, щоб поновити цей дозвіл."
