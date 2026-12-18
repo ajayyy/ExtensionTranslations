@@ -83,9 +83,6 @@
     "clearThis": {
         "message": "Segur que voleu esborrar això?\n\n"
     },
-    "Unknown": {
-        "message": "S'ha produït un error en enviar els temps d'anunciant, torneu-ho a provar més endavant."
-    },
     "sponsorFound": {
         "message": "Aquest vídeo té segments a la base de dades!"
     },
@@ -947,8 +944,8 @@
         "message": "ocultat manualment"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "L'ID del canal encara no s'ha carregat. Si estàs utilitzant un vídeo incrustat, prova d'utilitzar la pàgina d'inici de YouTube. Això també podria ser causat per canvis en el disseny de YouTube; si ho creus així, deixa un comentari aquí:"
+        "message": "L'ID del canal encara no s'ha carregat. Si estàs utilitzant un vídeo incrustat, prova d'utilitzar la pàgina d'inici de YouTube. Això també podria ser causat per canvis en el disseny de YouTube; si ho creus així, deixa un comentari aquí:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "invidiousPermissionRefresh": {
         "message": "El navegador ha revocat el permís necessari per funcionar a Invidious i altres llocs de tercers. Fes clic al botó de sota per reactivar aquest permís."
