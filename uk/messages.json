@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Проголосувати «за» цей сегмент"
     },
-    "reportButtonTitle": {
-        "message": "Звіт"
-    },
     "reportButtonInfo": {
         "message": "Повідомити, що цей сегмент неправильний."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Сховати"
-    },
-    "hitGoBack": {
-        "message": "Натисніть «Скасувати пропуск», щоб повернутися туди, де ви були."
     },
     "unskip": {
         "message": "Скасувати пропуск"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Голос зарахований!"
     },
-    "serverDown": {
-        "message": "Схоже, сервер не працює. Негайно зв’яжіться з розробником."
-    },
     "connectionError": {
         "message": "Виникла помилка з’єднання.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Сортувати сегменти"
     },
-    "submitCheck": {
-        "message": "Ви впевнені, що хочете надіслати це?"
-    },
-    "voteOnTime": {
-        "message": "Проголосувати за сегмент"
-    },
     "Submissions": {
         "message": "Надіслано сегментів"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Підказка: Ви можете налаштувати комбінації клавіші для надсилання в параметрах"
     },
-    "clearTimesButton": {
-        "message": "Очистити час"
-    },
     "Username": {
         "message": "Ім’я користувача"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Вимкнути зациклення розділу"
-    },
-    "hideThis": {
-        "message": "Приховати це"
     },
     "collapseChapters": {
         "message": "Згорнути внутрішні розділи"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Зберігати негативні оцінки сегментів у приватних вкладках та режимі інкогніто"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Запит за префіксом хешу"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Замість того, щоб запитувати дані про сегменти за ідентифікатором відео (videoID), на сервер будуть надсилатися лише перші 4 символи хешу цього ідентифікатора. Сервер поверне дані для всіх відео зі схожими хешами."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Показувати категорії в меню надсилання навіть без прав на публікацію сегментів"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Початок/кінець сегмента",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Відкрити меню надсилання",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Оцінено: {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Вимкнути автоматичний пропуск"
-    },
-    "enableAutoSkip": {
-        "message": "Увімкнути автоматичний пропуск"
     },
     "audioNotification": {
         "message": "Звукове сповіщення при пропуску"
@@ -944,8 +907,8 @@
         "message": "приховано вручну"
     },
     "channelDataNotFound": {
-        "message": "ID каналу ще не завантажено. Якщо ви переглядаєте вбудоване відео, спробуйте відкрити його безпосередньо на YouTube. Це також може бути наслідком змін у дизайні YouTube; якщо ви так вважаєте, залиште коментар тут:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID каналу ще не завантажено. Якщо ви переглядаєте вбудоване відео, спробуйте відкрити його безпосередньо на YouTube. Це також може бути наслідком змін у дизайні YouTube; якщо ви так вважаєте, залиште коментар тут:"
     },
     "invidiousPermissionRefresh": {
         "message": "Браузер скасував дозволи, необхідні для роботи на Invidious та інших сторонніх ресурсах. Будь ласка, натисніть кнопку нижче, щоб поновити цей дозвіл."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Щоразу, коли сегмент пропускається, ви отримуватимете сповіщення. Якщо час пропуску здається неправильним — поставте дизлайк! Ви також можете проголосувати в меню розширення."
-    },
-    "Submitting": {
-        "message": "Надсилання"
     },
     "helpPageSubmitting1": {
         "message": "Надіслати сегмент можна, натиснувши на логотип SponsorBlock у відеоплеєрі."
