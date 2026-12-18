@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Гласај за овај поднесак"
     },
-    "reportButtonTitle": {
-        "message": "Пријави"
-    },
     "reportButtonInfo": {
         "message": "Пријави овај поднесак као нетачан."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Никад не приказуј"
-    },
-    "hitGoBack": {
-        "message": "Притисните „Назад” да бисте се вратили."
     },
     "unskip": {
         "message": "Назад"
@@ -107,9 +101,6 @@
     "voted": {
         "message": "Глас поднесен!"
     },
-    "serverDown": {
-        "message": "Чини се да сервер није у функцији. Одмах контактирајте програмера."
-    },
     "connectionError": {
         "message": "Дошло је до грешке у вези.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -138,12 +129,6 @@
     "sortSegments": {
         "message": "Сортирање сегмената"
     },
-    "submitCheck": {
-        "message": "Желите ли заиста да поднесете ово?"
-    },
-    "voteOnTime": {
-        "message": "Гласање за сегмент"
-    },
     "Submissions": {
         "message": "Поднесци"
     },
@@ -163,9 +148,6 @@
     "popupHint": {
         "message": "Савет: Можете подесити тастерске пречице за подношење у опцијама"
     },
-    "clearTimesButton": {
-        "message": "Очисти времена"
-    },
     "Username": {
         "message": "Корисничко име"
     },
@@ -183,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Без понављања поглавља"
-    },
-    "hideThis": {
-        "message": "Сакриј ово"
     },
     "collapseChapters": {
         "message": "Сакриј унутрашња поглавља"
@@ -235,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Чувај гласове против сегмента у приватним/инкогнито картицама"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Упит по префиксу хеша"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Уместо захтевања сегмената од сервера помоћу ID-а видео снимка, шаљу се прва 4 знака хеша ID-а видео снимка. Овај сервер ће послати податке за све видео снимке са сличним хешовима."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Прикажи категорије у менију за подношење, чак и без дозволе за подношење"
@@ -301,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Започињање/завршавање сегмента",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Отварање менија за подношење",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -405,12 +374,6 @@
     "voted_on": {
         "message": "Гласано за категорију {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Онемогући аутоматско прескакање"
-    },
-    "enableAutoSkip": {
-        "message": "Омогући аутоматско прескакање"
     },
     "audioNotification": {
         "message": "Звучно обавештење при прескакању"
@@ -941,8 +904,8 @@
         "message": "ручно скривено"
     },
     "channelDataNotFound": {
-        "message": "ID канала још није учитан. Ако користите уграђени видео снимак, покушајте да користите YouTube почетну страницу. Ово такође може бити узроковано променама у изгледу YouTube-а, ако тако мислите, оставите коментар овде:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID канала још није учитан. Ако користите уграђени видео снимак, покушајте да користите YouTube почетну страницу. Ово такође може бити узроковано променама у изгледу YouTube-а, ако тако мислите, оставите коментар овде:"
     },
     "invidiousPermissionRefresh": {
         "message": "Прегледач је опозвао дозволу потребну за функционисање на Invidious-у и другим сајтовима трећих страна. Кликните на дугме испод да бисте поново активирали ову дозволу."
@@ -1073,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Кад год прескочите сегмент, добићете обавештење. Ако вам се чини да је време погрешно, гласајте против тако што ћете кликнути на „Гласај против”! Такође, можете гласати у искачућем прозору."
-    },
-    "Submitting": {
-        "message": "Подношење"
     },
     "helpPageSubmitting1": {
         "message": "Подношење се може извршити кликом на логотип SponsorBlock-а у видео плејеру."
