@@ -71,9 +71,6 @@
     "clearThis": {
         "message": "Er du sikker på at du vil tømme dette?\n\n"
     },
-    "Unknown": {
-        "message": "Det oppstod en feil under innsending av sponsortidene dine, vennligst prøv igjen senere."
-    },
     "sponsorFound": {
         "message": "Denne videoen har segmenter i databasen!"
     },
@@ -725,8 +722,8 @@
         "message": "manuelt skjult"
     },
     "channelDataNotFound": {
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
-        "message": "Kanal-ID er ikke lastet enda. Hvis du bruker en innebygd video, prøv å bruke YouTube-hjemmesiden i stedet. Dette kan også forårsakes av endringer i YouTube-oppsett, hvis du mistenker det, kommenter her:"
+        "message": "Kanal-ID er ikke lastet enda. Hvis du bruker en innebygd video, prøv å bruke YouTube-hjemmesiden i stedet. Dette kan også forårsakes av endringer i YouTube-oppsett, hvis du mistenker det, kommenter her:",
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
     },
     "acceptPermission": {
         "message": "Godta tillatelse"
