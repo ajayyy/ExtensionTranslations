@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Glasaj za ovaj unos"
     },
-    "reportButtonTitle": {
-        "message": "Prijavi"
-    },
     "reportButtonInfo": {
         "message": "Prijavi unos kao nesipravan."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Nikad ne prikazuj"
-    },
-    "hitGoBack": {
-        "message": "Klikni unskip kako bi se vratio otkuda si došao."
     },
     "unskip": {
         "message": "Ne preskači"
@@ -110,9 +104,6 @@
     "voted": {
         "message": "Glas podnešen!"
     },
-    "serverDown": {
-        "message": "Čini se da server ne radi. Kontaktiraj razvojne programere odmah."
-    },
     "connectionError": {
         "message": "Došlo je do pogreške veze.",
         "description": "Appears in the popup above the refresh button if an error occurred when attempting to send a request. The error code or message will be appended below this string."
@@ -141,12 +132,6 @@
     "sortSegments": {
         "message": "Razvrstaj segmente"
     },
-    "submitCheck": {
-        "message": "Jesi li siguran da želiš unijeti ovo?"
-    },
-    "voteOnTime": {
-        "message": "Glasaj za isječak"
-    },
     "Submissions": {
         "message": "Prijava"
     },
@@ -166,9 +151,6 @@
     "popupHint": {
         "message": "Savjet: Možete namjestiti tipke za podnošenje u opcijama"
     },
-    "clearTimesButton": {
-        "message": "Očisti vremena"
-    },
     "Username": {
         "message": "Korisničko ime"
     },
@@ -186,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Prekini ponavljanje poglavlja"
-    },
-    "hideThis": {
-        "message": "Sakrij ovo"
     },
     "collapseChapters": {
         "message": "Sažmi unutarnja poglavlja"
@@ -238,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Spremi glasanja protiv segmenta u privatne/inkognito kartice"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Upit po prefiksu kontrolnog identifikacijskog broja"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Umjesto zahtijeva za segmentima s poslužitelja koristeći videoID, prva 4 znaka sigurnosnog kontrolnog broja video ID-a su poslani. Taj poslužitelj poslat će nazad podatke za sva videa sa sličnim sigurnosnim kontrolnim brojevima."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Prikaži kategorije u izborniku za slanje čak i bez dopuštenja za slanje"
@@ -304,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Pokreni/prekini segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Otvori preglednik prijava",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -408,12 +377,6 @@
     "voted_on": {
         "message": "Glasano za {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Deaktiviraj automatsko preskakanje"
-    },
-    "enableAutoSkip": {
-        "message": "Aktiviraj automatsko preskakanje"
     },
     "audioNotification": {
         "message": "Zvučna obavijest pri preskakanju"
@@ -944,8 +907,8 @@
         "message": "ručno skriveno"
     },
     "channelDataNotFound": {
-        "message": "ID kanala još nije učitan. Ako koristite ugrađeni video, pokušajte umjesto toga koristiti YouTube početnu stranicu. To također može biti uzrokovano promjenama u YouTube izgledu; ako mislite da je tako, ostavite komentar ovdje:",
-        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at."
+        "description": "This error appears in an alert when they try to whitelist a channel and the extension is unable to determine what channel they are looking at.",
+        "message": "ID kanala još nije učitan. Ako koristite ugrađeni video, pokušajte umjesto toga koristiti YouTube početnu stranicu. To također može biti uzrokovano promjenama u YouTube izgledu; ako mislite da je tako, ostavite komentar ovdje:"
     },
     "invidiousPermissionRefresh": {
         "message": "Preglednik je opozvao dopuštenje potrebno za funkcioniranje na Invidiousu i drugim stranicama trećih strana. Pritisni donji gumb za ponovno aktiviranje ove dozvole."
@@ -1076,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Kadgod preskoči segment, dobit ćeš obavijest. Ako se vrijeme čini pogrešnim, glasaj protiv pritiskom gumba „Glasaj protiv”! Glasati možeš i u skočnom prozoru."
-    },
-    "Submitting": {
-        "message": "Slanje"
     },
     "helpPageSubmitting1": {
         "message": "Slanje se može obaviti klikom na SponsorBlock logotip u playeru videa."
