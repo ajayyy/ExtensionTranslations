@@ -475,9 +475,6 @@
     "resetInvidiousInstanceAlert": {
         "message": "Lähtestad Invidiouse eksemplaride nimekirja"
     },
-    "invidiousDisabledSafari": {
-        "message": "Invidioust ei toetata hetkel Safaris brauserisisese tõrke tõttu. Siis kui Apple tõrke kõrvaldab, taastatakse Invidiouse toetus."
-    },
     "currentInstances": {
         "message": "Praegused eksemplarid:"
     },
