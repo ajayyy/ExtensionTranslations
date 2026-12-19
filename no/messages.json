@@ -32,9 +32,6 @@
     "upvoteButtonInfo": {
         "message": "Gi plusstemme til denne innsendingen"
     },
-    "reportButtonTitle": {
-        "message": "Rapporter"
-    },
     "reportButtonInfo": {
         "message": "Rapporter inn denne innsendingen som en feil."
     },
@@ -46,9 +43,6 @@
     },
     "Hide": {
         "message": "Aldri vis"
-    },
-    "hitGoBack": {
-        "message": "Klikk \"Angre hopp\" for å gå til dit du hoppet fra."
     },
     "unskip": {
         "message": "Angre hopp"
@@ -70,9 +64,6 @@
     },
     "clearThis": {
         "message": "Er du sikker på at du vil tømme dette?\n\n"
-    },
-    "Unknown": {
-        "message": "Det oppstod en feil under innsending av sponsortidene dine, vennligst prøv igjen senere."
     },
     "sponsorFound": {
         "message": "Denne videoen har segmenter i databasen!"
@@ -101,9 +92,6 @@
     "voted": {
         "message": "Du har stemt!"
     },
-    "serverDown": {
-        "message": "Det ser ut til at tjeneren er nede. Kontakt utvikleren umiddelbart."
-    },
     "segmentsStillLoading": {
         "message": "Segmenter laster fortsatt..."
     },
@@ -128,12 +116,6 @@
     "sortSegments": {
         "message": "Sorter Segmenter"
     },
-    "submitCheck": {
-        "message": "Er du sikker på at du vil sende inn dette?"
-    },
-    "voteOnTime": {
-        "message": "Stem på et segment"
-    },
     "Submissions": {
         "message": "Innsendinger"
     },
@@ -153,9 +135,6 @@
     "popupHint": {
         "message": "Hint: Du kan sette opp hurtigtaster for innsending i innstillingene"
     },
-    "clearTimesButton": {
-        "message": "Tøm tidspunkter"
-    },
     "Username": {
         "message": "Brukernavn"
     },
@@ -167,9 +146,6 @@
     },
     "copySegmentID": {
         "message": "Kopier Segment-ID"
-    },
-    "hideThis": {
-        "message": "Skjul dette"
     },
     "Options": {
         "message": "Valg"
@@ -212,12 +188,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Lagre segment-nedstemminger i privat-/inkognitofaner"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Forespør ut i fra saltings-prefiks"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "I stedet for å forespørre segmenter fra tjeneren ut i fra video-ID-en, blir de første 4 tegnene i saltingskoden til video-ID-en sendt. Denne tjeneren vil svare tilbake med data for alle videoer med lignende saltingskoder."
     },
     "showNotice": {
         "message": "Vis varselet igjen"
@@ -353,12 +323,6 @@
     "skipped_to_category": {
         "message": "Hoppet til {0}",
         "description": "Used for skipping to things (Skipped to Highlight)"
-    },
-    "disableAutoSkip": {
-        "message": "Skru av autohopping"
-    },
-    "enableAutoSkip": {
-        "message": "Skru på autohopping"
     },
     "audioNotification": {
         "message": "Lydvarsel ved hopp"
@@ -827,9 +791,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Hver gang du hopper over et segment vil du få et varsel. Hvis tidtakingen ser feil ut, stem ned ved å klikke på nedstemming! Du kan også stemme i oppsprettsvinduet."
-    },
-    "Submitting": {
-        "message": "Innsending"
     },
     "helpPageCopyOfDatabase2": {
         "message": "Kildekoden er fritt tilgjengelig. Så selv om noe skulle skje med meg vil ikke dine bidrag gå tapt."

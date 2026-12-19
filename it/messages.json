@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Vota questo contributo"
     },
-    "reportButtonTitle": {
-        "message": "Segnala"
-    },
     "reportButtonInfo": {
         "message": "Segnala questo contributo come non corretto."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Non mostrare più"
-    },
-    "hitGoBack": {
-        "message": "Premi non saltare per tornare da dove sei venuto."
     },
     "unskip": {
         "message": "Non saltare"
@@ -79,9 +73,6 @@
     },
     "clearThis": {
         "message": "Sei sicuro di volerlo cancellare?\n\n"
-    },
-    "Unknown": {
-        "message": "Si è verificato un errore durante l'invio del segmento, per favore riprova più tardi."
     },
     "sponsorFound": {
         "message": "Questo video ha dei segmenti nel database!"
@@ -109,9 +100,6 @@
     },
     "voted": {
         "message": "Votato!"
-    },
-    "serverDown": {
-        "message": "Sembra che il server non funzioni. Contatta subito lo sviluppatore."
     },
     "connectionError": {
         "message": "Si è verificato un errore di connessione.",
@@ -141,12 +129,6 @@
     "sortSegments": {
         "message": "Ordina segmenti"
     },
-    "submitCheck": {
-        "message": "Sei sicuro di volerlo inviare?"
-    },
-    "voteOnTime": {
-        "message": "Vota un segmento"
-    },
     "Submissions": {
         "message": "Contributi"
     },
@@ -166,9 +148,6 @@
     "popupHint": {
         "message": "Suggerimento: puoi configurare dei comandi rapidi nelle opzioni"
     },
-    "clearTimesButton": {
-        "message": "Cancella minutaggio"
-    },
     "Username": {
         "message": "Nome utente"
     },
@@ -186,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Non ripetere capitolo"
-    },
-    "hideThis": {
-        "message": "Nascondi"
     },
     "collapseChapters": {
         "message": "Comprimi capitoli interni"
@@ -238,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Memorizza i voti negativi ai segmenti in schede private/in incognito"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Ricerca tramite prefisso hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Invece di richiedere i segmenti dal server utilizzando l'ID del video, viene inviato un hash dei primi 4 caratteri dell'ID. Questo server invierà i dati per tutti i video con hash simili."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Mostra le categorie nel menu d'invio anche senza l'autorizzazione all'invio"
@@ -304,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Inizio/Fine segmento",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Apri menu' di invio",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -409,12 +375,6 @@
         "message": "Votato il {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Disabilita Salto Automatico"
-    },
-    "enableAutoSkip": {
-        "message": "Abilita Salto Automatico"
-    },
     "audioNotification": {
         "message": "Notifiche Audio per Salta"
     },
@@ -498,9 +458,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Stai per reimpostare la lista di istanze di Invidious"
-    },
-    "invidiousDisabledSafari": {
-        "message": "Al momento il supporto Invidious non è disponibile in Safari a causa di un difetto in Safari. Quando Apple correggerà il difetto, sarà aggiunto di nuovo."
     },
     "currentInstances": {
         "message": "Istanze Attuali:"
@@ -1079,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Ogni volta che salti un segmento, sarai avvisato. Se il momento sembra sbagliato, vota in negativo cliccando downvote! Puoi anche votare nel popup."
-    },
-    "Submitting": {
-        "message": "Inviando"
     },
     "helpPageSubmitting1": {
         "message": "L'invio può essere fatto cliccando il logo SponsorBlock nel riproduttore video."
@@ -1833,9 +1787,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Puoi abilitarlo andando in about: config e impostando i valori di \"webextensions.storage.sync.enabled\" e \"webextensions.storage.sync.kinto\" a true."
-    },
-    "storageFull": {
-        "message": "L'archiviazione dell'estensione è piena. Ti preghiamo di eliminare qualche segmento non inviato nelle opzioni."
     },
     "previewSegmentRequired": {
         "message": "Si prega di visualizzare i segmenti prima di inviarli. È possibile farlo cliccando sul pulsante di anteprima o utilizzando la seguente scorciatoia:",

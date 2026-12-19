@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "为这个提交点赞"
     },
-    "reportButtonTitle": {
-        "message": "报告"
-    },
     "reportButtonInfo": {
         "message": "报告此提交不正确。"
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "不再显示"
-    },
-    "hitGoBack": {
-        "message": "点击取消跳过以回到您原来的样子。"
     },
     "unskip": {
         "message": "取消跳过"
@@ -79,9 +73,6 @@
     },
     "clearThis": {
         "message": "您确定要清空它吗？\n\n"
-    },
-    "Unknown": {
-        "message": "提交您的赞助商广告时间时出错。请稍后再试。"
     },
     "sponsorFound": {
         "message": "此视频在数据库中存在可跳片段！"
@@ -109,9 +100,6 @@
     },
     "voted": {
         "message": "已投票！"
-    },
-    "serverDown": {
-        "message": "服务器似乎已宕机。请立即联系开发者。"
     },
     "connectionError": {
         "message": "发生了连接错误。",
@@ -141,12 +129,6 @@
     "sortSegments": {
         "message": "排序片段"
     },
-    "submitCheck": {
-        "message": "您确定要提交它吗？"
-    },
-    "voteOnTime": {
-        "message": "对片段投票"
-    },
     "Submissions": {
         "message": "提交数"
     },
@@ -166,9 +148,6 @@
     "popupHint": {
         "message": "提示：您可以在选项中为提交动作绑定按键"
     },
-    "clearTimesButton": {
-        "message": "清除时间"
-    },
     "Username": {
         "message": "用户名"
     },
@@ -176,7 +155,7 @@
         "message": "设定用户名"
     },
     "copyPublicID": {
-        "message": "复制公开的用户ID"
+        "message": "复制公开用户 ID"
     },
     "copySegmentID": {
         "message": "复制片段 ID"
@@ -186,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "取消章节循环"
-    },
-    "hideThis": {
-        "message": "隐藏它"
     },
     "collapseChapters": {
         "message": "收起内部章节"
@@ -238,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "在私人/隐身标签页中保存片段差评数"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "按哈希前缀查询"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "使用视频 ID 哈希值的前 4 个字符而非整个视频 ID 向服务器查询片段。服务器将返回所有具有类似哈希值的视频数据。"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "在提交菜单中显示类别，即使没有提交权限"
@@ -303,11 +273,7 @@
         "description": "Keybind label"
     },
     "setStartSponsorShortcut": {
-        "message": "片段开始/停止",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "打开提交菜单",
+        "message": "开始/停止片段",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -409,12 +375,6 @@
         "message": "已投票 {0}个片段",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "禁用自动跳过"
-    },
-    "enableAutoSkip": {
-        "message": "启用自动跳过"
-    },
     "audioNotification": {
         "message": "跳过时音频通知"
     },
@@ -498,9 +458,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "您将会重置 Invidious 实例列表"
-    },
-    "invidiousDisabledSafari": {
-        "message": "由于 Safari 存在一个漏洞，当前 Safari 暂不支持 Invidious。Apple 修复该漏洞后，将重新添加该功能。"
     },
     "currentInstances": {
         "message": "当前实例："
@@ -646,7 +603,7 @@
         "message": "跳过后的视频依然流畅，就好像跳过的片段不存在一样"
     },
     "category_sponsor": {
-        "message": "赞助商广告"
+        "message": "赞助/恰饭"
     },
     "category_sponsor_description": {
         "message": "付费推广、付费推荐和直接广告。不应用于自我推广或免费提及、推荐他们喜欢的事物/创作者/网站/产品。"
@@ -1079,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "当跳过片段时，您会收到提醒。如果时间不对，请点击差评！您也可以在插件弹窗中投票。"
-    },
-    "Submitting": {
-        "message": "提交中"
     },
     "helpPageSubmitting1": {
         "message": "可以通过点击视频播放器中的 SponsorBlock 图标进行提交。"
@@ -1833,9 +1787,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "你可以通过访问 about:config 来启用，将 \"webextensions.storage.sync.enabled\" 和 \"webextensions.storage.sync.kinto\" 的值设置为 true。"
-    },
-    "storageFull": {
-        "message": "扩展存储空间已满。请在设置中删除一些没有提交的片段。"
     },
     "previewSegmentRequired": {
         "message": "请在提交前预览您的片段。你可以点击预览按钮或使用以下快捷键进行预览：",

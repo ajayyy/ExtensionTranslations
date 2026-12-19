@@ -38,9 +38,6 @@
     "upvoteButtonInfo": {
         "message": "Zagłosuj na ten segment"
     },
-    "reportButtonTitle": {
-        "message": "Zgłoś"
-    },
     "reportButtonInfo": {
         "message": "Zgłoś ten segment jako nieprawidłowy."
     },
@@ -52,9 +49,6 @@
     },
     "Hide": {
         "message": "Nie pokazuj więcej"
-    },
-    "hitGoBack": {
-        "message": "Kliknij cofnij aby przenieść się do miejsca przed przewinięciem."
     },
     "unskip": {
         "message": "Cofnij"
@@ -76,9 +70,6 @@
     },
     "clearThis": {
         "message": "Czy na pewno chcesz to usunąć?\n\n"
-    },
-    "Unknown": {
-        "message": "Wystąpił błąd podczas przesyłania twojego segmentu. Proszę spróbować ponownie później."
     },
     "sponsorFound": {
         "message": "Ten film ma segmenty w bazie danych!"
@@ -106,9 +97,6 @@
     },
     "voted": {
         "message": "Zagłosowano!"
-    },
-    "serverDown": {
-        "message": "Wygląda na to, że serwer nie działa. Skontaktuj się niezwłocznie z deweloperem."
     },
     "connectionError": {
         "message": "Wystąpił błąd połączenia.",
@@ -138,12 +126,6 @@
     "sortSegments": {
         "message": "Sortuj segmenty"
     },
-    "submitCheck": {
-        "message": "Czy na pewno chcesz to zamieścić?"
-    },
-    "voteOnTime": {
-        "message": "Oceń segment"
-    },
     "Submissions": {
         "message": "Zgłoszenia"
     },
@@ -163,9 +145,6 @@
     "popupHint": {
         "message": "Wskazówka: Możesz skonfigurować skróty klawiszowe do zatwierdzania w opcjach"
     },
-    "clearTimesButton": {
-        "message": "Usuń czasy"
-    },
     "Username": {
         "message": "Nazwa użytkownika"
     },
@@ -183,9 +162,6 @@
     },
     "unloopChapter": {
         "message": "Wyłącz zapętlenie rozdziału"
-    },
-    "hideThis": {
-        "message": "Ukryj to"
     },
     "Options": {
         "message": "Opcje"
@@ -228,12 +204,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Zapisuj segmenty z łapką w dół na kartach prywatnych / w trybie incognito"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Zapytanie według prefiksu Hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Zamiast wysyłać do serwera zapytanie o segmenty używając ID filmu, wysyłane są 4 pierwsze znaki hashu tego ID. Serwer zwróci dane dla wszystkich filmów z podobnymi hashami."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Pokaż kategorie w menu zgłoszeń, nawet bez uprawnień do zgłaszania"
@@ -294,10 +264,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Rozpocznij/zatrzymaj segment",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Otwórz menu zgłoszenia",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -399,12 +365,6 @@
         "message": "Zagłosowano na {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Wyłącz autopomijanie"
-    },
-    "enableAutoSkip": {
-        "message": "Włącz autopomijanie"
-    },
     "audioNotification": {
         "message": "Powiadomienie dźwiękowe przy pominięciu"
     },
@@ -488,9 +448,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Zresetujesz listę instancji Invidious"
-    },
-    "invidiousDisabledSafari": {
-        "message": "Wsparcie dla Invidious jest niedostępne w Safari z powodu błędu Safari. Zostanie dodane z powrotem, gdy Apple naprawi błąd."
     },
     "currentInstances": {
         "message": "Obecne instancje:"
@@ -1062,9 +1019,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Za każdym razem, gdy pominiesz segment, otrzymasz powiadomienie. Jeśli moment nie wydaje się być poprawny, kliknij łapkę w dół! Możesz również głosować w okienku pop-up."
-    },
-    "Submitting": {
-        "message": "Przesyłanie"
     },
     "helpPageSubmitting1": {
         "message": "Zgłaszanie można wykonać, klikając logo SponsorBlock w odtwarzaczu wideo."
@@ -1793,9 +1747,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "DeArrow nie będzie działać bez zapisania ustawień."
-    },
-    "storageFull": {
-        "message": "Pamięć rozszerzenia jest przepełniona. Wyczyść nieprzesłane segmenty w ustawieniach, aby zwolnić miejsce."
     },
     "previewSegmentRequired": {
         "message": "Sprawdź segmenty przed przesłaniem. Można to zrobić korzystając z przycisku „Podgląd” lub z następującego skrótu:",

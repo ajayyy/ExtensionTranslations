@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Äänestä lähetystä"
     },
-    "reportButtonTitle": {
-        "message": "Ilmoita"
-    },
     "reportButtonInfo": {
         "message": "Ilmoita tämän lähetyksen olevan virheellinen."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Älä näytä koskaan"
-    },
-    "hitGoBack": {
-        "message": "Paina 'älä ohita' palataksesi kohtaan, jossa olit."
     },
     "unskip": {
         "message": "Älä ohita"
@@ -84,7 +78,7 @@
         "message": "Haluatko varmasti poistaa tämän?\n\n"
     },
     "Unknown": {
-        "message": "Sponsorointiaikoja lähetettäessä tapahtui virhe, yritä myöhemmin uudelleen."
+        "message": "Sponsoriaikojen lähettämisessä tapahtui virhe, yritä myöhemmin uudelleen."
     },
     "sponsorFound": {
         "message": "Tällä videolla on osioita tietokannassa!"
@@ -112,9 +106,6 @@
     },
     "voted": {
         "message": "Äänestetty!"
-    },
-    "serverDown": {
-        "message": "Palvelin näyttää olevan alhaalla. Ota heti yhteyttä kehittäjään."
     },
     "connectionError": {
         "message": "Yhteysvirhe on tapahtunut.",
@@ -144,12 +135,6 @@
     "sortSegments": {
         "message": "Järjestä osiot"
     },
-    "submitCheck": {
-        "message": "Haluatko varmasti lähettää tämän?"
-    },
-    "voteOnTime": {
-        "message": "Äänestä osiota"
-    },
     "Submissions": {
         "message": "Lähetykset"
     },
@@ -169,9 +154,6 @@
     "popupHint": {
         "message": "Vihje: Voit määrittää lähetyksen pikanäppäimet asetuksista"
     },
-    "clearTimesButton": {
-        "message": "Tyhjennä ajat"
-    },
     "Username": {
         "message": "Käyttäjänimi"
     },
@@ -189,9 +171,6 @@
     },
     "unloopChapter": {
         "message": "Lopeta kappaleen jatkuva toisto"
-    },
-    "hideThis": {
-        "message": "Piilota tämä"
     },
     "collapseChapters": {
         "message": "Tiivistä sisäiset kappaleet"
@@ -241,12 +220,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Säilytä osioiden alaäänet yksityisissä/incognito-välilehdissä"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Kysely tiiviste-etuliittellä"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Sen sijaan, että videoID:tä käyttäen pyydettäisiin osioita palvelimelta, videoID:n tiivisteen 4 ensimmäistä merkkiä lähetetään. Palvelin lähettää takaisin dataa kaikista videoista, joilla on samankaltaiset tiivisteet."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Näytä kategoriat lähetysvalikossa myös ilman lähetyslupaa"
@@ -307,10 +280,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Aloita/lopeta osio",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Avaa lähetys-valikko",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -412,12 +381,6 @@
         "message": "{0} äänestetty",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Poista automaattinen ohitus käytöstä"
-    },
-    "enableAutoSkip": {
-        "message": "Ota automaattinen ohitus käyttöön"
-    },
     "audioNotification": {
         "message": "Ääni-ilmoitus ohitettaessa"
     },
@@ -501,9 +464,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Olet nollaamassa Invidious-instanssien listan"
-    },
-    "invidiousDisabledSafari": {
-        "message": "Invidious-tuki ei ole tällä hetkellä käytettävissä Safarissa siinä olevan vian takia. Tuki palautetaan Applen korjattua vian."
     },
     "currentInstances": {
         "message": "Nykyiset instanssit:"
@@ -1082,9 +1042,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Aina kun ohitat osion, saat ilmoituksen. Jos ajoitus näyttää väärältä, äänestä alaspäin klikkaamalla 👎! Voit myös äänestää ponnahdusikkunassa."
-    },
-    "Submitting": {
-        "message": "Lähettäminen"
     },
     "helpPageSubmitting1": {
         "message": "Lähettäminen voidaan tehdä klikkaamalla SponsorBlock logoa videosoittimessa."
@@ -1834,7 +1791,7 @@
         "message": "Voit ottaa sen käyttöön avaamalla about:config-sivun ja asettamalla \"webextension.storage.sync.enabled\" ja \"webextensions.storage.sync.kinto\" -asetukset todeksi."
     },
     "storageFull": {
-        "message": "Laajennuksen tallennustila on täynnä. Poista joitakin lähettämättömiä osioita asetuksista."
+        "message": "Laajennusten tallennustilaa ei pysty käyttää. Varmista, että sinulla on riittävästi tilaa järjestelmäsi päälevyllä. Vie asetuksesi laajennuksen asetuksista (jos mahdollista) ja asenna laajennus uudelleen. Ota meihin yhteyttä Discordin kautta jos ongelma jatkuu."
     },
     "previewSegmentRequired": {
         "message": "Esikatselethan osiosi ennen sen lähettämistä. Paina esikatsele painiketta tai käytä pikanäppäintä:",

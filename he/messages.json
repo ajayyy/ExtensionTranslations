@@ -1,10 +1,10 @@
 {
     "fullName": {
-        "message": "חוסם פרסומות ליוטיוב - דלג על החסויות",
+        "message": "חוסם תוכן ממומן ביוטיוב - דילוג על פרסומות",
         "description": "Name of the extension."
     },
     "Description": {
-        "message": "דלג על החסויות, ההתחננויות לעשות מנוי ועוד בסרטוני יוטיוב. דווח על ספונסרים בסרטונים שאתה צופה בהם כדי לחסוך לאחרים זמן.",
+        "message": "דלג על החסויות, בקשות לעשות מנוי ועוד בסרטוני יוטיוב. דווח על ספונסרים בסרטונים שאתה צופה בהם כדי לחסוך לאחרים זמן.",
         "description": "Description of the extension."
     },
     "400": {
@@ -14,7 +14,7 @@
         "message": "זה כבר הוגש בעבר."
     },
     "Segment": {
-        "message": "מקטע"
+        "message": "קטע"
     },
     "Segments": {
         "message": "מקטעים"
@@ -41,11 +41,8 @@
     "upvoteButtonInfo": {
         "message": "הצבע לדיווח הזה"
     },
-    "reportButtonTitle": {
-        "message": "דווח"
-    },
     "reportButtonInfo": {
-        "message": "דווח על הדיווח הזה כלא נכון."
+        "message": "דווח על הגשה זו כלא נכונה."
     },
     "Dismiss": {
         "message": "סגור"
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "אל תציג אף פעם"
-    },
-    "hitGoBack": {
-        "message": "לחץ על דלג אחורה כדי להגיע מאיפה שבאת."
     },
     "unskip": {
         "message": "דלג אחורה"
@@ -79,9 +73,6 @@
     },
     "clearThis": {
         "message": "אתה בטוח שאתה רוצה לנקות את זה?\n\n"
-    },
-    "Unknown": {
-        "message": "אירעה שגיאה בדיווח הזמנים, נסה שוב מאוחר יותר."
     },
     "sponsorFound": {
         "message": "לסרטון הזה יש קטעים במאגר הנתונים!"
@@ -109,9 +100,6 @@
     },
     "voted": {
         "message": "הצבעת!"
-    },
-    "serverDown": {
-        "message": "נראה שהשרת נפל. צור קשר עם המפתח מיד."
     },
     "connectionError": {
         "message": "אירעה שגיאת חיבור.",
@@ -141,14 +129,8 @@
     "sortSegments": {
         "message": "מיון מקטעים"
     },
-    "submitCheck": {
-        "message": "אתה בטוח שאתה רוצה להזין את זה?"
-    },
-    "voteOnTime": {
-        "message": "הצבע על מקטע"
-    },
     "Submissions": {
-        "message": "הזנות"
+        "message": "הגשות"
     },
     "savedPeopleFrom": {
         "message": "הצלת אנשים מ "
@@ -165,9 +147,6 @@
     },
     "popupHint": {
         "message": "רמז: אתה יכול להגדיר קיצורים מהמקלדת דרך תפריט אפשרויות כדי להזין זמנים"
-    },
-    "clearTimesButton": {
-        "message": "ניקוי זמנים"
     },
     "Username": {
         "message": "שם משתמש"
@@ -187,9 +166,6 @@
     "unloopChapter": {
         "message": "פתח פרק"
     },
-    "hideThis": {
-        "message": "להסתיר את זה"
-    },
     "Options": {
         "message": "אפשרויות"
     },
@@ -197,13 +173,13 @@
         "message": "הצגת כפתורים על הנגן של יוטיוב"
     },
     "hideButtonsDescription": {
-        "message": "זה מחביא את הכפתורים שמופיעים בנגן YouTube להגיש מקטעי דילוג."
+        "message": "זה מסתיר את הכפתורים שמופיעים בנגן YouTube להגיש מקטעי דילוג."
     },
     "showSkipButton": {
         "message": "השארת כפתור הדילוג להדגשה על הנגן"
     },
     "showInfoButton": {
-        "message": "הראה כפתור מידע בנגן YouTube"
+        "message": "הצג כפתור מידע בנגן YouTube"
     },
     "autoHideInfoButton": {
         "message": "הסתרה אוטומטית של כפתורי אינפורמציה"
@@ -231,12 +207,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "אחסן הצבעות נמוכות של פלחים בכרטיסיות פרטיות/גלישה בסתר"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "שאילתה לפי גיבוב"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "במקום לבקש מקטעים מהשרת לפי מזהה סרטון, נשלחים ארבעת התווים הראשונים של ה-hash של מזהה הסרטון. שרת זה ישלח בחזרה נתונים לכל הסרטונים עם hash מתאים."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "הצג קטגוריה בתפריט ההגשה גם ללא הרשאת הגשה"
@@ -297,10 +267,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "התחל/עצור מקטע",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "פתח תפריט הגשה",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -402,12 +368,6 @@
         "message": "הצביעו על {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "השבתת דילוג אוטומטי"
-    },
-    "enableAutoSkip": {
-        "message": "הפעלת דילוג אוטומטי"
-    },
     "audioNotification": {
         "message": "הודעת שמע בעת דילוג"
     },
@@ -491,9 +451,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "אתה עומד לאפס את רשימת המופעים של Invidious"
-    },
-    "invidiousDisabledSafari": {
-        "message": "תמיכה ב-Invidious אינה זמינה ב-Safari כרגע עקב באג ב-Safari. כאשר אפל תתקן את הבאג, הוא יתווסף בחזרה."
     },
     "currentInstances": {
         "message": "מופע נוכחי:"
@@ -1046,9 +1003,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "בכל פעם שתדלג על קטע, תבחין. אם התזמון נראה לא נכון הצבעה על ידי לחיצה על הדיסלייק! אתה יכול גם להצביע בלייק."
-    },
-    "Submitting": {
-        "message": "שולח"
     },
     "helpPageCopyOfDatabase2": {
         "message": "קוד המקור זמין באופן חופשי ובחינם. אז, אפילו אם משהו יקרה לי, המקטעים שהגשתם לא יאבדו."
@@ -1762,9 +1716,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "DeArrow לא יפעל ללא אחסון."
-    },
-    "storageFull": {
-        "message": "שטח האחסון של התוסף מלא. אנא מחק קטעים שלא הוגשו מהאפשרויות."
     },
     "previewSegmentRequired": {
         "message": "אנא הצג תצוגה מקדימה של הקטעים שלך לפני שליחתם. ניתן לעשות זאת על ידי לחיצה על כפתור התצוגה המקדימה או באמצעות קיצור הדרך הבא:",

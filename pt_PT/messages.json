@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Aprovar este segmento"
     },
-    "reportButtonTitle": {
-        "message": "Reportar"
-    },
     "reportButtonInfo": {
         "message": "Denunciar este segmento como inválido."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Nunca mostrar"
-    },
-    "hitGoBack": {
-        "message": "Carregue em reverter salto para voltar a onde estava"
     },
     "unskip": {
         "message": "Reverter salto"
@@ -79,9 +73,6 @@
     },
     "clearThis": {
         "message": "Tem certeza que deseja limpar isto?\n\n"
-    },
-    "Unknown": {
-        "message": "Erro ao enviar os seus segmentos, tente novamente mais tarde."
     },
     "sponsorFound": {
         "message": "Este vídeo tem segmentos na base de dados!"
@@ -109,9 +100,6 @@
     },
     "voted": {
         "message": "Votado!"
-    },
-    "serverDown": {
-        "message": "Parece que o servidor está fora do ar. Entre em contato com o desenvolvedor imediatamente."
     },
     "connectionError": {
         "message": "Ocorreu um erro de ligação.",
@@ -141,12 +129,6 @@
     "sortSegments": {
         "message": "Organizar segmentos"
     },
-    "submitCheck": {
-        "message": "Tem a certeza que pretende submeter?"
-    },
-    "voteOnTime": {
-        "message": "Votar em um segmento"
-    },
     "Submissions": {
         "message": "Envios"
     },
@@ -166,9 +148,6 @@
     "popupHint": {
         "message": "Dica: pode configurar as teclas de atalho ao submeter nas opções"
     },
-    "clearTimesButton": {
-        "message": "Limpar Intervalos"
-    },
     "Username": {
         "message": "Nome de utilizador"
     },
@@ -186,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Capítulo em iteração"
-    },
-    "hideThis": {
-        "message": "Esconder isto"
     },
     "collapseChapters": {
         "message": "Recolher capítulos internos"
@@ -238,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Armazenar segmento de votos negativos em separadores privados/incógnitos"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Consulta por prefixo de hash"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Em vez de solicitar segmentos do servidor usando o videoID, são enviados os 4 primeiros caracteres da hash do videoID. Este servidor enviará dados de volta para todos os vídeos com hashes similares."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Mostrar categorias no menu de envios mesmo sem permissão de envio"
@@ -304,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Iniciar/parar segmento",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Abrir menu de submissão",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -409,12 +375,6 @@
         "message": "Votado em {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Desativar pulo automático"
-    },
-    "enableAutoSkip": {
-        "message": "Ativar pulo automático"
-    },
     "audioNotification": {
         "message": "Notificação de áudio ao ignorar"
     },
@@ -498,9 +458,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Você está prestes a redefinir a lista de instâncias do Invidious"
-    },
-    "invidiousDisabledSafari": {
-        "message": "O suporte ao Invidious não está disponível no Safari de momento devido a um erro no próprio Safari. Quando a Apple corrigir esse erro, o suporte será novamente disponibilizado."
     },
     "currentInstances": {
         "message": "Instâncias atuais:"
@@ -1079,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Sempre que ignorar um segmento, irá receber um aviso. Se o tempo estiver errado vote contra clicando no voto negativo! Também pode votar no pop-up."
-    },
-    "Submitting": {
-        "message": "Enviando"
     },
     "helpPageSubmitting1": {
         "message": "O envio pode ser feito clicando no logotipo do SponsorBlock no reprodutor de vídeo."
@@ -1833,9 +1787,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Pode ativar, acedendo a about:config e definindo o valor de \"webextensions.storage.sync.enabled\" como verdadeiro."
-    },
-    "storageFull": {
-        "message": "O armazenamento da extensão está cheio. Elimine alguns segmentos não submetidos nas opções."
     },
     "previewSegmentRequired": {
         "message": "Pré-visualize os seus segmentos antes de submeter. Pode fazer isto ao clicar no botão pré-visualizar ou usando o seguinte atalho:",

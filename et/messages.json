@@ -32,9 +32,6 @@
     "upvoteButtonInfo": {
         "message": "Anna segmendile poolthääl"
     },
-    "reportButtonTitle": {
-        "message": "Teavita"
-    },
     "reportButtonInfo": {
         "message": "Teavita sellest segmendist kui sobimatust."
     },
@@ -46,9 +43,6 @@
     },
     "Hide": {
         "message": "Ära kunagi näita"
-    },
-    "hitGoBack": {
-        "message": "Vajuta \"kuva uuesti\", et jõuda sinna, kust tulid."
     },
     "unskip": {
         "message": "Kuva uuesti"
@@ -70,9 +64,6 @@
     },
     "clearThis": {
         "message": "Kas soovid tõesti selle tühjendada?\n\n"
-    },
-    "Unknown": {
-        "message": "Sinu sponsoriaegade saatmisel esines tõrge, palun proovi hiljem uuesti."
     },
     "sponsorFound": {
         "message": "Sellel videol on andmebaasis segmente!"
@@ -101,9 +92,6 @@
     "voted": {
         "message": "Hääletatud!"
     },
-    "serverDown": {
-        "message": "Tundub, et server on maas. Anna sellest koheselt arendajale teada."
-    },
     "segmentsStillLoading": {
         "message": "Segmente veel laetakse..."
     },
@@ -128,12 +116,6 @@
     "sortSegments": {
         "message": "Sorteeri segmendid"
     },
-    "submitCheck": {
-        "message": "Kas soovid kindlasti selle saata?"
-    },
-    "voteOnTime": {
-        "message": "Hääleta segmendi sobivust"
-    },
     "Submissions": {
         "message": "Saadetud segmendid"
     },
@@ -153,9 +135,6 @@
     "popupHint": {
         "message": "Vihje: sa võid saatmiseks määrata valikutes klaviatuuriotseteid"
     },
-    "clearTimesButton": {
-        "message": "Tühjenda ajad"
-    },
     "Username": {
         "message": "Kasutajanimi"
     },
@@ -173,9 +152,6 @@
     },
     "unloopChapter": {
         "message": "Lülita peatükikordus välja"
-    },
-    "hideThis": {
-        "message": "Peida see"
     },
     "Options": {
         "message": "Valikud"
@@ -218,12 +194,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Salvesta segmentide poolt hääletamist privaatsetel/incognito vahelehtedel"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Küsi räsi eesliite järgi"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "VideoID järgi segmentide küsimise asemel saadetakse videoID räsi 4 esimest märki ning server saadab tagasi kõigi sarnaste räsidega videote andmed."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Näita segmentide menüüs ka ilma saatmise loata kategooriaid"
@@ -284,10 +254,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Alusta/lõpeta segmenti",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Ava segmendi avalikustamise menüü",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -385,12 +351,6 @@
         "message": "Hääletasite segmendi {0} poolt/vastu",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Keela automaatne vahelejätmine"
-    },
-    "enableAutoSkip": {
-        "message": "Luba automaatne vahelejätmine"
-    },
     "audioNotification": {
         "message": "Heliteavitus vahelejätmisel"
     },
@@ -474,9 +434,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Lähtestad Invidiouse eksemplaride nimekirja"
-    },
-    "invidiousDisabledSafari": {
-        "message": "Invidioust ei toetata hetkel Safaris brauserisisese tõrke tõttu. Siis kui Apple tõrke kõrvaldab, taastatakse Invidiouse toetus."
     },
     "currentInstances": {
         "message": "Praegused eksemplarid:"
@@ -1020,9 +977,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Iga kord, kui jätate segmendi vahele, saadetakse teie teavitus. Kui segmendi ajastus tundub vale või ebatäpsena - hääletage see valeks vajutades vastuhäälele. Hääletamine on võimalik ka hüpikakna abil."
-    },
-    "Submitting": {
-        "message": "Saatmine"
     },
     "helpPageCopyOfDatabase2": {
         "message": "Lähtekood on vabalt saadaval. Seega, isegi kui minuga midagi juhtub, ei ole sinu saadetud segmendid kadunud."

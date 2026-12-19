@@ -38,9 +38,6 @@
     "upvoteButtonInfo": {
         "message": "Upvote submisi ini"
     },
-    "reportButtonTitle": {
-        "message": "Laporkan"
-    },
     "reportButtonInfo": {
         "message": "Laporkan submisi ini sebagai kesalahan."
     },
@@ -52,9 +49,6 @@
     },
     "Hide": {
         "message": "Jangan tampilkan"
-    },
-    "hitGoBack": {
-        "message": "Tekan jangan lewati untuk kembali ke asal."
     },
     "unskip": {
         "message": "Jangan Lewati"
@@ -76,9 +70,6 @@
     },
     "clearThis": {
         "message": "Apa anda yakin ingin menghapus ini?\n\n"
-    },
-    "Unknown": {
-        "message": "Terjadi kesalahan mengirim waktu sponsor, mohon coba lagi nanti."
     },
     "sponsorFound": {
         "message": "Video ini memiliki segmen di basis data!"
@@ -106,9 +97,6 @@
     },
     "voted": {
         "message": "Divote!"
-    },
-    "serverDown": {
-        "message": "Sepertinya server sedang down. Kontak pengembang segera."
     },
     "connectionError": {
         "message": "Kesalahan koneksi terjadi.",
@@ -138,12 +126,6 @@
     "sortSegments": {
         "message": "Urutkan Segmen"
     },
-    "submitCheck": {
-        "message": "Apakah anda yakin ingin mengirim ini?"
-    },
-    "voteOnTime": {
-        "message": "Beri Segmen Vote"
-    },
     "Submissions": {
         "message": "Submisi"
     },
@@ -163,9 +145,6 @@
     "popupHint": {
         "message": "Petunjuk: Anda dapat mengatur keybinds untuk pengiriman dalam opsi"
     },
-    "clearTimesButton": {
-        "message": "Hapus Waktu"
-    },
     "Username": {
         "message": "Nama pengguna"
     },
@@ -183,9 +162,6 @@
     },
     "unloopChapter": {
         "message": "Batalkan Mengulang bab"
-    },
-    "hideThis": {
-        "message": "Sembunyikan ini"
     },
     "Options": {
         "message": "Opsi"
@@ -228,12 +204,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Simpan penilaian negatif terhadap segmen dalam tab privat/penyamaran"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Kueri dengan Hash Prefix"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Daripada meminta segmen dari server menggunakan videoID, 4 huruf pertama dari hash dari videoID dikirim. Server akan mengirim kembali data untuk semua video dengan hash yang mirip."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Tampilkan kategori di dalam menu submisi bahkan tanpa izin submisi"
@@ -294,10 +264,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Mulai/hentikan segmen",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Buka menu submisi",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -390,12 +356,6 @@
     "voted_on": {
         "message": "Dinilai di {0}",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "Nonaktifkan Lewati Otomatis"
-    },
-    "enableAutoSkip": {
-        "message": "Aktifkan Lewati Otomatis"
     },
     "audioNotification": {
         "message": "Notifikasi Audio Saat Dilewati"
@@ -1018,9 +978,6 @@
     "helpPageHowSkippingWorks2": {
         "message": "Kapanpun Anda melewati segmen, Anda akan mendapatkan pemberitahuan. Jika pengaturan waktu terlihat salah tolak dengan mengklik jempol bawah! Anda juga dapat memilih dalam popup."
     },
-    "Submitting": {
-        "message": "Mengajukan"
-    },
     "helpPageCopyOfDatabase": {
         "message": "Ke mana kiriman dikirim?"
     },
@@ -1429,8 +1386,5 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "DeArrow tidak akan berfunsi tanpa penyimpanan."
-    },
-    "storageFull": {
-        "message": "Penyimpanan sudah penuh. Mohon hapus beberapa segmen teraju di opsi."
     }
 }

@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Гласај за овај поднесак"
     },
-    "reportButtonTitle": {
-        "message": "Пријави"
-    },
     "reportButtonInfo": {
         "message": "Пријави овај поднесак као нетачан."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Никад не приказуј"
-    },
-    "hitGoBack": {
-        "message": "Притисните „Назад” да бисте се вратили."
     },
     "unskip": {
         "message": "Назад"
@@ -79,9 +73,6 @@
     },
     "clearThis": {
         "message": "Желите ли заиста да очистите ово?\n\n"
-    },
-    "Unknown": {
-        "message": "Дошло је до грешке при подношењу сегмента, покушајте поново касније."
     },
     "sponsorFound": {
         "message": "Овај видео снимак има сегменте у бази података!"
@@ -109,9 +100,6 @@
     },
     "voted": {
         "message": "Глас поднесен!"
-    },
-    "serverDown": {
-        "message": "Чини се да сервер није у функцији. Одмах контактирајте програмера."
     },
     "connectionError": {
         "message": "Дошло је до грешке у вези.",
@@ -141,12 +129,6 @@
     "sortSegments": {
         "message": "Сортирање сегмената"
     },
-    "submitCheck": {
-        "message": "Желите ли заиста да поднесете ово?"
-    },
-    "voteOnTime": {
-        "message": "Гласање за сегмент"
-    },
     "Submissions": {
         "message": "Поднесци"
     },
@@ -166,9 +148,6 @@
     "popupHint": {
         "message": "Савет: Можете подесити тастерске пречице за подношење у опцијама"
     },
-    "clearTimesButton": {
-        "message": "Очисти времена"
-    },
     "Username": {
         "message": "Корисничко име"
     },
@@ -186,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Без понављања поглавља"
-    },
-    "hideThis": {
-        "message": "Сакриј ово"
     },
     "collapseChapters": {
         "message": "Сакриј унутрашња поглавља"
@@ -238,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Чувај гласове против сегмента у приватним/инкогнито картицама"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Упит по префиксу хеша"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Уместо захтевања сегмената од сервера помоћу ID-а видео снимка, шаљу се прва 4 знака хеша ID-а видео снимка. Овај сервер ће послати податке за све видео снимке са сличним хешовима."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Прикажи категорије у менију за подношење, чак и без дозволе за подношење"
@@ -304,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Започињање/завршавање сегмента",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Отварање менија за подношење",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -409,12 +375,6 @@
         "message": "Гласано за категорију {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Онемогући аутоматско прескакање"
-    },
-    "enableAutoSkip": {
-        "message": "Омогући аутоматско прескакање"
-    },
     "audioNotification": {
         "message": "Звучно обавештење при прескакању"
     },
@@ -498,9 +458,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Управо ћете ресетовати Invidious листу инстанци"
-    },
-    "invidiousDisabledSafari": {
-        "message": "Тренутно није доступна подршка за Invidious у Safari-ју због грешке у Safari-ју. Када Apple исправи грешку, подршка ће бити поново додата."
     },
     "currentInstances": {
         "message": "Тренутне инстанце:"
@@ -1079,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Кад год прескочите сегмент, добићете обавештење. Ако вам се чини да је време погрешно, гласајте против тако што ћете кликнути на „Гласај против”! Такође, можете гласати у искачућем прозору."
-    },
-    "Submitting": {
-        "message": "Подношење"
     },
     "helpPageSubmitting1": {
         "message": "Подношење се може извршити кликом на логотип SponsorBlock-а у видео плејеру."
@@ -1829,9 +1783,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Можете је омогућити тако што ћете отићи на страницу about:config и подесити вредност за „webextensions.storage.sync.enabled” и за „webextensions.storage.sync.kinto” на true."
-    },
-    "storageFull": {
-        "message": "Меморија додатка је пуна. Избришите неке неподнесене сегменте у опцијама."
     },
     "previewSegmentRequired": {
         "message": "Прегледајте своје сегменте пре слања. То можете учинити кликом на дугме „Прегледај” или коришћењем следеће пречице:",

@@ -7,6 +7,9 @@
         "message": "跳過 YouTube 影片中的贊助、訂閱提醒等內容。回報您觀看影片中的贊助內容，以節省其他人的時間。",
         "description": "Description of the extension."
     },
+    "409": {
+        "message": "這之前已經提交過了。"
+    },
     "Segment": {
         "message": "片段"
     },
@@ -32,9 +35,6 @@
     "upvoteButtonInfo": {
         "message": "為這個提交按讚"
     },
-    "reportButtonTitle": {
-        "message": "檢舉"
-    },
     "reportButtonInfo": {
         "message": "將這個提交檢舉為不正確"
     },
@@ -46,9 +46,6 @@
     },
     "Hide": {
         "message": "永不顯示"
-    },
-    "hitGoBack": {
-        "message": "點擊取消跳過來回到您原本的位置"
     },
     "unskip": {
         "message": "取消跳過"
@@ -70,9 +67,6 @@
     },
     "clearThis": {
         "message": "您確定要清空這個嗎？\n\n"
-    },
-    "Unknown": {
-        "message": "提交您的贊助廣告片段時出錯，請稍後再試一次"
     },
     "sponsorFound": {
         "message": "這個影片有現存的片段在資料庫！"
@@ -100,9 +94,6 @@
     },
     "voted": {
         "message": "已投票！"
-    },
-    "serverDown": {
-        "message": "看起來伺服器已離線。立即聯繫開發者"
     },
     "connectionError": {
         "message": "發生連線錯誤。",
@@ -132,12 +123,6 @@
     "sortSegments": {
         "message": "排序片段"
     },
-    "submitCheck": {
-        "message": "您確定要提交這個嗎？"
-    },
-    "voteOnTime": {
-        "message": "為分段投票"
-    },
     "Submissions": {
         "message": "提交數"
     },
@@ -157,9 +142,6 @@
     "popupHint": {
         "message": "小提醒：您可以為提交在設定裡綁定一個按鍵"
     },
-    "clearTimesButton": {
-        "message": "清除時間"
-    },
     "Username": {
         "message": "使用者名稱"
     },
@@ -172,8 +154,8 @@
     "copySegmentID": {
         "message": "複製片段 ID"
     },
-    "hideThis": {
-        "message": "隱藏這"
+    "unloopChapter": {
+        "message": "停止循環章節"
     },
     "Options": {
         "message": "選項"
@@ -216,12 +198,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "在私密/無痕模式中儲存片段倒讚數"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "使用雜湊前綴查詢"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "與其使用影片 ID 來查詢片段，這會使用影片 ID 的雜湊前4碼來查詢。伺服器會送回所有有類似雜湊的影片片段資料"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "即使沒有提交權限，仍在提交選單中顯示類別"
@@ -282,10 +258,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "開始/停止片段",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "開啟提交選單",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -386,12 +358,6 @@
     "voted_on": {
         "message": "已對{0}投票",
         "description": "Example: Voted on Sponsor"
-    },
-    "disableAutoSkip": {
-        "message": "停用自動跳過"
-    },
-    "enableAutoSkip": {
-        "message": "啟用自動跳過"
     },
     "audioNotification": {
         "message": "跳過時發出聲響"
@@ -1009,9 +975,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "每當您跳過片段時，都會收到通知。如果時間似乎不正確，請點選倒讚按鈕投票！您也可以在彈出式視窗中投票。"
-    },
-    "Submitting": {
-        "message": "正在提交"
     },
     "helpPageCopyOfDatabase2": {
         "message": "原始碼是公開的。因此，即使作者發生任何狀況，您的提交內容也不會遺失。"
@@ -1710,9 +1673,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "沒有儲存空間，DeArrow 將無法運作。"
-    },
-    "storageFull": {
-        "message": "擴充功能儲存空間已滿。請在選項中刪除一些未提交的片段。"
     },
     "previewSegmentRequired": {
         "message": "提交前請先預覽您的片段。您可以點選預覽按鈕或使用以下快捷鍵：",

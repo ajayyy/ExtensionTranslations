@@ -41,9 +41,6 @@
     "upvoteButtonInfo": {
         "message": "Tán thành phân đoạn này"
     },
-    "reportButtonTitle": {
-        "message": "Báo cáo"
-    },
     "reportButtonInfo": {
         "message": "Báo cáo đoạn này đăng sai."
     },
@@ -55,9 +52,6 @@
     },
     "Hide": {
         "message": "Không hiển thị nữa"
-    },
-    "hitGoBack": {
-        "message": "Ấn hủy bỏ qua để quay lại đoạn ban nãy."
     },
     "unskip": {
         "message": "Hủy bỏ qua"
@@ -80,9 +74,6 @@
     "clearThis": {
         "message": "Bạn có chắc chắn muốn xóa không?\n\n"
     },
-    "Unknown": {
-        "message": "Có lỗi xảy ra khi đăng đoạn quảng cáo tài trợ, xin vui lòng thử lại sau."
-    },
     "sponsorFound": {
         "message": "Video này có đoạn quảng cáo trong kho dữ liệu rồi!"
     },
@@ -99,19 +90,16 @@
         "message": "Huỷ tạo phân đoạn"
     },
     "noVideoID": {
-        "message": "Không tìm thấy video nào.\nNếu sai, hãy thử tải lại thẻ này."
+        "message": "Không tìm thấy video YouTube nào.\nNếu điều này sai, hãy tải lại thẻ này."
     },
     "refreshSegments": {
-        "message": "Làm mới segments"
+        "message": "Làm mới các phân đoạn"
     },
     "success": {
         "message": "Thành công!"
     },
     "voted": {
         "message": "Đã bầu chọn!"
-    },
-    "serverDown": {
-        "message": "Có vẻ máy chủ đang không hoạt động. Hãy liên hệ nhà phát triển ngay lập tức."
     },
     "connectionError": {
         "message": "Đã xảy ra lỗi kết nối.",
@@ -141,12 +129,6 @@
     "sortSegments": {
         "message": "Sắp xếp phân đoạn"
     },
-    "submitCheck": {
-        "message": "Bạn có chắc chắn muốn gửi không?"
-    },
-    "voteOnTime": {
-        "message": "Bầu chọn một phân đoạn"
-    },
     "Submissions": {
         "message": "Các phân đoạn"
     },
@@ -166,9 +148,6 @@
     "popupHint": {
         "message": "Gợi ý: Bạn có thể thêm phím tắt để gửi trong phần tuỳ chọn"
     },
-    "clearTimesButton": {
-        "message": "Xóa thời gian"
-    },
     "Username": {
         "message": "Tên người dùng"
     },
@@ -176,7 +155,7 @@
         "message": "Đặt tên người dùng"
     },
     "copyPublicID": {
-        "message": "Sao chép Public UserID"
+        "message": "Sao chép UserID Công khai"
     },
     "copySegmentID": {
         "message": "Sao chép ID phân đoạn"
@@ -186,9 +165,6 @@
     },
     "unloopChapter": {
         "message": "Hủy lặp chương"
-    },
-    "hideThis": {
-        "message": "Đóng lại"
     },
     "collapseChapters": {
         "message": "Thu gon các chương con"
@@ -204,7 +180,7 @@
         "message": "Hiển thị nút trên trình chạy video Youtube"
     },
     "hideButtonsDescription": {
-        "message": "Không hiển thị nút trên trình chạy video Youtube để đăng đoạn quảng cáo."
+        "message": "Việc này ẩn nút trên trình chạy video Youtube để đăng đoạn bỏ qua."
     },
     "showSkipButton": {
         "message": "Hiện nút Nhảy tới Điểm/Mốc thời gian quan trọng trên trình phát"
@@ -213,19 +189,19 @@
         "message": "Hiển thị nút thông tin trên trình chạy video Youtube"
     },
     "autoHideInfoButton": {
-        "message": "Tự động ẩn nút Info"
+        "message": "Tự động ẩn nút thông tin"
     },
     "showDeleteButton": {
         "message": "Hiển thị nút xóa trên trình chạy video Youtube"
     },
     "enableViewTracking": {
-        "message": "Bật tính năng theo dõi số quảng cáo được bỏ qua"
+        "message": "Bật tính năng theo dõi số phân đoạn được bỏ qua"
     },
     "whatViewTracking": {
-        "message": "Tính năng này theo dõi những đoạn quảng cáo bạn đã bỏ qua để cho người dùng khác biết những đoạn họ đăng đã giúp người khác đến mức nào. Tính năng này, cùng với tính năng bầu chọn, còn được dùng làm thước đo để đảm bảo spam không lọt vào kho dữ liệu. Tiện ích mở rộng này gửi tín hiệu đến máy chủ mỗi lần bạn bỏ qua một đoạn quảng cáo. Mong là đa phần mọi người không thay đổi cài đặt này để thông số người xem được chính xác nhất. :)"
+        "message": "Tính năng này theo dõi những phân đoạn bạn đã bỏ qua để cho người dùng khác biết những đoạn họ đăng đã giúp người khác đến mức nào và được dùng làm thước đo để đảm bảo spam không lọt vào cơ sở dữ liệu. Tiện ích mở rộng này gửi tín hiệu đến máy chủ mỗi lần bạn bỏ qua một đoạn quảng cáo. Mong là đa phần mọi người không thay đổi cài đặt này để thông số người xem được chính xác nhất. :)"
     },
     "enableViewTrackingInPrivate": {
-        "message": "Bật việc theo dõi số lượng người bỏ qua phân đoạn trong tab Riêng tư/Ẩn danh"
+        "message": "Bật việc theo dõi số lượng phân đoạn được bỏ qua trong tab Riêng tư/Ẩn danh"
     },
     "enableTrackDownvotes": {
         "message": "Lưu trữ phiếu phản đối phân đoạn"
@@ -238,12 +214,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Lưu trữ các bình chọn phản đối của phân đoạn trong tab ẩn danh"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Truy vấn theo Hash Prefix"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "Thay vì yêu cầu phân đoạn từ máy chủ bằng cách sử dụng videoID, 4 ký tự đầu tiên của hash của videoID sẽ được gửi. Máy chủ sau đó sẽ gửi dữ liệu cho tất cả video với các hash tương tự."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Hiện danh mục trong menu phân đoạn đã gửi mà không cần sự cho phép gửi phân đoạn đó"
@@ -279,7 +249,7 @@
         "message": "Thông báo bỏ qua mờ cho tất cả các phân đoạn"
     },
     "longDescription": {
-        "message": "SponsorBlock giúp bạn bỏ qua quảng cáo từ nhà tài trợ, đoạn giới thiệu, đoạn kết, lời nhắc đăng ký kênh, và những phần khó chịu khác trong các video Youtube. SponsorBlock là một tiện ích mở rộng cho trình duyệt, cho phép tất cả người dùng đăng thời điểm bắt đầu và kết thúc của những đoạn quảng cáo từ nhà tài trợ và các đoạn khác trong video Youtube. Sau khi một người đăng thông tin này lên, tất cả mọi người dùng tiện ích mở rộng này sẽ bỏ qua đoạn quảng cáo đó. Bạn cũng có thể bỏ qua phần không có nhạc trong những video âm nhạc.",
+        "message": "SponsorBlock giúp bạn bỏ qua quảng cáo từ nhà tài trợ, đoạn giới thiệu, đoạn kết, lời nhắc đăng ký kênh, và những phần khó chịu khác trong các video YouTube. SponsorBlock là một tiện ích mở rộng được cộng đồng đóng góp, cho phép tất cả người dùng đăng thời điểm bắt đầu và kết thúc của những đoạn quảng cáo từ nhà tài trợ và các đoạn khác trong video YouTube. Sau khi một người đăng thông tin này lên, tất cả mọi người dùng tiện ích mở rộng này sẽ bỏ qua đoạn quảng cáo đó. Bạn cũng có thể bỏ qua phần không có nhạc trong những video âm nhạc.",
         "description": "Full description of the extension on the store pages."
     },
     "website": {
@@ -304,10 +274,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Bắt đầu/dừng phân đoạn",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Mở menu phân đoạn đã gửi",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -409,12 +375,6 @@
         "message": "Đã bình chọn đoạn {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Tắt tự động bỏ qua"
-    },
-    "enableAutoSkip": {
-        "message": "Bật tự động bỏ qua"
-    },
     "audioNotification": {
         "message": "Thông báo bằng âm thanh khi bỏ qua"
     },
@@ -498,9 +458,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Bạn đang sắp thiết lập lại danh sách phiên bản Invidious"
-    },
-    "invidiousDisabledSafari": {
-        "message": "Hỗ trợ cho Invidious hiện không khả dụng trên Safari do một lỗi trên Safari. Khi Apple khắc phục lỗi này, tính năng sẽ được thêm trở lại."
     },
     "currentInstances": {
         "message": "Các phiên bản hiện tại:"
@@ -880,7 +837,7 @@
         "description": "Referring to submissions that have not been sent to the server yet."
     },
     "seekBarColor": {
-        "message": "Màu của thanh tìm kiếm"
+        "message": "Màu của thanh tua"
     },
     "category": {
         "message": "Thể loại"
@@ -1079,9 +1036,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Bất cứ khi nào bỏ qua một phân đoạn, bạn sẽ nhận được thông báo. Nếu thời gian phân đoạn có vẻ sai, hãy bỏ phiếu bằng cách nhấp vào nút phản đối! Bạn cũng có thể bỏ phiếu trong cửa sổ bật lên."
-    },
-    "Submitting": {
-        "message": "Việc gửi lên"
     },
     "helpPageSubmitting1": {
         "message": "Việc gửi có thể được thực hiện bằng cách nhấp vào logo SponsorBlock trên trình phát video."
@@ -1833,9 +1787,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Bạn có thể bật tính năng này bằng cách vào about:config và đặt giá trị của webextensions.storage.sync.enabled cùng webextensions.storage.sync.kinto thành true."
-    },
-    "storageFull": {
-        "message": "Bộ nhớ tiện ích mở rộng đã đầy. Vui lòng xóa một số phân đoạn chưa gửi trong tùy chọn."
     },
     "previewSegmentRequired": {
         "message": "Vui lòng xem trước các phân đoạn của bạn trước khi gửi. Bạn có thể thực hiện việc này bằng cách nhấp vào nút xem trước hoặc sử dụng phím tắt sau:",

@@ -38,9 +38,6 @@
     "upvoteButtonInfo": {
         "message": "تصويت إيجابي على هذه المشاركة"
     },
-    "reportButtonTitle": {
-        "message": "إبلاغ"
-    },
     "reportButtonInfo": {
         "message": "الإبلاغ عن هذه المشاركة كغير صحيحة."
     },
@@ -52,9 +49,6 @@
     },
     "Hide": {
         "message": "لا تظهر أبداً"
-    },
-    "hitGoBack": {
-        "message": "قم الضغط على الرجوع في التخطي للوصول إلى المكان الذي أتيت منه."
     },
     "unskip": {
         "message": "الرجوع في التخطي"
@@ -76,9 +70,6 @@
     },
     "clearThis": {
         "message": "هل أنت متأكد أنك تريد حذف هذا؟\n\n"
-    },
-    "Unknown": {
-        "message": "حدث خطأ في تقديم توقيت الرعاية، الرجاء المحاولة مرة أخرى لاحقاً."
     },
     "sponsorFound": {
         "message": "يحتوي هذا الفيديو على فقرات في قاعدة البيانات!"
@@ -106,9 +97,6 @@
     },
     "voted": {
         "message": "تم التصويت!"
-    },
-    "serverDown": {
-        "message": "يبدو أن الخادم معطل. تواصل مع المطوّر على الفور."
     },
     "connectionError": {
         "message": "حدث خطأ في الاتصال.",
@@ -138,12 +126,6 @@
     "sortSegments": {
         "message": "فرز الفقرات"
     },
-    "submitCheck": {
-        "message": "هل أنت متأكد أنك تريد إرسال هذا؟"
-    },
-    "voteOnTime": {
-        "message": "صوّت لفقرة"
-    },
     "Submissions": {
         "message": "المشاركات"
     },
@@ -163,9 +145,6 @@
     "popupHint": {
         "message": "تلميح: يمكنك إعداد اختصارات مفاتيح للتقديم في الخيارات"
     },
-    "clearTimesButton": {
-        "message": "مسح الأوقات"
-    },
     "Username": {
         "message": "اسم المستخدم"
     },
@@ -183,9 +162,6 @@
     },
     "unloopChapter": {
         "message": "إلغاء تكرار الفصل"
-    },
-    "hideThis": {
-        "message": "إخفاء هذا"
     },
     "collapseChapters": {
         "message": "أنهِر الفصول الداخلية"
@@ -235,12 +211,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "حفظ الأصوات السلبية للفقرات التي تقدم في وضع التصفح المتخفي"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "الاستعلام عن طريق بادئة التجزئة"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "بدلاً من طلب الفقرات من الخادم باستخدام معرف الفيديو ، يتم إرسال الأحرف الأربعة الأولى من تجزئة معرف الفيديو. سيرسل هذا الخادم بالمقابل بينات كل الفيديوهات بتجزئات مشابهة."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "إظهار الفئات في قائمة التقديم حتى دون إذن التقديم"
@@ -301,10 +271,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "بدء/إيقاف الفقرة",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "قتح قائمة التقديم",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -406,12 +372,6 @@
         "message": "صوت على {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "تعطيل التخطي التلقائي"
-    },
-    "enableAutoSkip": {
-        "message": "تفعيل التخطي التلقائي"
-    },
     "audioNotification": {
         "message": "إشعار صوتي عند التخطي"
     },
@@ -495,9 +455,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "أنت على وشك إعادة تعيين قائمة حالات Invidious"
-    },
-    "invidiousDisabledSafari": {
-        "message": "دعم انفيديوس (Invidious) غير متوفر على متصفح \"سفاري\" حاليًا بسبب خطأ برمجي في سفاري. حينما تقوم أبل بإصلاح الخطأ, سيتم إضافته مرة أخرى"
     },
     "currentInstances": {
         "message": "الحالات الحالية:"
@@ -1073,9 +1030,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "كلما تتخطى فقرة، ستحصل على إشعار. إذا بدا التوقيت خاطئا بإمكانك التصويت سلبيا عبر ضغط زر التصويت السلبي! يمكنك أيضا التصويت في المنبثق."
-    },
-    "Submitting": {
-        "message": "تقديم"
     },
     "helpPageSubmitting1": {
         "message": "يمكن تقديم الشعار عن طريق النقر على شعار SponsorBlock في مشغّل الفيديو."
@@ -1820,9 +1774,6 @@
     },
     "syncDisabledWarningDeArrow": {
         "message": "لن يعمل DeArrow بدون مساحة تخزين."
-    },
-    "storageFull": {
-        "message": "مساحة تخزين الاضافة ممتلئة. الرجاء حذف بعض الفقرات الغير مُقدمة في قائمة الخيارات."
     },
     "previewSegmentRequired": {
         "message": "الرجاء معاينة الفقرات قبل التقديم. يمكنك القيام بذلك بالنقر على زر المعاينة أو باستخدام الاختصار التالي:",

@@ -44,9 +44,6 @@
     "upvoteButtonInfo": {
         "message": "Részlet felszavazása"
     },
-    "reportButtonTitle": {
-        "message": "Jelentés"
-    },
     "reportButtonInfo": {
         "message": "Szegmens jelentése helytelenként."
     },
@@ -58,9 +55,6 @@
     },
     "Hide": {
         "message": "Ne mutassa többé"
-    },
-    "hitGoBack": {
-        "message": "Kattints a visszaugrásra, hogy visszakerülj oda, ahonnan ugrottál."
     },
     "unskip": {
         "message": "Visszaugrás"
@@ -82,9 +76,6 @@
     },
     "clearThis": {
         "message": "Biztosan törölni szeretnéd?\n\n"
-    },
-    "Unknown": {
-        "message": "Hiba történt a szponzoridők beküldésekor. Kérjük, próbáld újra később."
     },
     "sponsorFound": {
         "message": "Ennek a videónak már vannak szegmensei az adatbázisban!"
@@ -112,9 +103,6 @@
     },
     "voted": {
         "message": "Szavaztál!"
-    },
-    "serverDown": {
-        "message": "Úgy tűnik, a szerver nem működik. Kérjük, mihamarabb értesítsd a fejlesztőket!"
     },
     "connectionError": {
         "message": "Kapcsolódási probléma merült fel.",
@@ -144,12 +132,6 @@
     "sortSegments": {
         "message": "Szegmensek rendezése"
     },
-    "submitCheck": {
-        "message": "Biztosan be akarod küldeni?"
-    },
-    "voteOnTime": {
-        "message": "Szavazzon a szegmensről"
-    },
     "Submissions": {
         "message": "Beküldések"
     },
@@ -169,9 +151,6 @@
     "popupHint": {
         "message": "Tipp: A beállításokban megadhatsz gyorsbillentyűket a beküldéshez"
     },
-    "clearTimesButton": {
-        "message": "Időpontok törlése"
-    },
     "Username": {
         "message": "Felhasználónév"
     },
@@ -189,9 +168,6 @@
     },
     "unloopChapter": {
         "message": "Fejezet ismétlésének befejezése"
-    },
-    "hideThis": {
-        "message": "Elrejtés"
     },
     "collapseChapters": {
         "message": "Belső fejezetek összecsukása"
@@ -241,12 +217,6 @@
     },
     "enableTrackDownvotesInPrivate": {
         "message": "Leszavazások tárolása privát/inkognitó füleken"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "Lekérdezés Hash előtaggal"
-    },
-    "whatQueryByHashPrefix": {
-        "message": "A szerverről videoID helyett, a videoID hash első négy karaktere lesz elküldve szegmenslekéréskor. A szerver visszaküldi az összes hasonló hashel rendelkező videó adatait."
     },
     "enableShowCategoryWithoutPermission": {
         "message": "Kategóriák megjelenítése a beküldési menüben beküldési engedély nélkül is"
@@ -307,10 +277,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "Szegmens kezdése/befejezése",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "Beküldő menü megnyitása",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -412,12 +378,6 @@
         "message": "Sikeres szavazat: {0}",
         "description": "Example: Voted on Sponsor"
     },
-    "disableAutoSkip": {
-        "message": "Auto átugrás kikapcsolása"
-    },
-    "enableAutoSkip": {
-        "message": "Auto átugrás bekapcsolása"
-    },
     "audioNotification": {
         "message": "Hangjelzés átugráskor"
     },
@@ -501,9 +461,6 @@
     },
     "resetInvidiousInstanceAlert": {
         "message": "Az Invidious példányok listájának visszaállítására készülsz"
-    },
-    "invidiousDisabledSafari": {
-        "message": "Safariban jelenleg nem elérhető az Invidious támogatás egy Safari hiba miatt. A funkció vissza fog kerülni, amint az Apple kijavítja a hibát."
     },
     "currentInstances": {
         "message": "Jelenlegi példányok:"
@@ -1082,9 +1039,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "Ahányszor átugrasz egy szegmenst, kapni fogsz egy értesítést. Ha rossznak tűnik az időzítés, szavazd le a leszavazás gombra kattintva! A felugró ablakban is szavazhatsz."
-    },
-    "Submitting": {
-        "message": "Beküldés"
     },
     "helpPageSubmitting1": {
         "message": "Beküldéshez kattints a SponsorBlock logóra a videó lejátszón!"
@@ -1836,9 +1790,6 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Engedélyezheted, ha megnyitod az about:config címet, és a \"webextensions.storage.sync.enabled\" és \"webextensions.storage.sync.kinto\" értékeket true-ra állítod."
-    },
-    "storageFull": {
-        "message": "A bővítmény tárhelye megtelt. Kérlek, törölj néhány beküldetlen szegmenst a beállításokban."
     },
     "previewSegmentRequired": {
         "message": "Kérlek, ellenőrizd a szegmenseidet beküldés előtt. Ezt az Előnézet gomb segítségével teheted meg, vagy ide kattintva:",

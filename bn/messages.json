@@ -35,9 +35,6 @@
     "upvoteButtonInfo": {
         "message": "এই জমাটিকে সমর্থন করুন"
     },
-    "reportButtonTitle": {
-        "message": "রিপোর্ট"
-    },
     "reportButtonInfo": {
         "message": "এই জমাটি ভুল হিসাবে রিপোর্ট করুন।"
     },
@@ -49,9 +46,6 @@
     },
     "Hide": {
         "message": "কখনো দেখাবে না"
-    },
-    "hitGoBack": {
-        "message": "আপনি যেখান থেকে এসেছেন সেখানে যেতে আনস্কিপ টিপুন"
     },
     "unskip": {
         "message": "বাদ দিন"
@@ -73,9 +67,6 @@
     },
     "clearThis": {
         "message": "আপনি কি পরিষ্কার করতে চান?"
-    },
-    "Unknown": {
-        "message": "আপনার স্পনসর জমা দেওয়ার সময় একটি ত্রুটি হয়েছে, অনুগ্রহ করে পরে আবার চেষ্টা করুন৷"
     },
     "sponsorFound": {
         "message": "এই ভিডিওটি ডাটাবেসে সেগমেন্ট আছে!"
@@ -104,9 +95,6 @@
     "voted": {
         "message": "ভোট দিয়েছেন!"
     },
-    "serverDown": {
-        "message": "মনে হচ্ছে সার্ভার ডাউন। অবিলম্বে বিকাশকারীর সাথে যোগাযোগ করুন।"
-    },
     "segmentsStillLoading": {
         "message": "সেগমেন্ট এখনো লোড হচ্ছে..."
     },
@@ -128,12 +116,6 @@
     "sortSegments": {
         "message": "সংক্ষিপ্ত অংশ"
     },
-    "submitCheck": {
-        "message": "আপনি কি এটি জমা দেওয়ার বিষয়ে নিশ্চিত?"
-    },
-    "voteOnTime": {
-        "message": "একটি বিভাগে ভোট দিন"
-    },
     "Submissions": {
         "message": "জমা"
     },
@@ -153,9 +135,6 @@
     "popupHint": {
         "message": "ইঙ্গিত: আপনি বিকল্পগুলিতে জমা দেওয়ার জন্য কীবাইন্ড সেটআপ করতে পারেন"
     },
-    "clearTimesButton": {
-        "message": "সময় মুছুন"
-    },
     "Username": {
         "message": "ব্যবহারকারীর নাম"
     },
@@ -167,9 +146,6 @@
     },
     "copySegmentID": {
         "message": "অংশের আইডি কপি করুন"
-    },
-    "hideThis": {
-        "message": "এই বিষয়বস্তু লুকান"
     },
     "Options": {
         "message": "বিকল্পসমূহ"
@@ -209,12 +185,6 @@
     },
     "trackDownvotesWarning": {
         "message": "সতর্কীকরণ: এটি বন্ধ করলে পূর্বে সংরক্ষিত সব ডাউনভোট মুছে যাবে"
-    },
-    "enableQueryByHashPrefix": {
-        "message": "হ্যাশের প্রিফিক্স দিয়ে খুজুন "
-    },
-    "whatQueryByHashPrefix": {
-        "message": "সার্ভার থেকে videoID দিয়ে অংশ অনুরোধ করার পরিবর্তে videoID এর হ্যাশ এর প্রথম ৪ অক্ষর পাঠানো হয়। এই সার্ভার সমতুল্য হ্যাশ এর সকল ভিডিও এর তথ্য ফেরত পাঠাবে।"
     },
     "enableShowCategoryWithoutPermission": {
         "message": "জমার অনুমতি ছাড়াই বিভাগসমূহকে জমা মেনুতে দেখান"
@@ -272,10 +242,6 @@
     },
     "setStartSponsorShortcut": {
         "message": "সেগমেন্ট শুরু/শেষ",
-        "description": "Keybind label"
-    },
-    "setOpenSubmissionMenuKeybind": {
-        "message": "সাবমিশন মেনু খুলুন",
         "description": "Keybind label"
     },
     "setSubmitKeybind": {
@@ -348,12 +314,6 @@
     "skipped_to_category": {
         "message": "{0} তে চলে যাওয়া হয়েছে",
         "description": "Used for skipping to things (Skipped to Highlight)"
-    },
-    "disableAutoSkip": {
-        "message": "স্বয়ংক্রিয়ভাবে স্কিপ করা বন্ধ করুন"
-    },
-    "enableAutoSkip": {
-        "message": "স্বয়ংক্রিয়ভাবে স্কিপ করা চালু করুন"
     },
     "audioNotification": {
         "message": "স্কিপের জন্য অডিও নোটিস"
@@ -856,9 +816,6 @@
     },
     "helpPageHowSkippingWorks2": {
         "message": "আপনি যখনই কোনও বিভাগ এড়িয়ে যান, আপনি একটা নোটিস পাবেন। সময়টি যদি ভুল বলে মনে হয় তবে ডাউনভোটে ক্লিক করে ভোট দিন! আপনি পপআপ থেকেও ভোট দিতে পারেন।"
-    },
-    "Submitting": {
-        "message": "নতুন অংশ জমা দেওয়া"
     },
     "helpPageCopyOfDatabase2": {
         "message": "এটির সোর্স কোড অবাধে উপলব্ধ। সুতরাং, যদি আমার কিছু ঘটেও যায় তবে আপনার জমাকৃত অংশগুলি হারিয়ে যাবে না।"
