@@ -77,6 +77,9 @@
     "clearThis": {
         "message": "Biztosan törölni szeretnéd?\n\n"
     },
+    "Unknown": {
+        "message": "Hiba történt a szponzor időpontok beküldésekor. Kérjük, próbáld újra később."
+    },
     "sponsorFound": {
         "message": "Ennek a videónak már vannak szegmensei az adatbázisban!"
     },
@@ -1790,6 +1793,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Engedélyezheted, ha megnyitod az about:config címet, és a \"webextensions.storage.sync.enabled\" és \"webextensions.storage.sync.kinto\" értékeket true-ra állítod."
+    },
+    "storageFull": {
+        "message": "A bővítmény tárolója nem működik. Kérjük, ellenőrizd, hogy rendelkezésre áll-e elegendő tárterület a rendszer lemezeden, készíts biztonsági mentést a bővítmény beállításaiban (ha lehetséges) és telepítsd újra a bővítményt. Lépj kapcsolatba velünk Discordon, ha a probléma nem oldódik meg."
     },
     "previewSegmentRequired": {
         "message": "Kérlek, ellenőrizd a szegmenseidet beküldés előtt. Ezt az Előnézet gomb segítségével teheted meg, vagy ide kattintva:",
