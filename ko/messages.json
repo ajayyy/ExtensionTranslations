@@ -77,6 +77,9 @@
     "clearThis": {
         "message": "정말로 초기화할까요?\n\n"
     },
+    "Unknown": {
+        "message": "\"후원이나 협찬\" 구간을 제출하는 동안 오류가 발생했어요. 나중에 다시 시도해주세요."
+    },
     "sponsorFound": {
         "message": "이 동영상은 데이터베이스에 있는 구간을 포함해요!"
     },
@@ -1790,6 +1793,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "about:config 에 방문해서 \"webextensions.storage.sync.enabled\" 값과 \"webextensions.storage.sync.kinto\" 값을 true로 설정해 켤 수 있어요."
+    },
+    "storageFull": {
+        "message": "확장 프로그램 저장 공간을 사용할 수 없는 것 같아요. 시스템 디스크에 충분한 공간이 있는지 확인하고, 확장 프로그램 옵션에서 설정을 내보낸 뒤 (가능하면) 확장 프로그램을 다시 설치해 주세요. 문제가 지속되면 Discord로 문의해 주세요."
     },
     "previewSegmentRequired": {
         "message": "제출하기 전에 구간을 미리 확인해주세요. 미리보기 버튼이나 단축키를 눌러 확인할 수 있어요. 단축키:",
