@@ -77,6 +77,9 @@
     "clearThis": {
         "message": "本当に消去しますか？\n\n"
     },
+    "Unknown": {
+        "message": "スポンサー区間の送信中にエラーが発生しました。しばらくしてからもう一度お試しください。"
+    },
     "sponsorFound": {
         "message": "データベースにこの動画の省略部分の登録あり！"
     },
@@ -1790,6 +1793,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "有効化するには、about:config から webextensions.storage.sync.enabled と webextensions.storage.sync.kinto の値を true に設定します。"
+    },
+    "storageFull": {
+        "message": "拡張機能のストレージが使用できないようです。メインのシステムディスクに十分な空き容量があることを確認し、拡張機能の設定画面から設定をエクスポートして (可能な場合)、拡張機能を再インストールしてください。問題が解決しない場合は、Discordでお問い合わせください。"
     },
     "previewSegmentRequired": {
         "message": "送信前にセグメントを確認してください。プレビューボタンをクリックするか、次のショートカットから確認できます:",
