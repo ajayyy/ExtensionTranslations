@@ -77,6 +77,9 @@
     "clearThis": {
         "message": "Jste si jistí, že to chcete vymazat?\n\n"
     },
+    "Unknown": {
+        "message": "Při přidávání vašeho příspěvku došlo k chybě, zkuste to prosím později."
+    },
     "sponsorFound": {
         "message": "Toto video má segmenty v databázi!"
     },
@@ -1790,6 +1793,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Můžete jej povolit navštívením stránky about:config a nastavením hodnoty proměnných „webextensions.storage.sync.enabled“ a „webextensions.storage.sync.kinto“ na „true“."
+    },
+    "storageFull": {
+        "message": "Úložiště rozšíření nejspíše nelze použít. Ujistěte se, že máte dostupný dostatek místa na hlavním systémovém disku, exportujte svá nastavení v možnostech rozšíření (pokud je to možné) a přeinstalujte rozšíření. Pokud problém přetrvává, kontaktujte nás na Discordu."
     },
     "previewSegmentRequired": {
         "message": "Před odesláním segmentů se prosím podívejte na jejich náhled. Můžete tak učinit klepnutím na tlačítko náhledu nebo použitím následující zkratky:",

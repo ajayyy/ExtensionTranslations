@@ -77,6 +77,9 @@
     "clearThis": {
         "message": "Tem certeza de que deseja limpar isso?\n\n"
     },
+    "Unknown": {
+        "message": "Ocorreu um erro ao enviar seus segmentos, tente novamente mais tarde."
+    },
     "sponsorFound": {
         "message": "Este vídeo tem segmentos no banco de dados!"
     },
@@ -1790,6 +1793,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Você pode ativar isso acessando about:config e definir o valor de \"webextensions.storage.sync.enabled\" como true."
+    },
+    "storageFull": {
+        "message": "Armazenamento de extensões parece estar inutilizável. Certifique-se de ter espaço suficiente disponível no disco do seu sistema principal, exporte suas configurações nas opções da extensão (se possível) e reinstale a extensão. Contate-nos no Discord se esse problema persistir."
     },
     "previewSegmentRequired": {
         "message": "Por favor, pré-visualize seus segmentos antes de enviar. Você pode fazer isso clicando no botão pré-visualizar ou usando o seguinte atalho:",
