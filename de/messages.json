@@ -77,6 +77,9 @@
     "clearThis": {
         "message": "Bist du sicher, dass du Folgendes löschen möchtest?\n\n"
     },
+    "Unknown": {
+        "message": "Beim Einreichen deiner Segmente ist ein Fehler aufgetreten. Bitte versuche es später erneut."
+    },
     "sponsorFound": {
         "message": "Dieses Video hat Segmente in der Datenbank!"
     },
@@ -186,7 +189,7 @@
         "message": "Versteckt die Schaltflächen im YouTube-Wiedergabefenster zum Einreichen von Segmenten."
     },
     "showSkipButton": {
-        "message": "\"Zum Highlight springen\"-Schaltfläche im Player behalten"
+        "message": "„Zum Highlight springen“-Schaltfläche im Wiedergabefenster behalten"
     },
     "showInfoButton": {
         "message": "Info-Schaltfläche im YouTube-Wiedergabefenster anzeigen"
@@ -195,7 +198,7 @@
         "message": "Info-Schaltfläche automatisch ausblenden"
     },
     "showDeleteButton": {
-        "message": "Löschen-Schaltfläche im YouTube-Player anzeigen"
+        "message": "Löschen-Schaltfläche im YouTube-Wiedergabefenster anzeigen"
     },
     "enableViewTracking": {
         "message": "Zählen übersprungener Segmente aktivieren"
@@ -526,7 +529,7 @@
         "message": "Alle Einstellungen importieren/exportieren"
     },
     "exportOtherData": {
-        "message": "Importiere/Exportiere Alle anderen Daten"
+        "message": "Alle anderen Daten importieren/exportieren"
     },
     "exportOptionsCopy": {
         "message": "Bearbeiten / kopieren"
@@ -609,7 +612,7 @@
         "message": "Sponsor"
     },
     "category_sponsor_description": {
-        "message": "Bezahlte Werbung, bezahlte Empfehlungen und direkte Werbung, nicht für Eigenwerbung, kostenlose Fremdwerbung oder Empfehlungen für Anlässe/Personen/Webseiten/Produkte."
+        "message": "Bezahlte Werbung, bezahlte Empfehlungen und direkte Werbung. Nicht für Eigenwerbung oder unbezahlte Empfehlungen für Anliegen/Creator/Webseiten/Produkte, die ihnen gefallen."
     },
     "category_sponsor_guideline1": {
         "message": "Bezahlte Werbung"
@@ -639,7 +642,7 @@
         "message": "Nur für das Kennzeichnen ganzer Videos. Wird verwendet, wenn ein Video ein Produkt, eine Dienstleistung oder einen Ort präsentiert, zu dem der Creator kostenlosen oder vergünstigten Zugang erhalten hat."
     },
     "category_exclusive_access_pill": {
-        "message": "Dieses Video präsentiert ein Produkt, eine Dienstleistung oder einen Ort, zu welchem sie freien oder subventionierten Zugriff erhalten haben",
+        "message": "Dieses Video präsentiert ein Produkt, eine Dienstleistung oder einen Ort, zu dem der Creator kostenlosen oder vergünstigten Zugang erhalten hat",
         "description": "Short description for this category"
     },
     "category_exclusive_access_guideline1": {
@@ -685,7 +688,7 @@
         "message": "Abspann oder wenn die YouTube-Endkarten erscheinen. Nicht für Schlussfolgerungen mit Informationen."
     },
     "category_outro_guideline1": {
-        "message": "Enthalten keinen Inhalt, selbst wenn Endcards zu sehen sind"
+        "message": "Keinen Inhalt einschließen, auch wenn Endkarten zu sehen sind"
     },
     "category_preview": {
         "message": "Vorschau/Rückblick"
@@ -707,7 +710,7 @@
         "description": "https://en.wikipedia.org/wiki/Narrative_hook"
     },
     "category_hook_description": {
-        "message": "Erzählte Trailer für das bevorstehende Video, Begrüßungen und Verabschiedungen. Dies sollte keine Schlussfolgerungen mit Informationen überspringen."
+        "message": "Erzählte Trailer für das bevorstehende Video, Begrüßungen und Verabschiedungen. Ein Fazit mit Informationen sollte nicht übersprungen werden."
     },
     "category_hook_guideline1": {
         "message": "Erzählte Trailer für das bevorstehende Video"
@@ -788,7 +791,7 @@
         "message": "Nachrichten lesen"
     },
     "fallbackToDefault": {
-        "message": "Auf Standard zurückfallen",
+        "message": "Standard verwenden",
         "description": "Used in the channel specific settings to fallback to the default option."
     },
     "autoSkip": {
@@ -866,7 +869,7 @@
         "message": "Deine Beiträge und Bewertungen/Meldungen werden NICHT an den Hauptserver übertragen. Benutze diese Option also nur für Tests."
     },
     "testingServerWarning": {
-        "message": "Alle Beiträge und Bewertungen/Meldungen werden NICHT an den Hauptserver übertragen. Deaktiviere die Betatest-Server Option, um Einreichungen an den Hauptserver zu senden."
+        "message": "Alle Beiträge und Bewertungen/Meldungen werden NICHT an den Hauptserver übertragen. Deaktiviere die Option „Betatest-Server aktivieren“, um Einreichungen an den Hauptserver zu senden."
     },
     "bracketNow": {
         "message": "(jetzt)"
@@ -1336,7 +1339,7 @@
         "message": "Originaltitel formatieren"
     },
     "onlyTitleCaseInEnglish": {
-        "message": "Wörter für nicht-englische Titel großschreiben"
+        "message": "Wörter in nicht-englischen Titeln großschreiben"
     },
     "onlyTitleCaseInEnglishDescription": {
         "message": "Spracherkennung ist nicht perfekt und erkennt einige englische Titel als nicht-englisch."
@@ -1429,7 +1432,7 @@
         "message": "Nie"
     },
     "thumbnailGeneratorDescription1": {
-        "message": "Der Thumbnail-Generierungsdienst beschleunigt die Generierung von Thumbnails erheblich, indem er eine anonyme Anfrage mit der Video‑ID an einen Server schickt. Das Thumbnail wird dann entweder generiert oder aus einem Cache bezogen, wenn es zuvor bereits generiert wurde."
+        "message": "Der Thumbnail-Erstellungsdienst beschleunigt die Generierung von Thumbnails erheblich, indem er eine anonyme Anfrage mit der Video-ID an einen Server schickt. Das Thumbnail wird dann entweder generiert oder aus einem Cache bezogen, wenn es zuvor bereits generiert wurde."
     },
     "thumbnailGeneratorDescription2": {
         "message": "Wenn auf Videoseiten verwendet, könnten nicht gelistete Video-IDs an den Server weitergegeben werden. Das Verwenden von „Auf allen Seiten außer Videoseiten“ vermeidet dieses Problem. Eine andere Option ist es, einen eigenen Thumbnail-Generierungsdienst zu hosten."
@@ -1518,7 +1521,7 @@
         "description": "Referring to the title of a YouTube video. Shocking being when something is described as shocking"
     },
     "tip4": {
-        "message": "Gib genug Informationen an, dass andere wissen, worum es geht, bevor sie auf das Video klicken"
+        "message": "Gib genug Informationen an, damit andere wissen, worum es geht, bevor sie auf das Video klicken"
     },
     "tip5": {
         "message": "Verwende Groß- und Kleinschreibung wie in einem Satz",
@@ -1529,7 +1532,7 @@
         "description": "Appears on the submission menu in DeArrow sometimes asking the person to agree to part of the guidelines before submitting. The word 'check' here is used as a verb indicating to click each checkbox."
     },
     "sentenceCaseTipTitle": {
-        "message": "Mein Titel verwendet Groß- und Kleinschreibung, wie in einem Satz.",
+        "message": "Mein Titel verwendet Groß- und Kleinschreibung wie in einem Satz",
         "description": "Tip title in DeArrow"
     },
     "answeringQuestionTipTitle": {
@@ -1657,7 +1660,7 @@
         "message": "Standardkonfiguration"
     },
     "ChannelListInstructions": {
-        "message": "Gib die Kanäle, auf die du diese Konfiguration anwenden willst, in das Feld unten ein, getrennt durch Zeilenumbrüche. Kanal-@-Handles, UCIDs und Anzeigenamen werden unterstützt. @-Handles sind bevorzugt; Anzeigenamen werden nicht empfohlen, da sie zusätzliche Netzwerkanfragen pro Video verursachen. Die Kanal-ID findest du über den Teilen-Schaltfläche auf der Info-Seite des Kanals. Zur Info-Seite gelangst du über die Kanalbeschreibung unter dem Kanalnamen auf der Kanalseite.",
+        "message": "Gib die Kanäle, auf die du diese Konfiguration anwenden willst, in das Feld unten ein, getrennt durch Zeilenumbrüche. Kanal-@-Handles, UCIDs und Anzeigenamen werden unterstützt. @-Handles sind bevorzugt; Anzeigenamen werden nicht empfohlen, da sie zusätzliche Netzwerkanfragen pro Video verursachen. Die Kanal-ID findest du über die Teilen-Schaltfläche auf der Info-Seite des Kanals. Zur Info-Seite gelangst du über die Kanalbeschreibung unter dem Kanalnamen auf der Kanalseite.",
         "description": "Instructions for the channel-specific settings feature in DeArrow to configure settings for specific channels"
     },
     "ChannelListInstructionsSB": {
@@ -1722,7 +1725,7 @@
         "message": "Titel- und Thumbnail-Ersetzungen zählen"
     },
     "countReplacementsDescription": {
-        "message": "Wird verwendet, um dir Statistiken im Pop-up zu zeigen.",
+        "message": "Wird verwendet, um dir Statistiken im Popup zu zeigen.",
         "description": "On options page describing the setting for counting how many times titles and thumbnails have been replaced in DeArrow"
     },
     "YtNeuterMessage": {
@@ -1790,6 +1793,9 @@
     },
     "syncDisabledFirefoxSuggestions": {
         "message": "Du kannst sie wieder aktivieren, indem du about:config öffnest und den Wert von \"webextensions.storage.sync.enabled\" und \"webextensions.storage.sync.kinto\" auf true änderst."
+    },
+    "storageFull": {
+        "message": "Der Erweiterungsspeicher scheint nicht nutzbar zu sein. Bitte stelle sicher, dass auf deinem Systemlaufwerk genügend Speicherplatz frei ist, exportiere deine Einstellungen in den Erweiterungsoptionen (falls möglich) und installiere die Erweiterung neu. Kontaktiere uns auf Discord, falls das Problem weiterhin besteht."
     },
     "previewSegmentRequired": {
         "message": "Bitte überprüfe deine Segmente vor dem Einreichen per Vorschau. Klicke dazu auf die Vorschau-Schaltfläche oder verwende das folgende Tastenkürzel:",
@@ -1868,7 +1874,7 @@
         "description": "Casual mode is a mode in DeArrow"
     },
     "CasualModeDescription": {
-        "message": "Behalte Originaltitel, wenn sie das Video ausreichend beschreiben, clever oder witzig sind.\nWähle aus, welche Kategorien von Titeln du sehen möchtest.\nDu kannst darüber abstimmen, ob ein Titel in eine Kategorie passt oder nicht."
+        "message": "Behalte Originaltitel, wenn sie das Video gut genug beschreiben und clever oder witzig sind.\nWähle aus, welche Kategorien von Titeln du sehen möchtest.\nDu kannst darüber abstimmen, ob ein Titel in eine Kategorie passt oder nicht."
     },
     "minimumVotes": {
         "message": "Mindest-Stimmanzahl",
